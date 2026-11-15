@@ -154,3 +154,12 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - 07.11.2026 · ristorante · **«Le castagne col pesce», vini**: al posto dei tre rosati con i nomi (Dea, Particolare, Levii) si scrive solo **«Selezione di rosati»**, nel menù e in tutti i testi (sito, mail, WhatsApp, landing). Dalla landing è tolta la sezione «Le cantine».
 - 07.11.2026 · ristorante · «Le castagne col pesce»: confermati **ore 20.15** e **pagamento al tavolo senza caparra**. Orario e pagamento aggiunti ai testi per sito, mail e WhatsApp (nella landing c'erano già).
 - 07.11.2026 · ristorante · **55 posti** è il numero fisso delle serate a tema: si scrive senza chiedere conferma ogni volta.
+- 15.11.2026 · ristorante · **nuova carta dei dolci** (`sorgenti/dolci-distillati.html`, pagina 1):
+  - Panna cotta al ponce (senza lattosio) 8;
+  - Cheesecake New York (senza lattosio e senza glutine) 10;
+  - Mousse al latte con caramello salato (senza lattosio) 10;
+  - Goloso cioccolato e lampone (cioccolato fondente al 70% e coulis di lampone con biscotto al cacao; senza lattosio, con glutine) 10;
+  - Tiramisù (senza lattosio e senza glutine) 8;
+  - Selezione di formaggi 16.
+
+  Tolti il sorbetto e i dolci precedenti. Prezzi e abbinamenti ripresi dai dolci che avevano lo stesso posto: Viognier, Ansonica e Aleatico Passito, Vermouth Rosso e Rosato, tutti a 8. Sono indicati come «Vino dolce in abbinamento, al calice». I formaggi non hanno abbinamento. Tolte le righe gialle degli allergeni: restano le diciture senza lattosio e senza glutine, e la nota invita a rivolgersi al personale. Testo d'apertura: «quasi tutti sono senza lattosio, alcuni anche senza glutine».
