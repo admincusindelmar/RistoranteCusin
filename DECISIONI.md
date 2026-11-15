@@ -165,3 +165,9 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   Tolti il sorbetto e i dolci precedenti. Prezzi e abbinamenti ripresi dai dolci che avevano lo stesso posto: Viognier, Ansonica e Aleatico Passito, Vermouth Rosso e Rosato, tutti a 8. Sono indicati come «Vino dolce in abbinamento, al calice». I formaggi non hanno abbinamento. Tolte le righe gialle degli allergeni: restano le diciture senza lattosio e senza glutine, e la nota invita a rivolgersi al personale. Testo d'apertura: «quasi tutti sono senza lattosio, alcuni anche senza glutine».
 - 15.11.2026 · ristorante · abbinamento ai formaggi: **Coteaux de l'Aubance, Domaine Dittière**, al calice a 8. È un vino dolce della Loira, da uve Chenin. Spaziature della pagina dei dolci leggermente strette perché la nota non toccasse l'ultima riga; corpi del testo invariati.
 - 15.11.2026 · ristorante · **distillati sospesi**: la carta non è finita. La pagina è commentata in `sorgenti/dolci-distillati.html` (non cancellata) e `pdf/Dolci-Distillati_Stampa.pdf` ha solo la pagina dei dolci.
+- 15.11.2026 · ristorante · **foglio «Abbinamento alle degustazioni»**: `sorgenti/abbinamenti-degustazioni.html` → `pdf/Abbinamento-degustazioni_Stampa.pdf`. Ha la grafica e i margini del menù, solo in italiano e senza prezzi. Tre sezioni:
+  - La Toscana: Bauci, Dea Rosa, Vermentino di Campo al Noce;
+  - Bevi bene: Müller Thurgau di Cantina Terlano, Conte della Vipera di Marchesi Antinori, Sauvignon di Tenuta J. Hofstätter;
+  - Le bolle: Extra Brut Trento DOC di Levii, Etna Rosato di Le Chiuse, Satèn Franciacorta di Freccianera.
+
+  Nomi scritti nella grafia dei produttori: «Dea Rosa» (il nome del rosato di Buonamico), «Conte della Vipera», «Cantina Terlano», «Hofstätter», «Trento DOC».
