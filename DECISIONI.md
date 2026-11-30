@@ -171,3 +171,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - Le bolle: Extra Brut Trento DOC di Levii, Etna Rosato di Le Chiuse, Satèn Franciacorta di Freccianera.
 
   Nomi scritti nella grafia dei produttori: «Dea Rosa» (il nome del rosato di Buonamico), «Conte della Vipera», «Cantina Terlano», «Hofstätter», «Trento DOC».
+- 30.11.2026 · ristorante · **percorso degustazione, tre esperienze**: «Il filo rosso», «Approdo» (consigliata) e «Fuoco lento», con il racconto per la sala piatto per piatto. `sorgenti/percorso-tre-esperienze.html` → `pdf/Percorso-degustazione_Tre-esperienze.pdf`. Il gin del tonno è di produzione Cusin, con ginepro, rosmarino, agrumi, timo limonato, cardamomo, coriandolo, origano e basilico. Da verificare con lo chef: la tortilla e la provenienza di tonno e capperi.
