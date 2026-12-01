@@ -304,11 +304,12 @@ Vi alleghiamo i due menù completi.
 # Calendario consigliato
 | Quando | Cosa |
 |---|---|
-| sabato 28 novembre (il giorno dopo «Le castagne col pesce») | Mail unica (3A) e broadcast unico (3B) |
-| martedì 1 dicembre | Mail di Natale (1A) e WhatsApp di Natale (1B) |
-| giovedì 3 dicembre | Mail di San Silvestro (2A) e WhatsApp di San Silvestro (2B) |
+| mercoledì 2 dicembre | Mail di Natale (1A) e WhatsApp di Natale (1B) |
+| venerdì 4 dicembre | Mail di San Silvestro (2A) e WhatsApp di San Silvestro (2B) |
 | martedì 15 dicembre | Promemoria Natale, solo se ci sono posti |
 | lunedì 21 dicembre | Promemoria San Silvestro, solo se ci sono posti |
+
+In alternativa ai due invii separati del 2 e del 4 dicembre si può mandare un solo invio, mercoledì 2 dicembre, con la mail unica (3A) e il broadcast unico (3B).
 
 # Controllo prima dell'invio
 - [ ] Sostituito `[LINK DI PRENOTAZIONE]` in tutti i pulsanti e provato il link.
