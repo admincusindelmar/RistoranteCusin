@@ -24,3 +24,13 @@ I posti sono limitati: prenotate dal link in bio o scriveteci un messaggio.
 Pranzo di Natale da Cusin 🎄
 Venerdì 25 dicembre · 75 € con acqua compresa
 Prenotate dal link in bio
+
+## Facebook: frase per la prenotazione
+
+Su Facebook il link nel testo è cliccabile, quindi al posto di «prenotate dal link in bio»:
+
+**Con il link** (consigliata)
+I posti sono limitati: prenotate qui 👉 [LINK COOPERTO DI NATALE]
+
+**Senza link**
+I posti sono limitati: per prenotare scriveteci un messaggio sulla nostra pagina, vi risponderemo al più presto.
