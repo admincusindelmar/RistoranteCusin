@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Racconti definitivi delle due degustazioni («Approdo di mare» e «Porto franco»):
+Racconti definitivi delle degustazioni («Approdo di mare», «Porto franco», «Livorno senza pesce»):
 menù definitivo, fili che legano i piatti e frasi per la sala.
 Scrive sorgenti/racconto-<nome>.html; i PDF si generano con il render di Chrome come gli altri file.
 """
@@ -86,6 +86,29 @@ porto = pagina(
      ("4", "Spigola alla mediterranea", "Siamo a casa: la spigola in salsa rossa con capperi e olive, il sapore caldo del Mediterraneo che a Livorno conosciamo bene, come il baccalà da cui siamo partiti.")],
     "<b>Perché funziona.</b> Racconta Livorno senza dirlo apertamente e dà un senso a ingredienti lontani tra loro, come baccalà, curry e tartufo. Il secondo in salsa rossa chiude il cerchio aperto dal baccalà.")
 
+
+vegetariana = pagina(
+    "Livorno senza pesce",
+    "Vegetariana di Mare · dalla torta di ceci al cacciucco",
+    [("1", f"Cialda di ceci, {nb('lattuga di mare')}, {nb('oliva taggiasca')} e {nb('scorza di limone')}"),
+     ("2", f"Sfera di {nb('cavolo verza')} con robiola e pera, senape e {nb('olio al wakame')}"),
+     ("3", f"Raviolo ripieno di {nb('ricotta (senza lattosio)')}, su {nb('crema di zucca')}, {nb('burro chiarificato')} alla salicornia"),
+     ("4", f"Cacciucco vegetale: brodo di {nb('alga kombu')}, funghi, pomodoro, cipollotto, {nb('melone invernale')} e {nb('cavolo nero')}, con {nb('cialda di pane')} croccante")],
+    [("Si apre e si chiude con Livorno", "la cialda di ceci richiama la torta di ceci, il cibo di strada della città (1); il cacciucco è il suo piatto più famoso (4). Due simboli livornesi, rifatti senza pesce."),
+     ("Una pianta di mare in ogni piatto", "la lattuga di mare (1) e il wakame (2) sono alghe; la salicornia (3) cresce sulle coste salmastre ed è detta «asparago di mare»; la kombu (4) è l'alga da cui la cucina giapponese ricava il suo brodo di base."),
+     ("Due cialde fanno da cornice", "la cialda di ceci apre il percorso (1), la cialda di pane croccante lo chiude (4), come il pane abbrustolito su cui si serve il cacciucco."),
+     ("L'umami del mare", "la kombu, i funghi e il pomodoro danno al brodo la profondità di una zuppa di scoglio."),
+     ("Sale e iodio, non pesce", "l'oliva taggiasca, la scorza di limone, il wakame e la salicornia portano la sapidità della costa."),
+     ("La sorella di Stella di Mare", "il melone invernale del cacciucco è anche nella piccola pasticceria di Stella di Mare: lo stesso mare, con e senza pesce.")],
+    "Il percorso parte da un cibo di strada livornese e arriva al piatto simbolo della città. In mezzo, il mare arriva dalle piante che ci crescono dentro. Il cliente ritrova Livorno senza trovare il pesce.",
+    [("1", "Cialda di ceci e lattuga di mare", "A Livorno si comincia con la torta di ceci. Noi la facciamo croccante, con la lattuga di mare, un'alga, l'oliva taggiasca e la scorza di limone."),
+     ("2", "Sfera di verza e wakame", "La verza racchiude robiola e pera. Il mare arriva dall'olio al wakame, un'alga dal sapore delicato e sapido."),
+     ("3", "Raviolo e salicornia", "Un raviolo di ricotta su crema di zucca, con il burro chiarificato alla salicornia, l'«asparago di mare» che cresce sulle coste salmastre."),
+     ("4", "Cacciucco vegetale", "Ed ecco il piatto di Livorno: il cacciucco, qui senza pesce. Il brodo è di alga kombu, con funghi e pomodoro che gli danno la profondità del mare. Sopra, come vuole la tradizione, il pane croccante.")],
+    "<b>Perché funziona.</b> Il cliente vegetariano di solito rinuncia al cacciucco: qui lo ritrova. Parla di Livorno a chi viene da fuori e sorprende chi è di qui. Ai tavoli dove si ordina anche Stella di Mare, le due degustazioni si possono raccontare come sorelle.",
+    " Se possibile, il brodo del cacciucco si versa al tavolo, da una brocca, così il profumo di mare arriva davanti al cliente.")
+
 (QUI / "sorgenti" / "racconto-approdo-di-mare.html").write_text(approdo)
+(QUI / "sorgenti" / "racconto-livorno-senza-pesce.html").write_text(vegetariana)
 (QUI / "sorgenti" / "racconto-porto-franco.html").write_text(porto)
-print("scritti sorgenti/racconto-approdo-di-mare.html e sorgenti/racconto-porto-franco.html")
+print("scritti i tre racconti in sorgenti/racconto-*.html")

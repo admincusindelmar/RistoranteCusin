@@ -199,3 +199,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   Ancora da confermare: le uova nella sfoglia del cappellino e nel tagliolino.
 - 02.12.2026 · ristorante · la salsa rossa della spigola è una salsa di pomodoro: in inglese «tomato sauce».
 - 02.12.2026 · ristorante · **Vegetariana di Mare, tre esperienze**: «Livorno senza pesce» (consigliata, dalla torta di ceci al cacciucco), «L'orto del mare» e «Sapore di mare». Partono dal menù in `sorgenti/menu.html`. `sorgenti/percorso-vegetariana-tre-esperienze.html` → `pdf/Vegetariana-di-Mare_Tre-esperienze.pdf`.
+- 02.12.2026 · ristorante · scelta per la Vegetariana di Mare: **«Livorno senza pesce»**, menù invariato. Racconto definitivo in `pdf/Livorno-senza-pesce_definitivo.pdf` (da `genera_racconti_degustazioni.py`).
