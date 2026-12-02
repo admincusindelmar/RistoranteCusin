@@ -189,3 +189,11 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - 02.12.2026 · ristorante · **menù da stampare di «Approdo di mare» e «Porto franco»** (`genera_menu_degustazioni.py` → `sorgenti/menu-degustazioni-inverno.html` → `pdf/Menu-Approdo-Porto-franco_Stampa.pdf`). Grafica e margini delle degustazioni del menù, con italiano, inglese e allergeni.
   - **Allergeni dedotti dagli ingredienti**, su richiesta del ristorante, con il sedano (9) in ogni piatto. Da far confermare alla cucina: uova nella pasta fresca e nel semifreddo, senape nella maionese, farina nella cipolla croccante, solfiti in rum e risotto, se il «burro alla nocciola» contiene nocciole (8).
   - **Prezzi in giallo**, da decidere.
+- 02.12.2026 · ristorante · **allergeni di Approdo di mare e Porto franco, conferme**:
+  - niente senape nella maionese;
+  - la cipolla croccante non è infarinata;
+  - il burro è aromatizzato alle nocciole, quindi l'8 resta;
+  - niente uova nel semifreddo;
+  - ci sono i solfiti: aggiunto il 12 al tonno (rum) e al risotto.
+
+  Ancora da confermare: le uova nella sfoglia del cappellino e nel tagliolino.

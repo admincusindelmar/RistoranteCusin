@@ -50,7 +50,7 @@ approdo = pagina("deg lunga", "Approdo di mare", "Dal mare aperto alla terra, in
          f"{nb('Mazara red prawn')}, handmade savoury {nb('Timilia wheat')} crisp, {nb('basil oil')} and {nb('citrus mayonnaise')}", "1 · 2 · 3 · 9"),
     voce("Tonno, miele e rum",
          f"Tonno caramellato al miele, rum, mirtilli, {nb('scorza di limone')} e {nb('gel al mandarino')}",
-         f"Honey-caramelised tuna, rum, blueberries, {nb('lemon zest')} and {nb('mandarin gel')}", "4 · 9"),
+         f"Honey-caramelised tuna, rum, blueberries, {nb('lemon zest')} and {nb('mandarin gel')}", "4 · 9 · 12"),
     voce("Seppia e cipolla",
          f"Seppia su {nb('fondo bruno di cipolla')} e {nb('cipolla croccante')}",
          f"Cuttlefish on an {nb('onion brown jus')} with {nb('crispy onion')}", "9 · 14")]),
@@ -60,7 +60,7 @@ approdo = pagina("deg lunga", "Approdo di mare", "Dal mare aperto alla terra, in
          f"Handmade {nb('cavolo nero')} pasta cappellino filled with {nb('catch of the day')} and {nb('lactose-free mascarpone')}, tossed in our own {nb('hazelnut butter')}", "1 · 4 · 7 · 8 · 9"),
     voce(f"Risotto al {nb('gambero rosso')}",
          f"Risotto carnaroli al {nb('gambero rosso')}, saltato con il nostro {nb('burro al caffè')}",
-         f"Carnaroli risotto with {nb('red prawn')}, finished with our own {nb('coffee butter')}", "2 · 7 · 9")]),
+         f"Carnaroli risotto with {nb('red prawn')}, finished with our own {nb('coffee butter')}", "2 · 7 · 9 · 12")]),
   sez("Secondo", "Main course", [
     voce("Ricciola laccata",
          f"Taglio di ricciola laccato al nostro burro agli {nb('aromi toscani')}, {nb('rosa di patate')} e {nb('crumble di guanciale')}",
