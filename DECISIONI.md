@@ -186,3 +186,6 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
     7. semifreddo di barbabietola con cremoso di riso all'erborinato.
 
     I tre burri sono di produzione Cusin e diventano un filo del racconto. Il gin non c'è più, quindi è tolto dal racconto.
+- 02.12.2026 · ristorante · **menù da stampare di «Approdo di mare» e «Porto franco»** (`genera_menu_degustazioni.py` → `sorgenti/menu-degustazioni-inverno.html` → `pdf/Menu-Approdo-Porto-franco_Stampa.pdf`). Grafica e margini delle degustazioni del menù, con italiano, inglese e allergeni.
+  - **Allergeni dedotti dagli ingredienti**, su richiesta del ristorante, con il sedano (9) in ogni piatto. Da far confermare alla cucina: uova nella pasta fresca e nel semifreddo, senape nella maionese, farina nella cipolla croccante, solfiti in rum e risotto, se il «burro alla nocciola» contiene nocciole (8).
+  - **Prezzi in giallo**, da decidere.
