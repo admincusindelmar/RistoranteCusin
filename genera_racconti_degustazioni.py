@@ -89,7 +89,7 @@ porto = pagina(
 
 vegetariana = pagina(
     "Livorno senza pesce",
-    "Vegetariana di Mare · dalla torta di ceci al cacciucco",
+    "La degustazione vegetariana · dalla torta di ceci al cacciucco",
     [("1", f"Cialda di ceci, {nb('lattuga di mare')}, {nb('oliva taggiasca')} e {nb('scorza di limone')}"),
      ("2", f"Cannolo di {nb('cavolo verza')} con robiola e pera, senape e {nb('olio al wakame')}"),
      ("3", f"Raviolo ripieno di {nb('ricotta (senza lattosio)')}, su {nb('crema di zucca')}, {nb('burro chiarificato')} alla salicornia"),

@@ -224,3 +224,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - Nel tagliolino di Porto franco c'è il 3 (uova), come nei tagliolini della carta.
   - **A3**: la colonna di Approdo è più larga (1.75fr 1.1fr .85fr) e gli spazi del riquadro delle degustazioni sono ridotti, corpi invariati.
   - Le PNG delle pagine (`pdf/png-pagine/`) non sono ancora rifatte.
+- 02.12.2026 · ristorante · la degustazione vegetariana si chiama **«Livorno senza pesce»** (prima Vegetariana di Mare), con il sottotitolo «La degustazione vegetariana: dalla torta di ceci al cacciucco» / «Our vegetarian tasting menu: from chickpea torta to cacciucco». Cambiata nel menù A4 e A3 e nel racconto per la sala.
