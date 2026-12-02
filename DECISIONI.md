@@ -206,3 +206,16 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - la Vegetariana di Mare resta.
 
   Dal racconto della vegetariana è tolto il riferimento a Stella di Mare. Il menù A4/A3 (`sorgenti/menu.html`) contiene ancora le degustazioni vecchie: va aggiornato quando Approdo e Porto franco avranno prezzi e allergeni confermati.
+- 02.12.2026 · ristorante · **modifiche alla carta** (`sorgenti/menu.html`, A4 e A3):
+  - **Antipasti**:
+    - la sfera di verza diventa **Cannolo di verza**, anche nella Vegetariana di Mare;
+    - tolto il Cappuccino di mazzancolle, che era il consiglio dello Chef: la pagina degli antipasti ora non ha un consiglio dello Chef;
+    - nuovi: **Polpo al cioccolato bianco** con foglie di barbabietola rossa scottate, crema di barbabietola, patata e olive taggiasche, a **22**; **Medaglioni di mazzancolle** in pastella leggera di farina di riso, su maionese agli agrumi, a **17**;
+    - la seppia resta.
+  - **Primi**:
+    - Spaghetto alle **vongole Blumar** a **24**;
+    - i Tagliolini al pepe e limone diventano **Tagliolini al pepe e tartufo** (mazzancolle e tartufo nero), sempre 17,80; cambiati anche in Primo Fiore;
+    - tolto il Risotto al dentice, al suo posto il **Risotto al gambero rosso** con il nostro burro al caffè, a **23**.
+  - **Secondi**: nuovo **Baccalà in dolceforte** con cioccolato fondente, uvetta, pinoli e cipolla rossa caramellata, **prezzo in giallo**, da decidere.
+  - **Allergeni** dei piatti nuovi dedotti dagli ingredienti, con il sedano in ogni piatto, da far confermare alla cucina: polpo 7 · 9 · 14; medaglioni 2 · 3 · 9; risotto 2 · 7 · 9 · 12; baccalà 4 · 9. I pinoli non rientrano nella frutta a guscio del Reg. UE 1169/2011.
+  - **A3**: per far stare i piatti nuovi sono stati ridotti gli spazi tra i piatti e tra le sezioni (`genera_a3.py`), corpi invariati.
