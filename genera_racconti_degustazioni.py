@@ -19,7 +19,7 @@ def pagina(titolo, sotto, menu, fili, idea, tappe, chiusura, nota=""):
 {css}</head><body>
 <div class="testa">
   <img src="cusin-monogramma-blu.png" alt="Cusin">
-  <p class="eti">Percorso degustazione · versione definitiva</p>
+  <p class="eti">Il percorso · versione definitiva</p>
   <h1>{titolo}</h1>
   <p class="sotto">{sotto}</p>
 </div>
@@ -88,7 +88,7 @@ porto = pagina(
 
 vegetariana = pagina(
     "Livorno senza pesce",
-    "La degustazione vegetariana · dalla torta di ceci al cacciucco",
+    "Il percorso vegetariano · dalla torta di ceci al cacciucco",
     [("1", f"Cialda di ceci, {nb('lattuga di mare')}, {nb('oliva taggiasca')} e {nb('scorza di limone')}"),
      ("2", f"Cannolo di {nb('cavolo verza')} con robiola e pera, senape e {nb('olio al wakame')}"),
      ("3", f"Raviolo ripieno di {nb('ricotta (senza lattosio)')}, su {nb('crema di zucca')}, {nb('burro chiarificato')} alla salicornia"),

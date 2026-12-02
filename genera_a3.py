@@ -200,9 +200,9 @@ def documento(dati, colonne, servizio):
     <div class="nome"><img src="cusin-monogramma-blu.png" alt="Cusin"><div><h1>CUSIN</h1><p>La Carta · Autunno 2026</p></div></div>
     <div class="qr"><img src="qr-menu-lingue.png" alt="QR code"><div><p class="qr-it">Il menù nella vostra lingua</p><p>Menu in English · Deutsch · Français · Español</p></div></div>
   </header>
-  <p class="eti fascia">Le Degustazioni</p>
+  <p class="eti fascia">I Percorsi</p>
   <div class="tre">{"".join(degustazione(d) for d in dati["deg"])}</div>
-  <p class="nota-deg">I percorsi degustazione danno il meglio di sé quando li vive <span class="nb">tutto il tavolo</span> · Chiedete al nostro personale l'abbinamento al calice dalla <span class="nb">Carta dei Vini</span></p>
+  <p class="nota-deg">Ogni esperienza dà il meglio di sé quando la vive <span class="nb">tutto il tavolo</span> · Chiedete al nostro personale l'abbinamento al calice dalla <span class="nb">Carta dei Vini</span></p>
   <p class="eti fascia">La Carta</p>
   <div class="colonne" style="grid-template-columns: repeat({len(colonne)}, 1fr)">{"".join(colonna(c) for c in colonne)}</div>
   <footer class="piede-a3">

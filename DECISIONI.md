@@ -245,3 +245,9 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - **A3**: rimesse le spaziature originali tra piatti e sezioni, perché ora c'è posto (colonna più alta 133 mm su 143).
 - 02.12.2026 · ristorante · al posto di «Il menù degustazione è servito per l'intero tavolo», una formula più cortese: **«Vi consigliamo di condividere il percorso con tutto il tavolo · Best enjoyed by the whole table»**, in tutte e tre le degustazioni. Nell'A3: «Vi consigliamo di condividere i percorsi degustazione con tutto il tavolo».
 - 02.12.2026 · ristorante · frase definitiva delle degustazioni: **«Il percorso dà il meglio di sé quando lo vive tutto il tavolo · Best enjoyed by the whole table»**. Nell'A3: «I percorsi degustazione danno il meglio di sé quando li vive tutto il tavolo».
+- 02.12.2026 · ristorante · **«Percorso» al posto di «Degustazione»**, dopo un confronto con i nomi usati dai ristoranti stellati:
+  - etichetta sopra il nome: «Percorso · Tasting journey»;
+  - fascia dell'A3: «I Percorsi»;
+  - sottotitolo vegetariano: «Il percorso vegetariano: dalla torta di ceci al cacciucco» / «Our vegetarian tasting journey»;
+  - frase finale: «L'esperienza dà il meglio di sé quando la vive tutto il tavolo» (A3: «Ogni esperienza dà il meglio di sé…»);
+  - nei fogli per la sala: «Il percorso · versione definitiva».
