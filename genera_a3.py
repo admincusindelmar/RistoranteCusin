@@ -202,7 +202,7 @@ def documento(dati, colonne, servizio):
   </header>
   <p class="eti fascia">Le Degustazioni</p>
   <div class="tre">{"".join(degustazione(d) for d in dati["deg"])}</div>
-  <p class="nota-deg">I menù degustazione sono serviti per l'<span class="nb">intero tavolo</span> · Chiedete al nostro personale l'abbinamento al calice dalla <span class="nb">Carta dei Vini</span></p>
+  <p class="nota-deg">Vi consigliamo di condividere i percorsi degustazione con <span class="nb">tutto il tavolo</span> · Chiedete al nostro personale l'abbinamento al calice dalla <span class="nb">Carta dei Vini</span></p>
   <p class="eti fascia">La Carta</p>
   <div class="colonne" style="grid-template-columns: repeat({len(colonne)}, 1fr)">{"".join(colonna(c) for c in colonne)}</div>
   <footer class="piede-a3">

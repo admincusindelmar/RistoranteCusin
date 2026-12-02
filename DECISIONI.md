@@ -243,3 +243,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - **Approdo di mare** sbordava di circa 7 mm sotto il margine basso, con il piede a 831 pt invece di 811: ridotte le spaziature della pagina (`.deg.lunga`), corpi invariati. Ora tutte le 9 pagine hanno il piede a 811 pt.
   - **Crudo**: tolta la classe `densa` e aumentati gli spazi, perché senza maionesi extra e calici la pagina era vuota in fondo.
   - **A3**: rimesse le spaziature originali tra piatti e sezioni, perché ora c'è posto (colonna più alta 133 mm su 143).
+- 02.12.2026 · ristorante · al posto di «Il menù degustazione è servito per l'intero tavolo», una formula più cortese: **«Vi consigliamo di condividere il percorso con tutto il tavolo · Best enjoyed by the whole table»**, in tutte e tre le degustazioni. Nell'A3: «Vi consigliamo di condividere i percorsi degustazione con tutto il tavolo».
