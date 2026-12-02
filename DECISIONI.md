@@ -239,3 +239,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - **Servizio tappo 20** a bottiglia.
   - Nel menù non resta nessun giallo.
 - 02.12.2026 · ristorante · conferme: nella sfoglia del cappellino (Approdo di mare) ci sono le **uova**, quindi allergeni 1 · 3 · 4 · 7 · 8 · 9. La Cheesecake New York è senza lattosio: resta il 7, perché senza lattosio non vuol dire senza proteine del latte, come per la ricotta senza lattosio dei ravioli.
+- 02.12.2026 · **grafica delle pagine**:
+  - **Approdo di mare** sbordava di circa 7 mm sotto il margine basso, con il piede a 831 pt invece di 811: ridotte le spaziature della pagina (`.deg.lunga`), corpi invariati. Ora tutte le 9 pagine hanno il piede a 811 pt.
+  - **Crudo**: tolta la classe `densa` e aumentati gli spazi, perché senza maionesi extra e calici la pagina era vuota in fondo.
+  - **A3**: rimesse le spaziature originali tra piatti e sezioni, perché ora c'è posto (colonna più alta 133 mm su 143).

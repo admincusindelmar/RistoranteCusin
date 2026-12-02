@@ -261,13 +261,13 @@ p, li, h4 { text-wrap: pretty; }
 .colonne { flex: 1; min-height: 0; display: grid; column-gap: 8mm; }
 .col { min-height: 0; }
 .col + .col { border-left: 1px solid var(--filetto); margin-left: -4mm; padding-left: 4mm; }
-.sez-tit { font-weight: 500; font-size: 17pt; line-height: 1.1; display: flex; align-items: baseline; gap: 3mm; margin-bottom: 1.4mm; }
+.sez-tit { font-weight: 500; font-size: 17pt; line-height: 1.1; display: flex; align-items: baseline; gap: 3mm; margin-bottom: 2mm; }
 .sez-tit::after { content: ""; flex: 1; height: 1px; background: var(--champagne); align-self: center; }
 .sotto-tit { font-size: 13pt; margin-top: 2.5mm; }
-.fine-sez { height: 2.6mm; }
+.fine-sez { height: 4mm; }
 .segue { font-size: 8pt; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--secondario); margin-bottom: 1.5mm; }
 .segue em { font-style: italic; text-transform: none; letter-spacing: 0; font-size: 10pt; font-weight: 500; }
-.v { display: grid; grid-template-columns: 1fr 11mm; column-gap: 2mm; margin-bottom: .9mm; break-inside: avoid; }
+.v { display: grid; grid-template-columns: 1fr 11mm; column-gap: 2mm; margin-bottom: 1.6mm; break-inside: avoid; }
 .v h4 { font-weight: 600; font-size: 12pt; line-height: 1.15; }
 .v .pr { font-weight: 600; font-size: 12pt; line-height: 1.15; text-align: right; }
 .v.firma .tx { border-left: 1px solid var(--champagne); padding-left: 3mm; margin-left: calc(-3mm - 1px); }
@@ -290,7 +290,7 @@ p, li, h4 { text-wrap: pretty; }
 .passo .num { font-size: 13pt; letter-spacing: 0; margin-right: .8mm; }
 .mini { font-size: 7.5pt; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; margin: .6mm 0 .8mm; }
 .incluse { margin-bottom: 1.4mm; }
-.nota { font-size: 10pt; line-height: 1.2; color: var(--secondario); margin: .4mm 0 1.2mm; }
+.nota { font-size: 10pt; line-height: 1.2; color: var(--secondario); margin: .4mm 0 1.6mm; }
 
 /* Piede: servizio, legenda degli allergeni, note di legge */
 .piede-a3 { border-top: 1px solid var(--filetto); padding-top: 2mm; margin-top: 2mm; text-align: center; }
