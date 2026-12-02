@@ -57,7 +57,7 @@ approdo = pagina("deg lunga", "Approdo di mare", "Dal mare aperto alla terra, in
   sez("Primi", "First courses", [
     voce(f"Cappellino al {nb('cavolo nero')}",
          f"Cappellino di {nb('sfoglia al cavolo nero')} fatto a mano, ripieno di pescato e {nb('mascarpone senza lattosio')}, saltato nel nostro {nb('burro alla nocciola')}",
-         f"Handmade {nb('cavolo nero')} pasta cappellino filled with {nb('catch of the day')} and {nb('lactose-free mascarpone')}, tossed in our own {nb('hazelnut butter')}", "1 · 4 · 7 · 8 · 9"),
+         f"Handmade {nb('cavolo nero')} pasta cappellino filled with {nb('catch of the day')} and {nb('lactose-free mascarpone')}, tossed in our own {nb('hazelnut butter')}", "1 · 3 · 4 · 7 · 8 · 9"),
     voce(f"Risotto al {nb('gambero rosso')}",
          f"Risotto carnaroli al {nb('gambero rosso')}, saltato con il nostro {nb('burro al caffè')}",
          f"Carnaroli risotto with {nb('red prawn')}, finished with our own {nb('coffee butter')}", "2 · 7 · 9 · 12")]),

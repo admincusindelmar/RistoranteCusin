@@ -238,3 +238,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - **Secondi**: Baccalà in dolceforte **24**; **Il gran fritto di mare della Zia 27**; Cacciucco vegetale **23,80**.
   - **Servizio tappo 20** a bottiglia.
   - Nel menù non resta nessun giallo.
+- 02.12.2026 · ristorante · conferme: nella sfoglia del cappellino (Approdo di mare) ci sono le **uova**, quindi allergeni 1 · 3 · 4 · 7 · 8 · 9. La Cheesecake New York è senza lattosio: resta il 7, perché senza lattosio non vuol dire senza proteine del latte, come per la ricotta senza lattosio dei ravioli.
