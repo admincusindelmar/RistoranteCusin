@@ -174,3 +174,15 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - 30.11.2026 · ristorante · **percorso degustazione, tre esperienze**: «Il filo rosso», «Approdo» (consigliata) e «Fuoco lento», con il racconto per la sala piatto per piatto. `sorgenti/percorso-tre-esperienze.html` → `pdf/Percorso-degustazione_Tre-esperienze.pdf`. Il gin del tonno è di produzione Cusin, con ginepro, rosmarino, agrumi, timo limonato, cardamomo, coriandolo, origano e basilico. Provenienze confermate: tonno dalla Sicilia o dalle isole, capperi toscani. La «tortilla» è in realtà una sfoglia croccante tirata a mano: lega il primo piatto al raviolino.
 - 30.11.2026 · ristorante · la sfoglia croccante del primo piatto è di **Timilia** (grano duro antico siciliano), non di farina 00. Aggiunta al menù e ai racconti del percorso.
 - 30.11.2026 · ristorante · **seconda degustazione, tre esperienze**: «Porto franco» (consigliata), «Il calore» e «Si apre, si chiude». Ognuna è valutata con i due secondi possibili: A spigola a portafoglio, B pesce alla mediterranea in salsa rossa. `sorgenti/percorso-2-tre-esperienze.html` → `pdf/Percorso-degustazione-2_Tre-esperienze.pdf`. Consiglio: «Porto franco» con il secondo B. Confermati: pecorino toscano, tartufo nero, e il secondo è spigola in tutte e due le versioni.
+- 02.12.2026 · ristorante · **degustazioni definitive** (`genera_racconti_degustazioni.py` → `sorgenti/racconto-*.html` → `pdf/Approdo-di-mare_definitivo.pdf` e `pdf/Porto-franco_definitivo.pdf`):
+  - **Porto franco**: secondo scelto, la spigola alla mediterranea in salsa rossa con capperi e olive.
+  - **Approdo di mare**, menù nuovo:
+    1. gambero rosso di Mazara, sfoglia salata di Timilia, olio al basilico, maionese agli agrumi;
+    2. tonno caramellato al miele, rum, mirtilli, scorza di limone e gel al mandarino (non più gin e capperi);
+    3. seppia su fondo bruno di cipolla e cipolla croccante;
+    4. cappellino di sfoglia al cavolo nero, ripieno di pescato e mascarpone senza lattosio, nel burro alla nocciola;
+    5. risotto al gambero rosso con burro al caffè;
+    6. ricciola laccata al burro agli aromi toscani, rosa di patate, crumble di guanciale;
+    7. semifreddo di barbabietola con cremoso di riso all'erborinato.
+
+    I tre burri sono di produzione Cusin e diventano un filo del racconto. Il gin non c'è più, quindi è tolto dal racconto.
