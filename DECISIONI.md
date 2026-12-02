@@ -200,3 +200,9 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - 02.12.2026 · ristorante · la salsa rossa della spigola è una salsa di pomodoro: in inglese «tomato sauce».
 - 02.12.2026 · ristorante · **Vegetariana di Mare, tre esperienze**: «Livorno senza pesce» (consigliata, dalla torta di ceci al cacciucco), «L'orto del mare» e «Sapore di mare». Partono dal menù in `sorgenti/menu.html`. `sorgenti/percorso-vegetariana-tre-esperienze.html` → `pdf/Vegetariana-di-Mare_Tre-esperienze.pdf`.
 - 02.12.2026 · ristorante · scelta per la Vegetariana di Mare: **«Livorno senza pesce»**, menù invariato. Racconto definitivo in `pdf/Livorno-senza-pesce_definitivo.pdf` (da `genera_racconti_degustazioni.py`).
+- 02.12.2026 · ristorante · **cambio delle degustazioni**:
+  - «Approdo di mare» prende il posto di Stella di Mare;
+  - «Porto franco» prende il posto di Primo Fiore;
+  - la Vegetariana di Mare resta.
+
+  Dal racconto della vegetariana è tolto il riferimento a Stella di Mare. Il menù A4/A3 (`sorgenti/menu.html`) contiene ancora le degustazioni vecchie: va aggiornato quando Approdo e Porto franco avranno prezzi e allergeni confermati.
