@@ -34,7 +34,7 @@ def pagina(cls, titolo, sotto, en, sezioni, prezzo, piede):
 {"".join(sezioni)}    <div class="filetto-corto"></div>
     <div>
       <div class="prezzo-deg"><b>{prezzo}</b><span>{nb("a persona")}<br><em>{nb("per person")}</em></span></div>
-      <p class="nota">Vi consigliamo di condividere il percorso con {nb("tutto il tavolo")} · <span class="tr-in">Best enjoyed by the {nb("whole table")}</span></p>
+      <p class="nota">Il percorso dà il meglio di sé quando lo vive {nb("tutto il tavolo")} · <span class="tr-in">Best enjoyed by the {nb("whole table")}</span></p>
       <p class="nota">Chiedete al nostro personale l'abbinamento al calice dalla {nb("Carta dei Vini")}</p><p class="tr" style="margin-top:0">Ask our staff for a {nb("wine-by-the-glass")} pairing from our {nb("Wine List")}</p>
     </div>
   </div>
