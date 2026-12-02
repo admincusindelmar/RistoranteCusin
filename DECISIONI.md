@@ -197,3 +197,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - ci sono i solfiti: aggiunto il 12 al tonno (rum) e al risotto.
 
   Ancora da confermare: le uova nella sfoglia del cappellino e nel tagliolino.
+- 02.12.2026 · ristorante · la salsa rossa della spigola è una salsa di pomodoro: in inglese «tomato sauce».

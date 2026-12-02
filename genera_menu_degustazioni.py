@@ -87,7 +87,7 @@ porto = pagina("deg", "Porto franco", "I sapori arrivati dal mare, in quattro te
   sez("Secondo", "Main course", [
     voce("Spigola alla mediterranea",
          f"Spigola alla mediterranea in {nb('salsa rossa')} con capperi e olive",
-         f"{nb('Mediterranean-style')} sea bass in {nb('red sauce')} with capers and olives", "4 · 9")])],
+         f"{nb('Mediterranean-style')} sea bass in {nb('tomato sauce')} with capers and olives", "4 · 9")])],
   TBD_PREZZO, "Cusin · Porto franco")
 
 (QUI / "sorgenti" / "menu-degustazioni-inverno.html").write_text(head + approdo + porto + "\n</body>\n</html>\n")
