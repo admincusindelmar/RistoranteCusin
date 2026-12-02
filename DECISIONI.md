@@ -225,3 +225,16 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - **A3**: la colonna di Approdo è più larga (1.75fr 1.1fr .85fr) e gli spazi del riquadro delle degustazioni sono ridotti, corpi invariati.
   - Le PNG delle pagine (`pdf/png-pagine/`) non sono ancora rifatte.
 - 02.12.2026 · ristorante · la degustazione vegetariana si chiama **«Livorno senza pesce»** (prima Vegetariana di Mare), con il sottotitolo «La degustazione vegetariana: dalla torta di ceci al cacciucco» / «Our vegetarian tasting menu: from chickpea torta to cacciucco». Cambiata nel menù A4 e A3 e nel racconto per la sala.
+- 02.12.2026 · ristorante · **prezzi e modifiche**:
+  - **Degustazioni**:
+    - Approdo di mare **65**;
+    - Livorno senza pesce invariata (45);
+    - **Porto franco 45**: tolto il butterfly di baccalà, aggiunta la **Cheesecake New York** come dolce finale (allergeni 3 · 7 dedotti, da confermare). Racconto per la sala aggiornato: senza il baccalà, il viaggio va dalle spezie a Livorno e finisce a New York, un'altra città di porto.
+  - **Primi**: Tagliolini al pepe e tartufo **20**; Risotto al Calasole **20**.
+  - **Crudo**:
+    - Ostrica del Doge **7,70**; Gambero rosso crudo **6,80**;
+    - tolte le maionesi da aggiungere (melone invernale, ostrica) e il passo 3 dei calici (Franciacorta, Champagne);
+    - sottotitolo ora «scegliete e abbinate».
+  - **Secondi**: Baccalà in dolceforte **24**; **Il gran fritto di mare della Zia 27**; Cacciucco vegetale **23,80**.
+  - **Servizio tappo 20** a bottiglia.
+  - Nel menù non resta nessun giallo.

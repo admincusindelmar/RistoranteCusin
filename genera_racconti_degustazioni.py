@@ -70,22 +70,21 @@ approdo = pagina(
 porto = pagina(
     "Porto franco",
     "I sapori arrivati dal mare, in quattro tempi",
-    [("1", f"Butterfly di baccalà e {nb('fonduta di pecorino toscano')}"),
-     ("2", f"Mazzancolle al curry e mandarino su {nb('anello di melone')} grigliato"),
-     ("3", f"Tagliolino artigianale al pepe, mazzancolle e {nb('tartufo nero')}"),
-     ("4", f"Spigola alla mediterranea in {nb('salsa rossa')} con capperi e olive")],
-    [("Il baccalà e Livorno", "il baccalà apre il percorso (1), la salsa rossa lo chiude (4): è il sapore della tradizione livornese."),
-     ("Merci arrivate dal mare", "il baccalà dai mari del Nord, il curry e il pepe dalle vie delle spezie. Livorno è stata per secoli un porto franco, aperto alle merci di tutto il mondo."),
-     ("Le mazzancolle tornano due volte", "speziate e dolci con curry e mandarino (2), poi con pepe e tartufo nero nel tagliolino (3)."),
-     ("Un «cacio e pepe» diviso in due", "il pecorino toscano apre il percorso (1), il pepe arriva nel tagliolino (3)."),
-     ("La terra toscana", "il pecorino toscano (1) e il tartufo nero (3) accolgono le merci arrivate da lontano.")],
-    "Livorno è nata come porto aperto al mondo: qui arrivavano il baccalà dal Nord, le spezie dall'Oriente, gli agrumi. Il percorso racconta i sapori che il mare ha portato in città, e come Livorno li ha fatti suoi.",
-    [("1", "Butterfly di baccalà e fonduta di pecorino toscano", "Il primo carico arriva dai mari del Nord: il baccalà, che a Livorno è di casa da secoli. Lo apriamo a farfalla e lo accompagniamo con una fonduta di pecorino toscano."),
-     ("2", "Mazzancolle, curry e mandarino", "Dalle vie delle spezie arriva il curry: lo addolciamo con il mandarino e con il melone passato sulla griglia."),
-     ("3", "Tagliolino al pepe, mazzancolle e tartufo nero", "Il pepe, la spezia più preziosa dei mercanti, incontra il tartufo nero della nostra terra. E tornano le mazzancolle del piatto di prima."),
-     ("4", "Spigola alla mediterranea", "Siamo a casa: la spigola in salsa rossa con capperi e olive, il sapore caldo del Mediterraneo che a Livorno conosciamo bene, come il baccalà da cui siamo partiti.")],
-    "<b>Perché funziona.</b> Racconta Livorno senza dirlo apertamente e dà un senso a ingredienti lontani tra loro, come baccalà, curry e tartufo. Il secondo in salsa rossa chiude il cerchio aperto dal baccalà.")
-
+    [("1", f"Mazzancolle al curry e mandarino su {nb('anello di melone')} grigliato"),
+     ("2", f"Tagliolino artigianale al pepe, mazzancolle e {nb('tartufo nero')}"),
+     ("3", f"Spigola alla mediterranea in {nb('salsa rossa')} con capperi e olive"),
+     ("4", f"Cheesecake New York, {nb('senza lattosio')} e {nb('senza glutine')}")],
+    [("Merci arrivate dal mare", "il curry e il pepe dalle vie delle spezie, gli agrumi del mandarino. Livorno è stata per secoli un porto franco, aperto alle merci di tutto il mondo."),
+     ("Le mazzancolle tornano due volte", "speziate e dolci con curry e mandarino (1), poi con pepe e tartufo nero nel tagliolino (2)."),
+     ("Le spezie scaldano", "il curry (1) e il pepe (2): il calore che cresce, prima del ritorno a casa."),
+     ("La terra toscana", "il tartufo nero (2) accoglie le spezie arrivate da lontano."),
+     ("Da un porto all'altro", "il percorso parte dalle spezie dell'Oriente, passa da Livorno con la spigola alla mediterranea (3) e finisce con un dolce di un'altra grande città di porto, New York (4).")],
+    "Livorno è nata come porto aperto al mondo: qui arrivavano le spezie dall'Oriente, gli agrumi, le merci di ogni paese. Il percorso racconta i sapori che il mare ha portato in città, come Livorno li ha fatti suoi, e come da un porto si può arrivare fino all'altra sponda dell'oceano.",
+    [("1", "Mazzancolle, curry e mandarino", "Dalle vie delle spezie arriva il curry: lo addolciamo con il mandarino e con il melone passato sulla griglia."),
+     ("2", "Tagliolino al pepe, mazzancolle e tartufo nero", "Il pepe, la spezia più preziosa dei mercanti, incontra il tartufo nero della nostra terra. E tornano le mazzancolle del piatto di prima."),
+     ("3", "Spigola alla mediterranea", "Siamo a casa: la spigola in salsa di pomodoro con capperi e olive, il sapore caldo del Mediterraneo che a Livorno conosciamo bene."),
+     ("4", "Cheesecake New York", "Si chiude con un altro porto, dall'altra parte dell'oceano: la cheesecake di New York, nella nostra versione senza lattosio e senza glutine.")],
+    "<b>Perché funziona.</b> Racconta Livorno senza dirlo apertamente e dà un senso a ingredienti lontani tra loro, come curry, pepe e tartufo. Il dolce finale porta il viaggio da un porto all'altro.")
 
 vegetariana = pagina(
     "Livorno senza pesce",

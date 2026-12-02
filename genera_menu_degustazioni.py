@@ -69,14 +69,11 @@ approdo = pagina("deg lunga", "Approdo di mare", "Dal mare aperto alla terra, in
     voce("Semifreddo di barbabietola",
          f"Semifreddo di barbabietola con {nb('cremoso di riso')} all'erborinato",
          f"{nb('Beetroot semifreddo')} with {nb('blue cheese')} {nb('rice cream')}", "7 · 9")])],
-  TBD_PREZZO, "Cusin · Approdo di mare")
+  "65", "Cusin · Approdo di mare")
 
 porto = pagina("deg", "Porto franco", "I sapori arrivati dal mare, in quattro tempi",
   "The flavours that came from the sea, in four moments", [
-  sez("Antipasti", "Starters", [
-    voce("Baccalà e pecorino",
-         f"Butterfly di baccalà e {nb('fonduta di pecorino toscano')}",
-         f"{nb('Butterflied salt cod')} with {nb('Tuscan pecorino')} fondue", "4 · 7 · 9"),
+  sez("Antipasto", "Starter", [
     voce("Mazzancolle e curry",
          f"Mazzancolle al curry e mandarino su {nb('anello di melone')} grigliato",
          f"{nb('King prawns')} with curry and mandarin on a {nb('grilled melon')} ring", "2 · 9")]),
@@ -87,8 +84,12 @@ porto = pagina("deg", "Porto franco", "I sapori arrivati dal mare, in quattro te
   sez("Secondo", "Main course", [
     voce("Spigola alla mediterranea",
          f"Spigola alla mediterranea in {nb('salsa rossa')} con capperi e olive",
-         f"{nb('Mediterranean-style')} sea bass in {nb('tomato sauce')} with capers and olives", "4 · 9")])],
-  TBD_PREZZO, "Cusin · Porto franco")
+         f"{nb('Mediterranean-style')} sea bass in {nb('tomato sauce')} with capers and olives", "4 · 9")]),
+  sez("Dolce", "Dessert", [
+    voce("Cheesecake New York",
+         f"Cheesecake New York, {nb('senza lattosio')} e {nb('senza glutine')}",
+         f"New York cheesecake, {nb('lactose-free')} and {nb('gluten-free')}", "3 · 7")])],
+  "45", "Cusin · Porto franco")
 
 (QUI / "sorgenti" / "menu-degustazioni-inverno.html").write_text(head + approdo + porto + "\n</body>\n</html>\n")
 print("scritto sorgenti/menu-degustazioni-inverno.html")
