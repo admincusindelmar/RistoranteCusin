@@ -83,7 +83,7 @@ porto = pagina("deg", "Porto franco", "I sapori arrivati dal mare, in quattro te
   sez("Primo", "First course", [
     voce("Tagliolino al pepe",
          f"Tagliolino artigianale al pepe, mazzancolle e {nb('tartufo nero')}",
-         f"Handmade {nb('pepper tagliolino')} with {nb('king prawns')} and {nb('black truffle')}", "1 · 2 · 9")]),
+         f"Handmade {nb('pepper tagliolino')} with {nb('king prawns')} and {nb('black truffle')}", "1 · 2 · 3 · 9")]),
   sez("Secondo", "Main course", [
     voce("Spigola alla mediterranea",
          f"Spigola alla mediterranea in {nb('salsa rossa')} con capperi e olive",

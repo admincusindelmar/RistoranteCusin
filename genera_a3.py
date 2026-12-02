@@ -238,24 +238,24 @@ p, li, h4 { text-wrap: pretty; }
 
 /* Etichette di fascia con i filetti champagne ai lati, come nelle degustazioni dell'A4 */
 .eti { font-size: 10.5pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; }
-.eti.fascia { display: flex; align-items: center; gap: 4mm; margin: 0 0 2.5mm; }
+.eti.fascia { display: flex; align-items: center; gap: 4mm; margin: 0 0 2mm; }
 .eti.fascia::before, .eti.fascia::after { content: ""; flex: 1; height: 1px; background: var(--champagne); }
 
 /* Degustazioni in alto, una accanto all'altra */
-.tre { display: grid; grid-template-columns: 1.35fr 1fr 1fr; column-gap: 9mm; }
+.tre { display: grid; grid-template-columns: 1.75fr 1.1fr .85fr; column-gap: 9mm; }
 .deg + .deg { border-left: 1px solid var(--filetto); margin-left: -4.5mm; padding-left: 4.5mm; }
-.deg-testa { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5mm; }
+.deg-testa { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1mm; }
 .deg h3 { font-weight: 500; font-size: 19pt; line-height: 1; }
 .deg-sotto { font-style: italic; font-size: 10.5pt; color: var(--secondario); margin-top: .8mm; }
 .deg-prezzo { display: flex; align-items: baseline; gap: 2mm; }
 .deg-prezzo b { font-weight: 500; font-size: 22pt; line-height: 1; }
 .deg-prezzo span { font-size: 8pt; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
-.portata { display: grid; grid-template-columns: 19mm 1fr; column-gap: 2mm; margin-top: 1mm; }
+.portata { display: grid; grid-template-columns: 19mm 1fr; column-gap: 2mm; margin-top: .6mm; }
 .portata h5 { font-size: 7.5pt; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; padding-top: .9mm; }
 .portata ul { list-style: none; }
-.portata li { font-size: 10.5pt; line-height: 1.22; margin-bottom: .5mm; }
+.portata li { font-size: 10.5pt; line-height: 1.22; margin-bottom: .3mm; }
 .portata li b { font-weight: 600; }
-.nota-deg { text-align: center; font-size: 10pt; color: var(--secondario); margin: 1.5mm 0 3.5mm; }
+.nota-deg { text-align: center; font-size: 10pt; color: var(--secondario); margin: 1.2mm 0 2.5mm; }
 
 /* La carta in colonne */
 .colonne { flex: 1; min-height: 0; display: grid; column-gap: 8mm; }

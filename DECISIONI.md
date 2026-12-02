@@ -219,3 +219,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - **Secondi**: nuovo **Baccalà in dolceforte** con cioccolato fondente, uvetta, pinoli e cipolla rossa caramellata, **prezzo in giallo**, da decidere.
   - **Allergeni** dei piatti nuovi dedotti dagli ingredienti, con il sedano in ogni piatto, da far confermare alla cucina: polpo 7 · 9 · 14; medaglioni 2 · 3 · 9; risotto 2 · 7 · 9 · 12; baccalà 4 · 9. I pinoli non rientrano nella frutta a guscio del Reg. UE 1169/2011.
   - **A3**: per far stare i piatti nuovi sono stati ridotti gli spazi tra i piatti e tra le sezioni (`genera_a3.py`), corpi invariati.
+- 02.12.2026 · ristorante · **nel menù A4 e A3 le degustazioni sono ora Approdo di mare (pagina 1, al posto di Stella di Mare) e Porto franco (pagina 3, al posto di Primo Fiore)**; la Vegetariana di Mare resta. Pagine prese da `genera_menu_degustazioni.py`.
+  - **Prezzi in giallo**: li comunica il ristorante più avanti.
+  - Nel tagliolino di Porto franco c'è il 3 (uova), come nei tagliolini della carta.
+  - **A3**: la colonna di Approdo è più larga (1.75fr 1.1fr .85fr) e gli spazi del riquadro delle degustazioni sono ridotti, corpi invariati.
+  - Le PNG delle pagine (`pdf/png-pagine/`) non sono ancora rifatte.
