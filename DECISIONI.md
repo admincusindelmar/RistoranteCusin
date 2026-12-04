@@ -252,3 +252,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - frase finale: «L'esperienza dà il meglio di sé quando la vive tutto il tavolo» (A3: «Ogni esperienza dà il meglio di sé…»);
   - nei fogli per la sala: «Il percorso · versione definitiva».
 - 03.12.2026 · versione semplice dei tre percorsi, una pagina ciascuno, con i prezzi: `sorgenti/percorsi-semplici.html` → `pdf/Percorso_Approdo-di-mare.pdf`, `pdf/Percorso_Livorno-senza-pesce.pdf`, `pdf/Percorso_Porto-franco.pdf`. Stesse pagine del menù, ma con margini uguali ai lati (24 mm), perché non vanno nella cartella.
+- 04.12.2026 · `pdf/Menu-Approdo-Porto-franco_Stampa.pdf` ora è preso direttamente dalle pagine 2 e 4 del menù A4 (margini della cartella), non più dal file a parte.
