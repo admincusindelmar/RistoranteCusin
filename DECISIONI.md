@@ -255,3 +255,14 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - 04.12.2026 · `pdf/Menu-Approdo-Porto-franco_Stampa.pdf` ora è preso direttamente dalle pagine 2 e 4 del menù A4 (margini della cartella), non più dal file a parte.
 - 04.12.2026 · `pdf/Menu-Autunno-2026_Carta-e-Livorno-senza-pesce.pdf`: estratto dal menù A4 senza copertina, Approdo di mare, Porto franco e contorni. Restano Livorno senza pesce, antipasti, crudo, primi, secondi (5 pagine, con i numeri di pagina del menù completo).
 - 04.12.2026 · ristorante · **A3 per la cucina** (`genera_a3_cucina.py` → `pdf/Menu-Autunno-2026_A3_Cucina.pdf`): tutti i piatti dei tre percorsi e della carta, con ingredienti, allergeni e diciture, solo in italiano. Senza prezzi, QR code e servizi. In fondo c'è la legenda degli allergeni. I piatti senza allergeni indicati (tagliata, patate arrosto, insalate) riportano «nessuno indicato». Il corpo del testo si adatta da solo al foglio (ora 11,4 pt di base, nomi dei piatti a circa 14 pt).
+- 06.12.2026 · ristorante · **carta dei vini**, dal file Canva ricevuto. Due versioni:
+  - **Originale aggiornata** (`genera_carta_vini_originale.py`): stesso file con il fondo grigio tolto, 17 pagine, numerazione e indice rifatti. Pagine nuove nello stesso stile, costruite con intestazioni, bandiere e sagome delle regioni prese dalle pagine originali:
+    - Bianchi · Trentino Alto Adige (Cantina Terlano) e Lombardia (Ca' Brusade);
+    - Le mezze bottiglie (Vivi, Etichetta Bianca, Gewürztraminer Hofstätter; Karmis 37,5 copiato anche qui);
+    - Le bollicine · Lombardia (4 Freccianera).
+
+    Il Sancerre è aggiunto in fondo alla pagina della Francia.
+  - **Proposta Cusin** (`genera_carta_vini.py`): grafica del menù, bandiere, regioni sotto il paese, nomi corretti, il segno «novità», la sezione mezze bottiglie, il Dr. Fischer spostato in Germania.
+  - **Conferme del ristorante**: Vorberg 2024; mezze bottiglie Buonamico; Freccianera 25 è Blanc de Blancs; Freccianera Brut Nature è Chardonnay e Pinot nero.
+  - **Vitigni** verificati in `riferimenti/vini/2026-12-06_vini-da-aggiungere_ricerca.md`.
+  - **Prezzi dei vini nuovi in giallo**, da comunicare.

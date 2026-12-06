@@ -13,6 +13,10 @@ Chi lavora qui deve sapere tutto ciò che sapeva Carmine. Le decisioni e il loro
 - `genera_cloud.py` — la stessa cosa nell'ambiente cloud di Claude Code, dove Chrome non scarica da solo i caratteri: `python3 genera_cloud.py`.
 - `genera_a3.py` — genera il **menù A3** orizzontale, solo fronte e solo in italiano, leggendo piatti, prezzi e allergeni da `sorgenti/menu.html`: `python3 genera_a3.py`. L'A3 non si modifica a mano: si corregge `menu.html` e si rilanciano tutti e due gli script. `sorgenti/menu-a3.generato.html` lo riscrive lo script ogni volta.
 - `genera_a3_cucina.py` → `pdf/Menu-Autunno-2026_A3_Cucina.pdf` — l'A3 per la cucina: tutti i piatti con ingredienti e allergeni, solo in italiano, senza prezzi, QR e servizi. Legge `sorgenti/menu.html` come l'A3 di sala: si rilancia dopo ogni modifica del menù.
+- **Carta dei vini** (dal 06.12.2026), da `riferimenti/vini/2026-12-06_CartaVini2026-originale.pdf` (file Canva):
+  - `genera_carta_vini_originale.py` → `pdf/Carta-dei-Vini-2026_Originale-aggiornata.pdf`: la grafica originale senza fondo grigio, con i vini nuovi su pagine nello stesso stile;
+  - `genera_carta_vini.py` → `pdf/Carta-dei-Vini-2026_Proposta-Cusin.pdf`: la proposta nella grafica del menù.
+  I prezzi mancanti sono in giallo nei dati degli script.
 - `sorgenti/qr-menu-lingue.png` — il QR code dell'A3, che porta a https://www.cusindelmar.it/it/menu/ (in blu Cusin, fondo trasparente). L'originale ricevuto è in `riferimenti/2026-10-14_QR-menu-originale.jpg`.
 - `pdf/Menu-Autunno-2026_Stampa.pdf` — senza fondo, da stampare sulla carta avorio.
 - `pdf/Menu-Autunno-2026_A3_Stampa.pdf` — il menù A3, senza fondo.
