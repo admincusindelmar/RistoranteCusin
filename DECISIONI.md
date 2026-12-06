@@ -278,3 +278,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - per ogni vino tre righe (nome, vitigni e denominazione, gusto), con il prezzo a destra e il filetto verticale.
 
   Colori, carattere, margini (40/17 mm) e piede sono quelli del menù d'autunno: blu Cusin, filetti champagne, monogramma sull'indice. Sagome, bottiglia, bicchieri e bandiere sono presi dal file Canva (`sorgenti/vini-img/`). Per la Germania non c'era una bandiera: c'è un gagliardetto disegnato. L'impaginazione si calcola da sola (19 pagine).
+- 06.12.2026 · proposta della carta dei vini: le sagome delle regioni sono ritagliate di nuovo, con margine attorno e taglio automatico sul disegno (nessuna è tagliata), e messe tutte nello stesso riquadro (46×42 pt). Spaziature più strette: da 19 a 16 pagine.

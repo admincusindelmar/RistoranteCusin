@@ -197,7 +197,7 @@ SAGOME = {"Toscana": "toscana", "Trentino Alto Adige": "trentino", "Lombardia": 
           "Umbria": "umbria", "Liguria": "liguria", "Puglia": "puglia", "Sicilia": "sicilia", "Sardegna": "sardegna",
           "Marlborough": "nuovazelanda", "California": "california"}
 BANDIERE = {"Italia": "it", "Francia": "fr", "Nuova Zelanda": "nz", "Stati Uniti": "us"}
-Y0, YMAX = 108, 792          # area dei vini (pt)
+Y0, YMAX = 100, 798          # area dei vini (pt)
 
 CSS = """
 @page { size: 595.3pt 841.9pt; margin: 0; }
@@ -211,8 +211,8 @@ body { font-family: "Cormorant Garamond", Garamond, serif; color: #152b61; backg
 .filo { left: 196pt; top: 48.5pt; width: 334pt; height: 0; border-top: 1px solid #b8975a; }
 .sot { left: 215pt; top: 52pt; font-size: 15pt; font-style: italic; color: #675e53; letter-spacing: .06em; }
 .band { width: 52pt; height: 66pt; object-fit: contain; }
-.reg { left: 122pt; display: flex; align-items: center; gap: 12pt; height: 46pt; }
-.reg .m { width: 52pt; height: 46pt; -webkit-mask-repeat: no-repeat; -webkit-mask-position: left center; -webkit-mask-size: contain; }
+.reg { left: 122pt; display: flex; align-items: center; gap: 12pt; height: 42pt; }
+.reg .m { width: 46pt; height: 42pt; flex: none; -webkit-mask-repeat: no-repeat; -webkit-mask-position: center; -webkit-mask-size: contain; }
 .reg h2 { font-size: 21pt; font-weight: 600; }
 .reg .paese { font-size: 9pt; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #675e53; margin-left: 2pt; }
 .v { left: 122pt; width: 392pt; }
@@ -278,16 +278,16 @@ def impagina(pg):
         cur = {"sez": (tit, en), "voci": []}; y = Y0
         for paese, reg, vini in gruppi:
             for i, x in enumerate(vini):
-                h = hh[id(x)] + 9
-                serve = h + (62 if i == 0 else 0)
+                h = hh[id(x)] + 6
+                serve = h + (50 if i == 0 else 0)
                 if y + serve > YMAX:
                     pagine.append(cur); cur = {"sez": (tit, en), "voci": []}; y = Y0
                     if i > 0:
-                        cur["voci"].append(("reg", (paese, reg), y)); y += 62
+                        cur["voci"].append(("reg", (paese, reg), y)); y += 50
                 if i == 0 and reg:
-                    cur["voci"].append(("reg", (paese, reg), y)); y += 62
+                    cur["voci"].append(("reg", (paese, reg), y)); y += 50
                 cur["voci"].append(("vino", x, y, h)); y += h
-            y += 10
+            y += 6
         pagine.append(cur)
     return pagine
 
@@ -310,16 +310,16 @@ def pagina_html(p, num):
             mm = f'<div class="m" style="background:{col};-webkit-mask-image:url({dati("reg-" + m + ".png")})"></div>' if m else '<div class="m"></div>'
             nome = reg if paese[1] == "Italia" else reg
             pa = "" if paese[1] == "Italia" else f'<span class="paese">{paese[1]}</span>'
-            h += f'<div class="reg" style="top:{y + 2}pt">{mm}<h2>{nome}</h2>{pa}</div>'
+            h += f'<div class="reg" style="top:{y}pt">{mm}<h2>{nome}</h2>{pa}</div>'
             if paese[1] != paese_testa:
-                h += bandiera(paese[1], 498, y - 8)
+                h += bandiera(paese[1], 498, y - 12)
             if blocco:
                 righe.append(blocco)
             blocco = None
         else:
             hh = rest[0]
             h += f'<div class="v" style="top:{y}pt">{vino_html(d)}</div><div class="pz" style="top:{y + 16}pt">{prezzo(d["prezzo"])}</div>'
-            blocco = (blocco[0] if blocco else y - 3, y + hh - 9)
+            blocco = (blocco[0] if blocco else y - 3, y + hh - 6)
     if blocco:
         righe.append(blocco)
     for a, b in righe:
