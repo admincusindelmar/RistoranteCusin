@@ -191,28 +191,35 @@ CALICI = [("Calice di bianco", "8"), ("Calice di rosato", "8"), ("Calice di ross
           ("Calice di bollicina rosata", "10"), ("Calice di Franciacorta", "14"), ("Calice di Champagne", "23")]
 
 CSS = """
-@page { size: A4; margin: 11mm 17mm 16mm 40mm; }
+@page { size: A4; margin: 13mm 17mm 16mm 40mm; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: "Cormorant Garamond", Garamond, serif; font-weight: 500; font-variant-numeric: lining-nums; color: #152b61; background: #fff; }
-.nb { white-space: nowrap; }
 .tbd { background: #fff0a0; box-shadow: 0 0 0 1.5px #fff0a0; }
-.flag { font-family: "Noto Color Emoji"; font-size: 15px; margin-right: 2.5mm; vertical-align: 1px; }
-section.sez { break-before: page; }
-.testa { text-align: center; margin-bottom: 7mm; }
-.testa img { height: 9mm; display: block; margin: 0 auto 3.5mm; }
-.testa h1 { font-weight: 500; font-size: 36px; line-height: 38px; }
-.testa .en { font-style: italic; font-size: 15px; color: #675e53; margin-top: 1mm; }
-h2.reg { font-size: 12.5px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; display: flex; align-items: center; gap: 3mm; margin: 5mm 0 2.6mm; break-after: avoid; }
-h2.reg::after { content: ""; flex: 1; height: 1px; background: #d6c6a5; }
-.vino { display: grid; grid-template-columns: 1fr 14mm; column-gap: 4mm; margin-bottom: 2.6mm; break-inside: avoid; }
-.vino h3 { font-weight: 600; font-size: 17px; line-height: 19px; }
-.vino h3 .nuovo { font-size: 10px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #8a6d2f; margin-left: 2mm; vertical-align: 2px; }
-.vino .d { font-size: 14px; line-height: 17px; margin-top: .4mm; }
-.vino .g { font-size: 13px; line-height: 16px; font-style: italic; color: #675e53; }
-.vino .p { font-size: 16px; font-weight: 600; text-align: right; line-height: 19px; }
-.intro { font-size: 14.5px; line-height: 19px; text-align: center; max-width: 125mm; margin: 0 auto 6mm; }
-.intro i { display: block; color: #675e53; font-size: 13px; }
-.calici .vino h3 { font-weight: 500; }
+.flag { font-family: "Noto Color Emoji"; font-size: 13px; margin-right: 2.2mm; }
+section.sez { break-before: page; --acc: #b8975a; }
+section.bianchi { --acc: #b8975a; } section.rosati { --acc: #c27b7b; } section.bolle { --acc: #a99060; }
+section.bollerosa { --acc: #c27b7b; } section.champagne { --acc: #8a7a4a; } section.rossi { --acc: #7a2335; } section.mezze { --acc: #5d7a8c; }
+.testa { margin-bottom: 8mm; padding-bottom: 4mm; border-bottom: 1px solid var(--acc); display: flex; align-items: baseline; justify-content: space-between; }
+.testa .k { font-size: 10px; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; color: var(--acc); }
+.testa h1 { font-weight: 500; font-style: italic; font-size: 44px; line-height: 44px; margin-top: 1.5mm; }
+.testa .en { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #675e53; text-align: right; }
+h2.reg { display: flex; align-items: center; margin: 6mm 0 3mm; break-after: avoid; }
+h2.reg .r { font-style: italic; font-weight: 600; font-size: 21px; }
+h2.reg .p { font-size: 10px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #675e53; margin-left: 3mm; }
+.vino { margin-bottom: 3mm; break-inside: avoid; padding-left: 3mm; border-left: 2px solid transparent; }
+.vino.nuovo { border-left-color: var(--acc); }
+.riga { display: flex; align-items: baseline; gap: 2mm; }
+.riga h3 { font-weight: 700; font-size: 16.5px; line-height: 19px; }
+.riga .lead { flex: 1; border-bottom: 1px dotted rgba(21,43,97,.35); transform: translateY(-3px); }
+.riga .pz { font-weight: 700; font-size: 16.5px; }
+.vit { font-style: italic; font-size: 14px; line-height: 17px; }
+.den { font-size: 12.5px; line-height: 16px; color: #675e53; }
+.den .gu { font-size: 9.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--acc); margin-left: 2mm; white-space: nowrap; }
+.den .gu::before { content: "◆ "; font-size: 8px; }
+.intro { font-size: 14px; line-height: 19px; max-width: 128mm; margin: 0 0 6mm; }
+.intro i { display: block; color: #675e53; font-size: 12.5px; }
+.legenda { margin-top: 8mm; font-size: 13px; line-height: 20px; }
+.legenda b { font-size: 9.5px; letter-spacing: .2em; text-transform: uppercase; color: #a99060; }
 """
 
 HEAD = """<!doctype html><html lang="it"><head><meta charset="utf-8"><title>Cusin · Carta dei vini</title>
@@ -225,33 +232,55 @@ def prezzo(p):
 
 
 def vino_html(x):
-    nuovo = '<span class="nuovo">novità</span>' if x["nuovo"] else ""
-    g = " · ".join(t for t in (("Gusto: " + x["gusto"]) if x["gusto"] else "", x["nota"]) if t)
-    d = f'<p class="d">{x["dett"]}</p>' if x["dett"] else ""
-    gg = f'<p class="g">{g}</p>' if g else ""
-    return f'<div class="vino"><div><h3>{x["nome"]}{nuovo}</h3>{d}{gg}</div><div class="p">{prezzo(x["prezzo"])}</div></div>'
+    parti = x["dett"].split(" · ")
+    vit = parti[0] if parti else ""
+    den = " · ".join(parti[1:])
+    gusto = f'<span class="gu">{x["gusto"]}</span>' if x["gusto"] else ""
+    nota = f' · {x["nota"]}' if x["nota"] else ""
+    righe = ""
+    if vit:
+        righe += f'<p class="vit">{vit}</p>'
+    if den or gusto or nota:
+        righe += f'<p class="den">{den}{nota}{gusto}</p>'
+    cl = "vino nuovo" if x["nuovo"] else "vino"
+    return f'<div class="{cl}"><div class="riga"><h3>{x["nome"]}</h3><span class="lead"></span><span class="pz">{prezzo(x["prezzo"])}</span></div>{righe}</div>'
+
+
+CLASSI = {"I Bianchi": "bianchi", "Le mezze bottiglie": "mezze", "I Rosati": "rosati", "Le Bollicine": "bolle",
+          "Le Bollicine rosate": "bollerosa", "Champagne": "champagne", "I Rossi": "rossi"}
+
+
+def testa(tit, en):
+    return f'<div class="testa"><div><p class="k">Carta dei vini</p><h1>{tit}</h1></div><p class="en">{en}</p></div>'
 
 
 def contenuto():
-    out = [f'<section class="sez calici"><div class="testa"><img src="{(QUI/"sorgenti"/"cusin-monogramma-blu.png").as_uri()}" alt=""><h1>Al calice</h1><p class="en">By the glass</p></div>'
+    out = ['<section class="sez">' + testa("Al calice", "By the glass") +
            '<p class="intro">Per ogni tipologia, una selezione di etichette in rotazione. Prezzo per calice.<i>For each type, a rotating selection of labels. Price per glass.</i></p>'
            + "".join(vino_html(v(n, "", "", p)) for n, p in CALICI) + "</section>"]
     for tit, en, gruppi in CARTA:
-        h = f'<section class="sez"><div class="testa"><img src="{(QUI/"sorgenti"/"cusin-monogramma-blu.png").as_uri()}" alt=""><h1>{tit}</h1><p class="en">{en}</p></div>'
+        h = f'<section class="sez {CLASSI[tit]}">' + testa(tit, en)
         for paese, reg, vini in gruppi:
             if paese:
-                h += f'<h2 class="reg"><span class="flag">{paese[0]}</span>{reg if paese[1] == "Italia" else paese[1] + " · " + reg}</h2>'
+                h += (f'<h2 class="reg"><span class="flag">{paese[0]}</span><span class="r">{reg}</span>'
+                      f'<span class="p">{paese[1]}</span></h2>')
             h += "".join(vino_html(x) for x in vini)
         out.append(h + "</section>")
     return HEAD.format(css=CSS) + "".join(out) + "</body></html>"
 
 
 def indice(pagine):
-    righe = "".join(f'<div class="vino"><div><h3>{t}</h3></div><div class="p">{p}</div></div>' for t, p in pagine)
-    return HEAD.format(css=CSS.replace("margin: 11mm 17mm 16mm 40mm", "margin: 0")) + f"""<section style="padding: 60mm 17mm 11mm 40mm">
-<div class="testa"><img src="{(QUI/"sorgenti"/"cusin-monogramma-blu.png").as_uri()}" alt=""><h1>Carta dei vini</h1><p class="en">Wine list</p></div>
-<div style="max-width: 110mm; margin: 12mm auto 0">{righe}</div>
-<p class="intro" style="margin-top:14mm">Le etichette segnate «novità» sono entrate in carta questa stagione.<i>Labels marked «novità» are new this season.</i></p></section></body></html>"""
+    righe = "".join(f'<div class="vino"><div class="riga"><h3 style="font-weight:600">{t}</h3><span class="lead"></span><span class="pz">{p}</span></div></div>' for t, p in pagine)
+    leg = ("<p class='legenda'><b>Come leggere la carta</b><br>"
+           "Sotto il nome trovate i vitigni, poi la denominazione e la cantina. La parola colorata dice il carattere del vino: "
+           "fresco e sapido, morbido e rotondo, minerale, strutturato e persistente.<br>"
+           "Il filetto colorato accanto a un vino segna le etichette entrate in carta questa stagione.</p>")
+    return HEAD.format(css=CSS.replace("margin: 13mm 17mm 16mm 40mm", "margin: 0")) + f"""<section style="padding: 40mm 17mm 11mm 40mm">
+<img src="{(QUI/"sorgenti"/"cusin-monogramma-blu.png").as_uri()}" alt="" style="height:12mm;display:block;margin-bottom:8mm">
+<p style="font-size:10px;font-weight:700;letter-spacing:.32em;color:#a99060">CUSIN · ANTIGNANO</p>
+<h1 style="font-weight:500;font-style:italic;font-size:56px;line-height:58px;margin:2mm 0 1mm">Carta dei vini</h1>
+<p style="font-size:11px;letter-spacing:.24em;color:#675e53;margin-bottom:12mm">WINE LIST · 2026</p>
+<div style="max-width: 120mm">{righe}</div>{leg}</section></body></html>"""
 
 
 def main():

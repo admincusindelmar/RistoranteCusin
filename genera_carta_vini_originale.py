@@ -37,7 +37,7 @@ SANCERRE = [("Sancerre", "Sauvignon Blanc - Sancerre, Loira - Serge Laporte", "M
 MEZZE = [
     ("Toscana", [("Vivi", "Vermentino - IGT Toscana Tenuta del Buonamico - 37,5 cl", "Minerale", None),
                  ("Etichetta Bianca", "Trebbiano, P. Bianco, Malvasia, Semillon, Sauvignon - DOC - 37,5 cl", "Fresco e Sapido", None)]),
-    ("Trentino Alto Adige", [("Hofstatter", "Gewurztraminer - Tenuta Hofstatter - 37,5 cl", "Morbido e Rotondo", None)]),
+    ("Trentino Alto Adige", [("Hofstätter", "Gewürztraminer - Tenuta Hofstätter - 37,5 cl", "Morbido e Rotondo", None)]),
     ("Sardegna", [("Karmis", "Vermentino Vernaccia – IGT Sardegna Az Contini 37,5 CL", "Fresco e Sapido", "16")]),
 ]
 FRECCIANERA = [
@@ -46,12 +46,47 @@ FRECCIANERA = [
     ("Freccianera Brut Nature 2021", "Chardonnay, Pinot N. – DOCG Franciacorta, Fratelli Berlucchi", "Minerale - " + ZERO),
     ("Freccianera 25 Blanc de Blancs", "Blanc de Blancs Brut – DOCG Franciacorta, Fratelli Berlucchi", "Fresco e Sapido - " + BRUT),
 ]
+CORREZIONI = [("Viogner", "Viognier"), ("Gewurztraminer", "Gewürztraminer"), ("Muller", "Müller"),
+              ("Hofstatter", "Hofstätter"), ("Cremant", "Crémant"), ("Cuvee", "Cuvée"), ("Dom Perignon", "Dom Pérignon"),
+              ("Chateau", "Château"), ("Rosè", "Rosé"), ("Vielle Vignes", "Vieilles Vignes"),
+              ("Brut Carte Noir", "Grande Cuvée Brut"), ("Boularde Bauquaire", "Boulard-Bauquaire")]
+
+
+def correggi(t):
+    for a, b in CORREZIONI:
+        t = t.replace(a, b)
+    return t
+
+
+def stile(sp):
+    f = sp["font"]
+    peso = 700 if "Bold" in f else 300 if "Light" in f else 500 if "Medium" in f else 400
+    ital = f.endswith("I") or "Italic" in f
+    leggero = ";opacity:.82" if peso == 300 else ""      # il Light di Chrome esce un po' più scuro di quello di Canva
+    return f'font-weight:{peso};font-style:{"italic" if ital else "normal"};font-size:{sp["size"]:.2f}pt;color:#{sp["color"]:06x}{leggero}'
+
+
 INDICE = [("CALICI", "1"), ("BIANCHI", "2 - 7"), ("MEZZE BOTTIGLIE", "8"), ("ROSATI", "9"), ("BOLLICINE", "10 - 12"),
           ("BOLLICINE ROSATE", "13"), ("CHAMPAGNE", "14"), ("ROSSI", "15 - 16")]
 
 # sagome delle regioni (pagina originale 0-based, rettangolo da copiare)
 REG = {"trentino_g": (3, (112, 100, 470, 164)), "toscana_g": (2, (112, 100, 470, 164)),
        "sardegna_g": (5, (112, 220, 470, 297)), "lombardia_c": (9, (112, 278, 470, 342))}
+
+
+def ritaglio(W, pno, clip):
+    """Copia della pagina pno con il testo fuori dal ritaglio cancellato, così il PDF non si porta dietro testo nascosto."""
+    t = fitz.open()
+    t.insert_pdf(W, from_page=pno, to_page=pno)
+    p = t[0]
+    r = p.rect
+    c = fitz.Rect(clip)
+    for q in (fitz.Rect(r.x0, r.y0, r.x1, c.y0), fitz.Rect(r.x0, c.y1, r.x1, r.y1),
+              fitz.Rect(r.x0, c.y0, c.x0, c.y1), fitz.Rect(c.x1, c.y0, r.x1, c.y1)):
+        if q.width > 0 and q.height > 0:
+            p.add_redact_annot(q)
+    p.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_NONE)
+    return t
 
 
 def entry_html(y, nome, dett, gusto, prezzo):
@@ -78,10 +113,22 @@ def main():
     righe = []          # (pagina, x, y0, y1) linee dei prezzi da disegnare
     overlay = []        # html di ogni pagina
     stampe = {}         # pagina -> [(src_pno, clip, dy)]
+    correzioni = {}     # pagina -> rettangoli dei testi da sostituire
     for k, (tipo, ref) in enumerate(seq):
         h = ""
         if k > 0:
             h += f'<div class="num" style="top:797pt">{k}</div>'
+        if tipo == "orig":
+            for bl in W[ref].get_text("dict")["blocks"]:
+                for l in bl.get("lines", []):
+                    for sp in l["spans"]:
+                        nuovo = correggi(sp["text"])
+                        if nuovo != sp["text"]:
+                            x0, y0, x1, y1 = sp["bbox"]
+                            spazia = ' data-w="%.2f"' % (x1 - x0) if y0 < 80 else ""
+                            h += (f'<div class="cor"{spazia} style="left:{x0:.2f}pt;top:{y0:.2f}pt;line-height:{y1-y0:.2f}pt;{stile(sp)}">'
+                                  f'{nuovo.rstrip()}</div>')
+                            correzioni.setdefault(k, []).append(sp["bbox"])
         if tipo == "orig" and ref == 0:
             for i, (t, n) in enumerate(INDICE):
                 y = 470 + i * 36
@@ -133,16 +180,20 @@ def main():
 body { font-family: "Cormorant Garamond", serif; color: #191919; }
 .pg { position: relative; width: 595.5pt; height: 842.25pt; break-after: page; }
 .pg > div { position: absolute; white-space: nowrap; font-size: 14pt; line-height: 16.7pt; }
-.n { left: 122pt; font-weight: 700; } .d { left: 122pt; font-weight: 300; } .g { left: 122pt; font-weight: 300; font-style: italic; }
+.n { left: 122pt; font-weight: 700; } .d { left: 122pt; font-weight: 300; opacity: .82; } .g { left: 122pt; font-weight: 300; font-style: italic; opacity: .82; }
 .p { left: 524pt; width: 22pt; text-align: center; font-weight: 700; }
 .tbd { background: #fff0a0; padding: 0 3pt; }
 .num { left: 0; width: 595.5pt; text-align: center; font-weight: 300; font-size: 15pt !important; color: #231f20; }
 .ix { text-align: center; font-weight: 700; color: #58585a; }
 .tit { left: 215pt; font-weight: 700; font-size: 20.9pt !important; letter-spacing: .32em; }
+.cor { white-space: nowrap; }
 .sot { left: 215pt; font-weight: 300; font-size: 16pt !important; letter-spacing: .12em; }"""
     html = ('<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" '
             'href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,700;1,300&display=swap">'
-            f"<style>{css}</style></head><body>" + "".join(f'<div class="pg">{h}</div>' for h in overlay) + "</body></html>")
+            f"<style>{css}</style></head><body>" + "".join(f'<div class="pg">{h}</div>' for h in overlay) +
+            "<script>document.fonts.ready.then(()=>{for(const e of document.querySelectorAll('[data-w]')){"
+            "const n=e.textContent.length;const w=e.getBoundingClientRect().width*0.75;"
+            "e.style.letterSpacing=((parseFloat(e.dataset.w)-w)/Math.max(n-1,1))+'pt';}});</script></body></html>")
     OVER_HTML.write_text(html, encoding="utf-8")
     ov_pdf = QUI / "pdf" / "_overlay_vini.pdf"
     with sync_playwright() as pw:
@@ -164,12 +215,20 @@ body { font-family: "Cormorant Garamond", serif; color: #191919; }
                         for sp in l["spans"]:
                             if sp["text"].strip().isdigit() and sp["bbox"][1] > 780 and 250 < sp["bbox"][0] < 345:
                                 p.add_redact_annot(fitz.Rect(sp["bbox"]))
+            for r in correzioni.get(k, []):
+                p.add_redact_annot(fitz.Rect(r))
             p.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_NONE)
+            if ref == 5:        # Karmis 37,5 cl tolto dai bianchi della Sardegna: le voci sotto salgono di una riga
+                p.add_redact_annot(fitz.Rect(115, 350, 560, 612))
+                p.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_REMOVE_IF_TOUCHED)
+                clip = fitz.Rect(115, 404, 560, 612)
+                p.show_pdf_page(fitz.Rect(clip.x0, clip.y0 - 52, clip.x1, clip.y1 - 52), ritaglio(W, 5, clip), 0, clip=clip)
+                p.draw_line((521, 308.5), (521, 531), color=GRIGIO_RIGA, width=1.5)
         else:
             p = out.new_page(width=W[0].rect.width, height=W[0].rect.height)
             for pno, clip, dy in stampe[k]:
                 c = fitz.Rect(clip)
-                p.show_pdf_page(fitz.Rect(c.x0, c.y0 + dy, c.x1, c.y1 + dy), W, pno, clip=c)
+                p.show_pdf_page(fitz.Rect(c.x0, c.y0 + dy, c.x1, c.y1 + dy), ritaglio(W, pno, c), 0, clip=c)
             if ref == "mezze":
                 p.draw_line((212, 48.6), (530, 48.6), color=(0, 0, 0), width=0.9)
         for (kk, x, y0, y1) in righe:

@@ -266,3 +266,9 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   - **Conferme del ristorante**: Vorberg 2024; mezze bottiglie Buonamico; Freccianera 25 è Blanc de Blancs; Freccianera Brut Nature è Chardonnay e Pinot nero.
   - **Vitigni** verificati in `riferimenti/vini/2026-12-06_vini-da-aggiungere_ricerca.md`.
   - **Prezzi dei vini nuovi in giallo**, da comunicare.
+- 06.12.2026 · ristorante · **carta dei vini, seconda versione**:
+  - **Originale aggiornata**:
+    - il Karmis 37,5 cl è tolto dai bianchi della Sardegna (le voci sotto salgono) e resta solo nelle mezze bottiglie;
+    - nomi corretti anche nel file Canva: Viognier, Gewürztraminer, Müller, Hofstätter, Crémant, Cuvée, Dom Pérignon, Château, Rosé, Vieilles Vignes, Krug «Grande Cuvée Brut», Boulard-Bauquaire. I testi corretti sono riscritti nello stesso carattere e nella stessa posizione;
+    - nel PDF non resta testo nascosto.
+  - **Proposta Cusin, grafica nuova** (la prima non piaceva): stile da carta dei vini classica, con titolo in corsivo e colore per tipologia (oro bianchi, rosa rosati, champagne bollicine, bordeaux rossi). Ogni vino ha nome e prezzo uniti dai puntini, i vitigni in corsivo, poi denominazione e cantina, e il carattere del vino in maiuscoletto colorato. Un filetto colorato segna le novità. Sull'indice c'è una nota «Come leggere la carta».

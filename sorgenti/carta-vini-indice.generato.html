@@ -4,26 +4,35 @@
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: "Cormorant Garamond", Garamond, serif; font-weight: 500; font-variant-numeric: lining-nums; color: #152b61; background: #fff; }
-.nb { white-space: nowrap; }
 .tbd { background: #fff0a0; box-shadow: 0 0 0 1.5px #fff0a0; }
-.flag { font-family: "Noto Color Emoji"; font-size: 15px; margin-right: 2.5mm; vertical-align: 1px; }
-section.sez { break-before: page; }
-.testa { text-align: center; margin-bottom: 7mm; }
-.testa img { height: 9mm; display: block; margin: 0 auto 3.5mm; }
-.testa h1 { font-weight: 500; font-size: 36px; line-height: 38px; }
-.testa .en { font-style: italic; font-size: 15px; color: #675e53; margin-top: 1mm; }
-h2.reg { font-size: 12.5px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; display: flex; align-items: center; gap: 3mm; margin: 5mm 0 2.6mm; break-after: avoid; }
-h2.reg::after { content: ""; flex: 1; height: 1px; background: #d6c6a5; }
-.vino { display: grid; grid-template-columns: 1fr 14mm; column-gap: 4mm; margin-bottom: 2.6mm; break-inside: avoid; }
-.vino h3 { font-weight: 600; font-size: 17px; line-height: 19px; }
-.vino h3 .nuovo { font-size: 10px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #8a6d2f; margin-left: 2mm; vertical-align: 2px; }
-.vino .d { font-size: 14px; line-height: 17px; margin-top: .4mm; }
-.vino .g { font-size: 13px; line-height: 16px; font-style: italic; color: #675e53; }
-.vino .p { font-size: 16px; font-weight: 600; text-align: right; line-height: 19px; }
-.intro { font-size: 14.5px; line-height: 19px; text-align: center; max-width: 125mm; margin: 0 auto 6mm; }
-.intro i { display: block; color: #675e53; font-size: 13px; }
-.calici .vino h3 { font-weight: 500; }
-</style></head><body><section style="padding: 60mm 17mm 11mm 40mm">
-<div class="testa"><img src="file:///home/user/RistoranteCusin/sorgenti/cusin-monogramma-blu.png" alt=""><h1>Carta dei vini</h1><p class="en">Wine list</p></div>
-<div style="max-width: 110mm; margin: 12mm auto 0"><div class="vino"><div><h3>Al calice</h3></div><div class="p">1</div></div><div class="vino"><div><h3>I Bianchi</h3></div><div class="p">2</div></div><div class="vino"><div><h3>Le mezze bottiglie</h3></div><div class="p">6</div></div><div class="vino"><div><h3>I Rosati</h3></div><div class="p">7</div></div><div class="vino"><div><h3>Le Bollicine</h3></div><div class="p">8</div></div><div class="vino"><div><h3>Le Bollicine rosate</h3></div><div class="p">10</div></div><div class="vino"><div><h3>Champagne</h3></div><div class="p">11</div></div><div class="vino"><div><h3>I Rossi</h3></div><div class="p">12</div></div></div>
-<p class="intro" style="margin-top:14mm">Le etichette segnate «novità» sono entrate in carta questa stagione.<i>Labels marked «novità» are new this season.</i></p></section></body></html>
+.flag { font-family: "Noto Color Emoji"; font-size: 13px; margin-right: 2.2mm; }
+section.sez { break-before: page; --acc: #b8975a; }
+section.bianchi { --acc: #b8975a; } section.rosati { --acc: #c27b7b; } section.bolle { --acc: #a99060; }
+section.bollerosa { --acc: #c27b7b; } section.champagne { --acc: #8a7a4a; } section.rossi { --acc: #7a2335; } section.mezze { --acc: #5d7a8c; }
+.testa { margin-bottom: 8mm; padding-bottom: 4mm; border-bottom: 1px solid var(--acc); display: flex; align-items: baseline; justify-content: space-between; }
+.testa .k { font-size: 10px; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; color: var(--acc); }
+.testa h1 { font-weight: 500; font-style: italic; font-size: 44px; line-height: 44px; margin-top: 1.5mm; }
+.testa .en { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #675e53; text-align: right; }
+h2.reg { display: flex; align-items: center; margin: 6mm 0 3mm; break-after: avoid; }
+h2.reg .r { font-style: italic; font-weight: 600; font-size: 21px; }
+h2.reg .p { font-size: 10px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #675e53; margin-left: 3mm; }
+.vino { margin-bottom: 3mm; break-inside: avoid; padding-left: 3mm; border-left: 2px solid transparent; }
+.vino.nuovo { border-left-color: var(--acc); }
+.riga { display: flex; align-items: baseline; gap: 2mm; }
+.riga h3 { font-weight: 700; font-size: 16.5px; line-height: 19px; }
+.riga .lead { flex: 1; border-bottom: 1px dotted rgba(21,43,97,.35); transform: translateY(-3px); }
+.riga .pz { font-weight: 700; font-size: 16.5px; }
+.vit { font-style: italic; font-size: 14px; line-height: 17px; }
+.den { font-size: 12.5px; line-height: 16px; color: #675e53; }
+.den .gu { font-size: 9.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--acc); margin-left: 2mm; white-space: nowrap; }
+.den .gu::before { content: "◆ "; font-size: 8px; }
+.intro { font-size: 14px; line-height: 19px; max-width: 128mm; margin: 0 0 6mm; }
+.intro i { display: block; color: #675e53; font-size: 12.5px; }
+.legenda { margin-top: 8mm; font-size: 13px; line-height: 20px; }
+.legenda b { font-size: 9.5px; letter-spacing: .2em; text-transform: uppercase; color: #a99060; }
+</style></head><body><section style="padding: 40mm 17mm 11mm 40mm">
+<img src="file:///home/user/RistoranteCusin/sorgenti/cusin-monogramma-blu.png" alt="" style="height:12mm;display:block;margin-bottom:8mm">
+<p style="font-size:10px;font-weight:700;letter-spacing:.32em;color:#a99060">CUSIN · ANTIGNANO</p>
+<h1 style="font-weight:500;font-style:italic;font-size:56px;line-height:58px;margin:2mm 0 1mm">Carta dei vini</h1>
+<p style="font-size:11px;letter-spacing:.24em;color:#675e53;margin-bottom:12mm">WINE LIST · 2026</p>
+<div style="max-width: 120mm"><div class="vino"><div class="riga"><h3 style="font-weight:600">Al calice</h3><span class="lead"></span><span class="pz">1</span></div></div><div class="vino"><div class="riga"><h3 style="font-weight:600">I Bianchi</h3><span class="lead"></span><span class="pz">2</span></div></div><div class="vino"><div class="riga"><h3 style="font-weight:600">Le mezze bottiglie</h3><span class="lead"></span><span class="pz">7</span></div></div><div class="vino"><div class="riga"><h3 style="font-weight:600">I Rosati</h3><span class="lead"></span><span class="pz">8</span></div></div><div class="vino"><div class="riga"><h3 style="font-weight:600">Le Bollicine</h3><span class="lead"></span><span class="pz">9</span></div></div><div class="vino"><div class="riga"><h3 style="font-weight:600">Le Bollicine rosate</h3><span class="lead"></span><span class="pz">11</span></div></div><div class="vino"><div class="riga"><h3 style="font-weight:600">Champagne</h3><span class="lead"></span><span class="pz">12</span></div></div><div class="vino"><div class="riga"><h3 style="font-weight:600">I Rossi</h3><span class="lead"></span><span class="pz">13</span></div></div></div><p class='legenda'><b>Come leggere la carta</b><br>Sotto il nome trovate i vitigni, poi la denominazione e la cantina. La parola colorata dice il carattere del vino: fresco e sapido, morbido e rotondo, minerale, strutturato e persistente.<br>Il filetto colorato accanto a un vino segna le etichette entrate in carta questa stagione.</p></section></body></html>
