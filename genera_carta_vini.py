@@ -190,127 +190,194 @@ CARTA = [
 CALICI = [("Calice di bianco", "8"), ("Calice di rosato", "8"), ("Calice di rosso", "8"), ("Calice di bollicina bianca", "10"),
           ("Calice di bollicina rosata", "10"), ("Calice di Franciacorta", "14"), ("Calice di Champagne", "23")]
 
+IMG = QUI / "sorgenti" / "vini-img"
+COLORI = {"I Bianchi": "#e2cd86", "Le mezze bottiglie": "#e2cd86", "I Rosati": "#dcb0aa", "Le Bollicine": "#e6d6ac",
+          "Le Bollicine rosate": "#dcb0aa", "Champagne": "#8fa8c4", "I Rossi": "#8d3d4b"}
+SAGOME = {"Toscana": "toscana", "Trentino Alto Adige": "trentino", "Lombardia": "lombardia", "Veneto": "veneto",
+          "Umbria": "umbria", "Liguria": "liguria", "Puglia": "puglia", "Sicilia": "sicilia", "Sardegna": "sardegna",
+          "Marlborough": "nuovazelanda", "California": "california"}
+BANDIERE = {"Italia": "it", "Francia": "fr", "Nuova Zelanda": "nz", "Stati Uniti": "us"}
+Y0, YMAX = 108, 792          # area dei vini (pt)
+
 CSS = """
-@page { size: A4; margin: 13mm 17mm 16mm 40mm; }
+@page { size: 595.3pt 841.9pt; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: "Cormorant Garamond", Garamond, serif; font-weight: 500; font-variant-numeric: lining-nums; color: #152b61; background: #fff; }
+body { font-family: "Cormorant Garamond", Garamond, serif; color: #152b61; background: #fff; font-variant-numeric: lining-nums; }
+.pg { position: relative; width: 595.3pt; height: 841.9pt; overflow: hidden; break-after: page; }
+.pg > * { position: absolute; }
 .tbd { background: #fff0a0; box-shadow: 0 0 0 1.5px #fff0a0; }
-.flag { font-family: "Noto Color Emoji"; font-size: 13px; margin-right: 2.2mm; }
-section.sez { break-before: page; --acc: #b8975a; }
-section.bianchi { --acc: #b8975a; } section.rosati { --acc: #c27b7b; } section.bolle { --acc: #a99060; }
-section.bollerosa { --acc: #c27b7b; } section.champagne { --acc: #8a7a4a; } section.rossi { --acc: #7a2335; } section.mezze { --acc: #5d7a8c; }
-.testa { margin-bottom: 8mm; padding-bottom: 4mm; border-bottom: 1px solid var(--acc); display: flex; align-items: baseline; justify-content: space-between; }
-.testa .k { font-size: 10px; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; color: var(--acc); }
-.testa h1 { font-weight: 500; font-style: italic; font-size: 44px; line-height: 44px; margin-top: 1.5mm; }
-.testa .en { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #675e53; text-align: right; }
-h2.reg { display: flex; align-items: center; margin: 6mm 0 3mm; break-after: avoid; }
-h2.reg .r { font-style: italic; font-weight: 600; font-size: 21px; }
-h2.reg .p { font-size: 10px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #675e53; margin-left: 3mm; }
-.vino { margin-bottom: 3mm; break-inside: avoid; padding-left: 3mm; border-left: 2px solid transparent; }
-.vino.nuovo { border-left-color: var(--acc); }
-.riga { display: flex; align-items: baseline; gap: 2mm; }
-.riga h3 { font-weight: 700; font-size: 16.5px; line-height: 19px; }
-.riga .lead { flex: 1; border-bottom: 1px dotted rgba(21,43,97,.35); transform: translateY(-3px); }
-.riga .pz { font-weight: 700; font-size: 16.5px; }
-.vit { font-style: italic; font-size: 14px; line-height: 17px; }
-.den { font-size: 12.5px; line-height: 16px; color: #675e53; }
-.den .gu { font-size: 9.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--acc); margin-left: 2mm; white-space: nowrap; }
-.den .gu::before { content: "◆ "; font-size: 8px; }
-.intro { font-size: 14px; line-height: 19px; max-width: 128mm; margin: 0 0 6mm; }
-.intro i { display: block; color: #675e53; font-size: 12.5px; }
-.legenda { margin-top: 8mm; font-size: 13px; line-height: 20px; }
-.legenda b { font-size: 9.5px; letter-spacing: .2em; text-transform: uppercase; color: #a99060; }
+.bott { left: 131pt; top: 37pt; width: 66pt; height: 23pt; -webkit-mask-image: url(BOTT); -webkit-mask-repeat: no-repeat; -webkit-mask-position: left center; -webkit-mask-size: contain; }
+.tit { left: 215pt; top: 22pt; font-size: 21pt; font-weight: 600; letter-spacing: .32em; white-space: nowrap; }
+.filo { left: 196pt; top: 48.5pt; width: 334pt; height: 0; border-top: 1px solid #b8975a; }
+.sot { left: 215pt; top: 52pt; font-size: 15pt; font-style: italic; color: #675e53; letter-spacing: .06em; }
+.band { width: 52pt; height: 66pt; object-fit: contain; }
+.reg { left: 122pt; display: flex; align-items: center; gap: 12pt; height: 46pt; }
+.reg .m { width: 52pt; height: 46pt; -webkit-mask-repeat: no-repeat; -webkit-mask-position: left center; -webkit-mask-size: contain; }
+.reg h2 { font-size: 21pt; font-weight: 600; }
+.reg .paese { font-size: 9pt; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #675e53; margin-left: 2pt; }
+.v { left: 122pt; width: 392pt; }
+.v h3 { font-size: 13.5pt; line-height: 16pt; font-weight: 700; }
+.v h3 .nuovo { font-size: 7.5pt; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #b8975a; margin-left: 5pt; vertical-align: 1.5pt; }
+.v .d { font-size: 13pt; line-height: 15.5pt; font-weight: 400; }
+.v .g { font-size: 12pt; line-height: 15pt; font-style: italic; color: #675e53; }
+.pz { left: 522pt; width: 30pt; text-align: center; font-size: 13.5pt; font-weight: 700; }
+.riga { left: 518.5pt; width: 0; border-left: 1.2px solid #d6c6a5; }
+.piede { left: 113.4pt; width: 433.4pt; top: 806pt; border-top: 1px solid rgba(21,43,97,.25); padding-top: 6pt;
+  display: flex; justify-content: space-between; font-size: 8pt; letter-spacing: .24em; text-transform: uppercase; color: #675e53; }
+.de { width: 40pt; height: 56pt; background: linear-gradient(#111 0 33%, #d00 33% 66%, #fc0 66%); clip-path: polygon(0 0, 100% 0, 100% 82%, 50% 100%, 0 82%); }
+#misura { position: absolute; left: 0; top: 0; width: 392pt; }
 """
 
 HEAD = """<!doctype html><html lang="it"><head><meta charset="utf-8"><title>Cusin · Carta dei vini</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
 <style>{css}</style></head><body>"""
+
+
+def dati(nome):
+    import base64
+    return "data:image/png;base64," + base64.b64encode((IMG / nome).read_bytes()).decode()
 
 
 def prezzo(p):
     return p if p else '<span class="tbd">—</span>'
 
 
-def vino_html(x):
+def dett(x):
     parti = x["dett"].split(" · ")
-    vit = parti[0] if parti else ""
-    den = " · ".join(parti[1:])
-    gusto = f'<span class="gu">{x["gusto"]}</span>' if x["gusto"] else ""
-    nota = f' · {x["nota"]}' if x["nota"] else ""
-    righe = ""
-    if vit:
-        righe += f'<p class="vit">{vit}</p>'
-    if den or gusto or nota:
-        righe += f'<p class="den">{den}{nota}{gusto}</p>'
-    cl = "vino nuovo" if x["nuovo"] else "vino"
-    return f'<div class="{cl}"><div class="riga"><h3>{x["nome"]}</h3><span class="lead"></span><span class="pz">{prezzo(x["prezzo"])}</span></div>{righe}</div>'
+    return parti[0] + (" – " + ", ".join(parti[1:]) if len(parti) > 1 else "")
 
 
-CLASSI = {"I Bianchi": "bianchi", "Le mezze bottiglie": "mezze", "I Rosati": "rosati", "Le Bollicine": "bolle",
-          "Le Bollicine rosate": "bollerosa", "Champagne": "champagne", "I Rossi": "rossi"}
+def vino_html(x):
+    nuovo = '<span class="nuovo">novità</span>' if x["nuovo"] else ""
+    g = "Gusto al palato: " + x["gusto"] if x["gusto"] else ""
+    if x["nota"]:
+        g = (g + " - " if g else "") + x["nota"][0].upper() + x["nota"][1:]
+    d = f'<p class="d">{dett(x)}</p>' if x["dett"] else ""
+    gg = f'<p class="g">{g}</p>' if g else ""
+    return f'<h3>{x["nome"]}{nuovo}</h3>{d}{gg}'
 
 
-def testa(tit, en):
-    return f'<div class="testa"><div><p class="k">Carta dei vini</p><h1>{tit}</h1></div><p class="en">{en}</p></div>'
+def bandiera(paese, left, top):
+    if paese == "Germania":
+        return f'<div class="de" style="left:{left + 6}pt;top:{top + 4}pt"></div>'
+    return f'<img class="band" src="{(IMG / ("bandiera-" + BANDIERE[paese] + ".png")).as_uri()}" style="left:{left}pt;top:{top}pt">'
 
 
-def contenuto():
-    out = ['<section class="sez">' + testa("Al calice", "By the glass") +
-           '<p class="intro">Per ogni tipologia, una selezione di etichette in rotazione. Prezzo per calice.<i>For each type, a rotating selection of labels. Price per glass.</i></p>'
-           + "".join(vino_html(v(n, "", "", p)) for n, p in CALICI) + "</section>"]
+def misura(pg, html_blocchi):
+    pg.set_content(HEAD.format(css=CSS) + '<div id="misura">' + "".join(f'<div class="v" style="position:static">{h}</div>' for h in html_blocchi) + "</div></body></html>")
+    pg.evaluate("document.fonts.ready")
+    return pg.evaluate("[...document.querySelectorAll('#misura > .v')].map(e => e.getBoundingClientRect().height * 0.75)")
+
+
+def impagina(pg):
+    pagine = []   # ogni pagina: dict(sezione, voci: [(tipo, dati, y)])
     for tit, en, gruppi in CARTA:
-        h = f'<section class="sez {CLASSI[tit]}">' + testa(tit, en)
+        tutti = [x for _, _, vini in gruppi for x in vini]
+        alt = misura(pg, [vino_html(x) for x in tutti])
+        hh = dict(zip(map(id, tutti), alt))
+        cur = {"sez": (tit, en), "voci": []}; y = Y0
         for paese, reg, vini in gruppi:
-            if paese:
-                h += (f'<h2 class="reg"><span class="flag">{paese[0]}</span><span class="r">{reg}</span>'
-                      f'<span class="p">{paese[1]}</span></h2>')
-            h += "".join(vino_html(x) for x in vini)
-        out.append(h + "</section>")
-    return HEAD.format(css=CSS) + "".join(out) + "</body></html>"
+            for i, x in enumerate(vini):
+                h = hh[id(x)] + 9
+                serve = h + (62 if i == 0 else 0)
+                if y + serve > YMAX:
+                    pagine.append(cur); cur = {"sez": (tit, en), "voci": []}; y = Y0
+                    if i > 0:
+                        cur["voci"].append(("reg", (paese, reg), y)); y += 62
+                if i == 0 and reg:
+                    cur["voci"].append(("reg", (paese, reg), y)); y += 62
+                cur["voci"].append(("vino", x, y, h)); y += h
+            y += 10
+        pagine.append(cur)
+    return pagine
 
 
-def indice(pagine):
-    righe = "".join(f'<div class="vino"><div class="riga"><h3 style="font-weight:600">{t}</h3><span class="lead"></span><span class="pz">{p}</span></div></div>' for t, p in pagine)
-    leg = ("<p class='legenda'><b>Come leggere la carta</b><br>"
-           "Sotto il nome trovate i vitigni, poi la denominazione e la cantina. La parola colorata dice il carattere del vino: "
-           "fresco e sapido, morbido e rotondo, minerale, strutturato e persistente.<br>"
-           "Il filetto colorato accanto a un vino segna le etichette entrate in carta questa stagione.</p>")
-    return HEAD.format(css=CSS.replace("margin: 13mm 17mm 16mm 40mm", "margin: 0")) + f"""<section style="padding: 40mm 17mm 11mm 40mm">
-<img src="{(QUI/"sorgenti"/"cusin-monogramma-blu.png").as_uri()}" alt="" style="height:12mm;display:block;margin-bottom:8mm">
-<p style="font-size:10px;font-weight:700;letter-spacing:.32em;color:#a99060">CUSIN · ANTIGNANO</p>
-<h1 style="font-weight:500;font-style:italic;font-size:56px;line-height:58px;margin:2mm 0 1mm">Carta dei vini</h1>
-<p style="font-size:11px;letter-spacing:.24em;color:#675e53;margin-bottom:12mm">WINE LIST · 2026</p>
-<div style="max-width: 120mm">{righe}</div>{leg}</section></body></html>"""
+def pagina_html(p, num):
+    tit, en = p["sez"]
+    col = COLORI[tit]
+    paesi = [d[0][1] for t, d, *_ in p["voci"] if t == "reg" and d[0]]
+    paese_testa = paesi[0] if paesi else "Italia"
+    h = (f'<div class="bott" style="background:{col}"></div><div class="tit">{tit.upper()}</div><div class="filo"></div>'
+         f'<div class="sot">{en}</div>' + bandiera(paese_testa, 498, 36))
+    blocco = None
+    righe = []
+    for t, d, y, *rest in p["voci"]:
+        if t == "reg":
+            paese, reg = d
+            if paese is None:
+                continue
+            m = SAGOME.get(reg, "francia" if paese[1] == "Francia" else None)
+            mm = f'<div class="m" style="background:{col};-webkit-mask-image:url({dati("reg-" + m + ".png")})"></div>' if m else '<div class="m"></div>'
+            nome = reg if paese[1] == "Italia" else reg
+            pa = "" if paese[1] == "Italia" else f'<span class="paese">{paese[1]}</span>'
+            h += f'<div class="reg" style="top:{y + 2}pt">{mm}<h2>{nome}</h2>{pa}</div>'
+            if paese[1] != paese_testa:
+                h += bandiera(paese[1], 498, y - 8)
+            if blocco:
+                righe.append(blocco)
+            blocco = None
+        else:
+            hh = rest[0]
+            h += f'<div class="v" style="top:{y}pt">{vino_html(d)}</div><div class="pz" style="top:{y + 16}pt">{prezzo(d["prezzo"])}</div>'
+            blocco = (blocco[0] if blocco else y - 3, y + hh - 9)
+    if blocco:
+        righe.append(blocco)
+    for a, b in righe:
+        h += f'<div class="riga" style="top:{a}pt;height:{b - a}pt"></div>'
+    h += f'<div class="piede"><span>Cusin · Carta dei vini</span><span>{num}</span></div>'
+    return f'<div class="pg">{h}</div>'
+
+
+def calici_html():
+    h = (f'<img src="{(IMG / "calici.png").as_uri()}" style="left:122pt;top:75pt;width:138pt">'
+         '<div class="tit" style="left:122pt;top:24pt">SERVIZIO</div><div class="sot" style="left:122pt;top:52pt">Service</div>'
+         '<div class="filo" style="left:122pt;top:48.5pt;width:408pt"></div>'
+         '<h2 style="left:122pt;top:225pt;font-size:17pt;font-weight:600">Al calice <span style="font-weight:400;font-style:italic;color:#675e53">· By the glass</span></h2>'
+         '<p style="left:122pt;top:252pt;width:400pt;font-size:13pt;line-height:17pt">Per ogni tipologia una selezione di etichette in rotazione. Prezzo per calice.'
+         '<br><i style="color:#675e53">For each type a selection of rotating labels. Price per glass.</i></p>')
+    y = 330
+    for n, p in CALICI:
+        h += f'<div class="v" style="top:{y}pt"><h3 style="font-weight:600">{n}</h3></div><div class="pz" style="top:{y}pt">{p}</div>'
+        y += 30
+    h += f'<div class="riga" style="top:322pt;height:{y - 322}pt"></div>'
+    h += '<div class="piede"><span>Cusin · Carta dei vini</span><span>1</span></div>'
+    return f'<div class="pg">{h}</div>'
+
+
+def indice_html(voci):
+    h = (f'<img src="{(IMG / "lista-vitigni.png").as_uri()}" style="left:329pt;top:0;width:266pt">'
+         f'<img src="{(QUI / "sorgenti" / "cusin-monogramma-blu.png").as_uri()}" style="left:122pt;top:60pt;height:34pt">'
+         '<div style="left:122pt;top:104pt;font-size:9pt;font-weight:700;letter-spacing:.32em">CUSIN · ANTIGNANO</div>'
+         '<div style="left:122pt;top:370pt;font-size:62pt;line-height:70pt;font-weight:400">INDICE</div>'
+         '<div class="riga" style="left:386pt;top:378pt;height:400pt;border-left-color:#152b61"></div>')
+    y = 470
+    for t, n in voci:
+        h += (f'<div style="left:122pt;top:{y}pt;width:250pt;text-align:center;font-size:13.5pt;font-weight:700;letter-spacing:.08em">{t.upper()}</div>'
+              f'<div style="left:400pt;top:{y}pt;width:146pt;text-align:center;font-size:13.5pt;font-weight:700">{n}</div>')
+        y += 36
+    return f'<div class="pg">{h}</div>'
 
 
 def main():
-    tmp = QUI / "sorgenti" / "carta-vini.generato.html"
-    tmp_i = QUI / "sorgenti" / "carta-vini-indice.generato.html"
-    corpo_pdf, indice_pdf, out = QUI / "pdf" / "_vini_corpo.pdf", QUI / "pdf" / "_vini_indice.pdf", QUI / "pdf" / "Carta-dei-Vini-2026_Proposta-Cusin.pdf"
-    tmp.write_text(contenuto(), encoding="utf-8")
-    foot = ('<div style="width:100%; font-family: Georgia, serif; font-size: 7.5px; letter-spacing: 2.5px; color: #675e53; '
-            'padding: 0 17mm 0 40mm; display: flex; justify-content: space-between;"><span>CUSIN · CARTA DEI VINI</span><span class="pageNumber"></span></div>')
+    out = QUI / "pdf" / "Carta-dei-Vini-2026_Proposta-Cusin.pdf"
+    html = QUI / "sorgenti" / "carta-vini.generato.html"
     with sync_playwright() as pw:
         b = pw.chromium.launch(executable_path=CHROME if os.path.exists(CHROME) else None)
         pg = b.new_page()
-        apri(pg, tmp.as_uri())
-        pg.pdf(path=str(corpo_pdf), prefer_css_page_size=True, print_background=True, display_header_footer=True,
-               header_template="<span></span>", footer_template=foot)
-        d = fitz.open(corpo_pdf)
-        titoli = ["Al calice"] + [t for t, _, _ in CARTA]
-        pagine = []
-        for t in titoli:
-            n = next(i + 1 for i, p in enumerate(d) if t in p.get_text().split("\n")[:6])
-            pagine.append((t, str(n)))
-        tmp_i.write_text(indice(pagine), encoding="utf-8")
-        apri(pg, tmp_i.as_uri())
-        pg.pdf(path=str(indice_pdf), prefer_css_page_size=True, print_background=True)
+        apri(pg, (QUI / "sorgenti" / "menu.html").as_uri())     # carica i caratteri una volta
+        pagine = impagina(pg)
+        corpo, voci, n = [calici_html()], [("Calici", "1")], 2
+        for tit, _, _ in CARTA:
+            mie = [p for p in pagine if p["sez"][0] == tit]
+            voci.append(({"Le mezze bottiglie": "Mezze bottiglie"}.get(tit, tit.replace("I ", "").replace("Le ", "")), str(n) if len(mie) == 1 else f"{n} - {n + len(mie) - 1}"))
+            for p in mie:
+                corpo.append(pagina_html(p, n)); n += 1
+        doc = HEAD.format(css=CSS.replace("BOTT", dati("bottiglia.png"))) + indice_html(voci) + "".join(corpo) + "</body></html>"
+        html.write_text(doc, encoding="utf-8")
+        apri(pg, html.as_uri())
+        pg.pdf(path=str(out), prefer_css_page_size=True, print_background=True)
         b.close()
-    o = fitz.open(indice_pdf)
-    o.insert_pdf(fitz.open(corpo_pdf))
-    o.save(out)
-    corpo_pdf.unlink(); indice_pdf.unlink()
-    print("creato pdf/" + out.name, len(o), "pagine", pagine)
+    print("creato pdf/" + out.name, n, "pagine", voci)
 
 
 if __name__ == "__main__":

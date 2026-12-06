@@ -272,3 +272,9 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
     - nomi corretti anche nel file Canva: Viognier, Gewürztraminer, Müller, Hofstätter, Crémant, Cuvée, Dom Pérignon, Château, Rosé, Vieilles Vignes, Krug «Grande Cuvée Brut», Boulard-Bauquaire. I testi corretti sono riscritti nello stesso carattere e nella stessa posizione;
     - nel PDF non resta testo nascosto.
   - **Proposta Cusin, grafica nuova** (la prima non piaceva): stile da carta dei vini classica, con titolo in corsivo e colore per tipologia (oro bianchi, rosa rosati, champagne bollicine, bordeaux rossi). Ogni vino ha nome e prezzo uniti dai puntini, i vitigni in corsivo, poi denominazione e cantina, e il carattere del vino in maiuscoletto colorato. Un filetto colorato segna le novità. Sull'indice c'è una nota «Come leggere la carta».
+- 06.12.2026 · ristorante · **proposta della carta dei vini, terza grafica** (nessun puntino). Riprende la struttura della carta originale:
+  - in alto la bottiglia colorata, il titolo spaziato, il filetto e la bandiera a gagliardetto;
+  - per ogni regione la sua sagoma colorata;
+  - per ogni vino tre righe (nome, vitigni e denominazione, gusto), con il prezzo a destra e il filetto verticale.
+
+  Colori, carattere, margini (40/17 mm) e piede sono quelli del menù d'autunno: blu Cusin, filetti champagne, monogramma sull'indice. Sagome, bottiglia, bicchieri e bandiere sono presi dal file Canva (`sorgenti/vini-img/`). Per la Germania non c'era una bandiera: c'è un gagliardetto disegnato. L'impaginazione si calcola da sola (19 pagine).
