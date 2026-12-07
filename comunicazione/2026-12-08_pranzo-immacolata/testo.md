@@ -3,8 +3,8 @@
 Secondo il Manuale di Marca v1 del 3 dicembre 2026 (`riferimenti/marchio/`).
 
 ## Visivi
-- `post-blu-1080x1350.png` e `post-nero-1080x1350.png`: il fondo va alternato con il post precedente.
-- `storia-1080x1920.png`: il testo sta dentro le zone libere (269 px in alto, 384 in basso, 65 ai lati). L'adesivo link va sotto «Prenota ora».
+- `post-1080x1350.png`: linea Holo, con la foto vera del piatto in terrazza che sfuma nel blu.
+- `storia-1080x1920.png`: stessa linea, con il testo dentro le zone libere; l adesivo link va sotto «Prenota ora, link qui sotto».
 
 ## Didascalia Instagram
 
