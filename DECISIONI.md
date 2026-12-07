@@ -280,3 +280,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
   Colori, carattere, margini (40/17 mm) e piede sono quelli del menù d'autunno: blu Cusin, filetti champagne, monogramma sull'indice. Sagome, bottiglia, bicchieri e bandiere sono presi dal file Canva (`sorgenti/vini-img/`). Per la Germania non c'era una bandiera: c'è un gagliardetto disegnato. L'impaginazione si calcola da sola (19 pagine).
 - 06.12.2026 · proposta della carta dei vini: le sagome delle regioni sono ritagliate di nuovo, con margine attorno e taglio automatico sul disegno (nessuna è tagliata), e messe tutte nello stesso riquadro (46×42 pt). Spaziature più strette: da 19 a 16 pagine.
 - 07.12.2026 · ristorante · **linea grafica dei social**: si segue il riferimento «Holo» scelto da Gioacchino, per caroselli, post, storie e tutto il resto. Le regole sono in `comunicazione/LINEA-SOCIAL.md`. Post e storia dell'Immacolata (8 dicembre, aperti a pranzo) rifatti così, con la foto `riferimenti/sala/sala-7.jpg` tagliata per togliere il segnatavolo con il vecchio logo.
+
+## 7.12.2026 · Foto dei piatti e carosello
+- Le foto dei piatti mandate da Gioacchino il 7.12 sono in `riferimenti/piatti/`; le versioni corrette (bianco del piatto, luce, contrasto e saturazione leggeri, senza bruciare i bianchi) in `comunicazione/foto-piatti/corrette/`, con lo script `correggi_foto.py`.
+- Post e storia dell'8 dicembre usano ora il polpo al cioccolato bianco al posto della vecchia foto con l'aragosta, che non è in carta.
+- Carosello «Il mare d'inverno» in linea Holo: polpo (carta), mazzancolle (Porto franco), tonno (Approdo di mare). Si usano solo piatti riconosciuti con certezza; le altre foto aspettano il nome del piatto.
