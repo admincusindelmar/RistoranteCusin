@@ -284,7 +284,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 ## 7.12.2026 · Foto dei piatti e carosello
 - Le foto dei piatti mandate da Gioacchino il 7.12 sono in `riferimenti/piatti/`; le versioni corrette (bianco del piatto, luce, contrasto e saturazione leggeri, senza bruciare i bianchi) in `comunicazione/foto-piatti/corrette/`, con lo script `correggi_foto.py`.
 - Post e storia dell'8 dicembre usano ora il polpo al cioccolato bianco al posto della vecchia foto con l'aragosta, che non è in carta.
-- Carosello «Il mare d'inverno» in linea Holo: polpo (carta), mazzancolle (Porto franco), tonno (Approdo di mare). Si usano solo piatti riconosciuti con certezza; le altre foto aspettano il nome del piatto.
+- Carosello del pranzo dell'8 dicembre in linea Holo: polpo (carta), mazzancolle (Porto franco), tonno (Approdo di mare). Il primo titolo era «Il mare d'inverno»: è stato tolto perché sembrava un percorso a tema, che non c'è (Gioacchino, 7.12.2026). A pranzo si servono la carta e i percorsi. Si usano solo piatti riconosciuti con certezza; le altre foto aspettano il nome del piatto.
 
 ## 7.12.2026 · Carosello del pranzo di Natale
 - Carosello in linea Holo (`comunicazione/2026-12-25_natale/carosello-*.png`): copertina con la foto della terrazza, tre slide avorio con il menù, chiusura blu. Niente foto di piatti perché non ce ne sono ancora di quelli di Natale; niente prezzo nelle immagini.

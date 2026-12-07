@@ -1,4 +1,4 @@
-"""Carosello «Il mare d'inverno» (7.12.2026) e nuova foto per post e storia dell'8 dicembre.
+"""Carosello del pranzo dell'8 dicembre (7.12.2026) e nuova foto per post e storia dell'8 dicembre.
 Linea Holo (comunicazione/LINEA-SOCIAL.md). Foto corrette da comunicazione/foto-piatti/corrette/.
 Uso: python3 comunicazione/2026-12_carosello-piatti/genera.py"""
 import sys
@@ -44,22 +44,23 @@ def pagina(h, titolo, riga, det, foto=None, pos="50% 50%", zoom="cover", fh=840,
 
 P = "2026-12-07_"
 CAROSELLO = [
-    ("01-polpo", dict(titolo="Il mare d'inverno.",
-                      riga="Polpo al cioccolato bianco, barbabietola e <span style='white-space:nowrap'>olive taggiasche</span>.",
-                      det="Alla carta", foto=P + "polpo-2.jpg", pos="52% 20%", zoom="auto 100%")),
-    ("02-mazzancolle", dict(titolo="Curry e mandarino.",
+    ("01-copertina", dict(titolo="Aperti anche a pranzo.",
+                          riga="Martedì 8 dicembre, per l'Immacolata.",
+                          det="La carta e i nostri percorsi", foto=P + "polpo-2.jpg",
+                          pos="52% 20%", zoom="auto 100%")),
+    ("02-polpo", dict(titolo="Polpo al cioccolato bianco.",
+                      riga="Con barbabietola e <span style='white-space:nowrap'>olive taggiasche</span>.",
+                      det="Dalla carta", foto=P + "polpo-verticale-2.jpg",
+                      pos="50% 77%", zoom="100% auto", h1=96)),
+    ("03-mazzancolle", dict(titolo="Curry e mandarino.",
                             riga="Mazzancolle su anello di melone grigliato.",
-                            det="Nel percorso Porto franco", foto=P + "mazzancolle-melone.jpg",
+                            det="Dal percorso Porto franco", foto=P + "mazzancolle-melone.jpg",
                             pos="40% 40%", zoom="auto 108%")),
-    ("03-tonno", dict(titolo="Miele e rum.",
+    ("04-tonno", dict(titolo="Miele e rum.",
                       riga="Tonno caramellato, mirtilli, scorza di limone e <span style='white-space:nowrap'>gel al mandarino</span>.",
-                      det="Nel percorso Approdo di mare", foto=P + "tonno-caramellato.jpg",
+                      det="Dal percorso Approdo di mare", foto=P + "tonno-caramellato.jpg",
                       pos="50% 45%", zoom="auto 125%")),
-    ("04-polpo-dettaglio", dict(titolo="Da vicino.",
-                                riga="Il polpo con foglie di barbabietola scottate e crema di barbabietola.",
-                                det="Alla carta", foto=P + "polpo-verticale-2.jpg",
-                                pos="50% 77%", zoom="100% auto")),
-    ("05-chiusura", dict(titolo="Vi aspettiamo.", riga="Cusin, ad Antignano.",
+    ("05-chiusura", dict(titolo="Vi aspettiamo.", riga="Martedì 8 dicembre, a pranzo.",
                          det="Prenota ora. Link in bio.", ty=700)),
 ]
 
