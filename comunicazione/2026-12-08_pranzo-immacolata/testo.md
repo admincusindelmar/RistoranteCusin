@@ -1,16 +1,20 @@
 # Martedì 8 dicembre · aperti anche a pranzo
 
-Immagini: `post-1080x1350.png` (feed) e `storia-1080x1920.png` (storie).
+Secondo il Manuale di Marca v1 del 3 dicembre 2026 (`riferimenti/marchio/`).
 
-## Testo del post
+## Visivi
+- `post-blu-1080x1350.png` e `post-nero-1080x1350.png`: il fondo va alternato con il post precedente.
+- `storia-1080x1920.png`: il testo sta dentro le zone libere (269 px in alto, 384 in basso, 65 ai lati). L'adesivo link va sotto «Prenota ora».
 
-Domani, martedì 8 dicembre, siamo aperti anche a pranzo ☀️
+## Didascalia Instagram
 
-Per la festa dell'Immacolata vi aspettiamo a tavola davanti al mare di Antignano, con il nostro menù alla carta e i nostri percorsi.
+Martedì 8 dicembre, per l'Immacolata, Cusin è aperto anche a pranzo.
 
-Prenotate dal link in bio o scriveteci un messaggio.
+Vi aspettiamo ad Antignano con il menù alla carta: il crudo, i primi e i secondi di mare.
 
-#Cusin #Livorno #Antignano #Immacolata #PranzoAlMare #CucinaDiMare #RistoranteLivorno #Toscana
+Prenota ora dal link in bio.
+
+#Cusin #Antignano #Livorno #Immacolata #CucinaDiMare
 
 ## Facebook
-Al posto di «Prenotate dal link in bio»: «Prenotate qui 👉 [link di prenotazione]».
+Ultima riga: «Prenota ora dal link nel post», con il link di prenotazione.
