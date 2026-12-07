@@ -1,7 +1,7 @@
 # Broadcast WhatsApp · clienti del Natale 2025 che non hanno ancora prenotato (7.12.2026)
 
 Solo per la lista mirata. Niente invito a telefonare: si risponde al messaggio.
-Firma di Gioacchino: da confermare. La frase sui tavoli tenuti da parte va usata solo se è vera.
+Firma di Gioacchino: da confermare. Tavoli tenuti da parte per i clienti dell'anno scorso: confermato da Gioacchino il 7.12.2026.
 
 ## Messaggio
 
@@ -27,7 +27,7 @@ Il nostro dolce di Natale
 
 Venerdì 25 dicembre, a pranzo · 75 € a persona, acqua compresa.
 
-[Facoltativo, solo se è vero: Abbiamo tenuto da parte qualche tavolo per chi era con noi l'anno scorso, ma non potremo tenerlo a lungo.]
+Abbiamo tenuto da parte qualche tavolo per chi era con noi l'anno scorso, ma non potremo tenerlo a lungo.
 
 Ci farebbe davvero piacere rivedervi alla stessa tavola, con il mare davanti.
 Se volete esserci, rispondete a questo messaggio con il numero di persone: al resto pensiamo noi.
@@ -42,6 +42,7 @@ l'anno scorso il pranzo di Natale lo avete passato con noi, e ci piacerebbe molt
 
 Il 25 dicembre a pranzo vi aspetta il mare d'inverno: tonno al pistacchio, gambero di Mazara con crema di cachi, carciofo e seppia; bottoncini alla spigola nel brodetto di scoglio e paccheri con scampi e mela verde; corba rossa con salsa di ostriche e il nostro dolce di Natale.
 75 € a persona, acqua compresa.
+Abbiamo tenuto da parte qualche tavolo per chi era con noi l'anno scorso, ma non potremo tenerlo a lungo.
 
 Se volete esserci, rispondete qui con il numero di persone.
 Un caro saluto,
