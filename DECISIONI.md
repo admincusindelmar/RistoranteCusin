@@ -306,3 +306,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Sagome delle regioni: quelle del file Canva erano tagliate già all'origine (Toscana, Sardegna, Veneto, Puglia...). Ora le regioni italiane si ridisegnano intere dai confini di @svg-maps/italy 2.0.0 (CC BY 4.0, `riferimenti/vini/mappe/`) con `genera_sagome_regioni.py`; Francia, California e Nuova Zelanda restano quelle di prima.
 - Niente isole nelle sagome (Gioacchino): resta solo la terra principale (niente Elba, niente Corsica); per la Nuova Zelanda le due isole maggiori.
 - Tutte le sagome hanno la stessa superficie apparente (non lo stesso riquadro), così Liguria e Puglia non sembrano più piccole. Nel file «originale» le sagome Canva sono cancellate e sostituite con queste.
+- Proposta: bottiglie e sagome sono PNG già colorati, non maschere CSS (nel PDF di Chrome le maschere lasciavano una linea sottile sotto l'immagine); la linea dell'intestazione passa dietro la bottiglia.

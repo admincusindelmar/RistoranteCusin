@@ -202,13 +202,13 @@ body { font-family: "Cormorant Garamond", Garamond, serif; color: #152b61; backg
 .pg { position: relative; width: 595.3pt; height: 841.9pt; overflow: hidden; break-after: page; }
 .pg > * { position: absolute; }
 .tbd { background: #fff0a0; box-shadow: 0 0 0 1.5px #fff0a0; }
-.bott { left: 131pt; top: 37pt; width: 66pt; height: 23pt; -webkit-mask-image: url(BOTT); -webkit-mask-repeat: no-repeat; -webkit-mask-position: left center; -webkit-mask-size: contain; }
+.bott { left: 131pt; top: 37pt; width: 66pt; height: 23pt; object-fit: contain; object-position: left center; }
 .tit { left: 215pt; top: 22pt; font-size: 21pt; font-weight: 600; letter-spacing: .32em; white-space: nowrap; }
 .filo { left: 196pt; top: 48.5pt; width: 334pt; height: 0; border-top: 1px solid #b8975a; }
 .sot { left: 215pt; top: 52pt; font-size: 15pt; font-style: italic; color: #675e53; letter-spacing: .06em; }
 .band { width: 52pt; height: 66pt; object-fit: contain; }
 .reg { left: 122pt; display: flex; align-items: center; gap: 12pt; height: 42pt; }
-.reg .m { width: 58pt; height: 48pt; margin: -3pt 0; flex: none; -webkit-mask-repeat: no-repeat; -webkit-mask-position: center; }
+.reg .m { width: 58pt; height: 48pt; margin: -3pt 0; flex: none; display: flex; align-items: center; justify-content: center; }
 .reg h2 { font-size: 21pt; font-weight: 600; }
 .reg .paese { font-size: 9pt; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #675e53; margin-left: 2pt; }
 .v { left: 122pt; width: 392pt; }
@@ -240,6 +240,25 @@ def dim_sagoma(nome, lato=33, maxw=58, maxh=48):
     w, h = w_px * sc, h_px * sc
     r = min(1, maxw / w, maxh / h)
     return w * r, h * r
+
+
+_TINTE = {}
+
+
+def tinta(nome, col):
+    """PNG già colorato (colore pieno + trasparenza della sagoma). Sostituisce le maschere CSS, che nel PDF di Chrome
+    lasciavano una linea sottile sul bordo dell'immagine (8.12.2026)."""
+    import base64, io
+    import numpy as np
+    from PIL import Image
+    if (nome, col) not in _TINTE:
+        a = np.asarray(Image.open(IMG / nome).convert("RGBA"))[:, :, 3]
+        rgba = np.zeros(a.shape + (4,), dtype=np.uint8)
+        rgba[:, :, :3] = [int(col[i:i + 2], 16) for i in (1, 3, 5)]
+        rgba[:, :, 3] = a
+        buf = io.BytesIO(); Image.fromarray(rgba).save(buf, "PNG")
+        _TINTE[(nome, col)] = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
+    return _TINTE[(nome, col)]
 
 
 def dati(nome):
@@ -306,7 +325,8 @@ def pagina_html(p, num):
     col = COLORI[tit]
     paesi = [d[0][1] for t, d, *_ in p["voci"] if t == "reg" and d[0]]
     paese_testa = paesi[0] if paesi else "Italia"
-    h = (f'<div class="bott" style="background:{col}"></div><div class="tit">{tit.upper()}</div><div class="filo"></div>'
+    # 8.12.2026: la linea va sotto la bottiglia (prima nel codice) e parte da dietro la bottiglia
+    h = (f'<div class="filo" style="left:170pt;width:360pt"></div><img class="bott" src="{tinta("bottiglia.png", col)}"><div class="tit">{tit.upper()}</div>'
          f'<div class="sot">{en}</div>' + bandiera(paese_testa, 498, 36))
     blocco = None
     righe = []
@@ -318,8 +338,7 @@ def pagina_html(p, num):
             m = SAGOME.get(reg, "francia" if paese[1] == "Francia" else None)
             if m:
                 w, hh_ = dim_sagoma(m)
-                mm = (f'<div class="m" style="background:{col};-webkit-mask-image:url({dati("reg-" + m + ".png")});'
-                      f'-webkit-mask-size:{w:.1f}pt {hh_:.1f}pt"></div>')
+                mm = f'<div class="m"><img src="{tinta("reg-" + m + ".png", col)}" style="width:{w:.1f}pt;height:{hh_:.1f}pt"></div>'
             else:
                 mm = '<div class="m"></div>'
             nome = reg if paese[1] == "Italia" else reg
