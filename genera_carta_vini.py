@@ -19,7 +19,7 @@ from genera_cloud import CHROME, QUI
 
 FRESCO, MORBIDO, MINERALE, STRUTT = "Fresco e sapido", "Morbido e rotondo", "Minerale", "Strutturato e persistente"
 BRUT, EXTRA, ZERO = "secco, residuo zuccherino 0–12 g/l", "molto secco, residuo 0–6 g/l", "zero zuccheri aggiunti, stile più asciutto"
-NUOVO = True
+NUOVO = False          # 8.12.2026: niente più scritta «novità» sui vini aggiunti
 
 # (nome, dettaglio, gusto, nota, prezzo, nuovo)
 def v(nome, dett, gusto, prezzo, nota="", nuovo=False):
@@ -219,7 +219,8 @@ body { font-family: "Cormorant Garamond", Garamond, serif; color: #152b61; backg
 .v .d { font-size: 13pt; line-height: 15.5pt; font-weight: 400; }
 .v .g { font-size: 12pt; line-height: 15pt; font-style: italic; color: #675e53; }
 .pz { left: 522pt; width: 30pt; text-align: center; font-size: 13.5pt; font-weight: 700; }
-.riga { left: 518.5pt; width: 0; border-left: 1.2px solid #d6c6a5; }
+/* linea dei prezzi: riempimento di 0,75 pt (spessore fisso) centrato su X_LINEA; le bandiere sono centrate sulla stessa x */
+.riga { left: 518.6pt; width: .75pt; background: #d6c6a5; }
 .piede { left: 113.4pt; width: 433.4pt; top: 806pt; border-top: 1px solid rgba(21,43,97,.25); padding-top: 6pt;
   display: flex; justify-content: space-between; font-size: 8pt; letter-spacing: .24em; text-transform: uppercase; color: #675e53; }
 #misura { position: absolute; left: 0; top: 0; width: 392pt; }
@@ -286,6 +287,10 @@ def vino_html(x):
     return f'<h3>{x["nome"]}{nuovo}</h3>{d}{gg}'
 
 
+X_LINEA = 518.6 + .375            # asse delle linee dei prezzi (pt)
+X_BAND = X_LINEA - 26              # bandiera larga 52 pt, centrata sull'asse
+
+
 def bandiera(paese, left, top):
     return f'<img class="band" src="{(IMG / ("bandiera-" + BANDIERE[paese] + ".png")).as_uri()}" style="left:{left}pt;top:{top}pt">'
 
@@ -326,8 +331,9 @@ def pagina_html(p, num):
     paese_testa = paesi[0] if paesi else "Italia"
     stretto = ' style="letter-spacing:.12em"' if len(tit) > 16 else ""     # titoli lunghi: non arrivano alla bandiera
     # 8.12.2026: la linea va sotto la bottiglia (prima nel codice) e parte da dietro la bottiglia
-    h = (f'<div class="filo" style="left:170pt;width:335pt"></div><img class="bott" src="{tinta("bottiglia.png", col)}"><div class="tit"{stretto}>{tit.upper()}</div>'
-         f'<div class="sot">{en}</div>' + bandiera(paese_testa, 498, 40.6))      # asta centrata sulla linea (48,45 pt)
+    bande = [(40.6, 105.6)]      # bandiere della pagina (alto, basso): le linee dei prezzi si fermano prima
+    h = (f'<div class="filo" style="left:170pt;width:{X_BAND + 6.7 - 170:.1f}pt"></div><img class="bott" src="{tinta("bottiglia.png", col)}"><div class="tit"{stretto}>{tit.upper()}</div>'
+         f'<div class="sot">{en}</div>' + bandiera(paese_testa, X_BAND, 40.6))      # asta centrata sulla linea (48,45 pt)
     blocco = None
     righe = []
     for t, d, y, *rest in p["voci"]:
@@ -345,7 +351,8 @@ def pagina_html(p, num):
             pa = "" if paese[1] == "Italia" else f'<span class="paese">{paese[1]}</span>'
             h += f'<div class="reg" style="top:{y}pt">{mm}<h2>{nome}</h2>{pa}</div>'
             if paese[1] != paese_testa:
-                h += bandiera(paese[1], 498, y - 12)
+                h += bandiera(paese[1], X_BAND, y - 12)
+                bande.append((y - 12, y + 53))
             if blocco:
                 righe.append(blocco)
             blocco = None
@@ -356,7 +363,14 @@ def pagina_html(p, num):
     if blocco:
         righe.append(blocco)
     for a, b in righe:
-        h += f'<div class="riga" style="top:{a}pt;height:{b - a}pt"></div>'
+        for ta, tb in bande:            # niente linea sopra una bandiera: si accorcia il tratto
+            if a < tb + 5 and b > ta - 5:
+                if ta - 5 > a:
+                    b = min(b, ta - 5)
+                else:
+                    a = max(a, tb + 5)
+        if b - a > 8:
+            h += f'<div class="riga" style="top:{a}pt;height:{b - a}pt"></div>'
     h += f'<div class="piede"><span>Cusin · Carta dei vini</span><span>{num}</span></div>'
     return f'<div class="pg">{h}</div>'
 
@@ -382,7 +396,7 @@ def indice_html(voci):
          f'<img src="{(QUI / "sorgenti" / "cusin-monogramma-blu.png").as_uri()}" style="left:122pt;top:60pt;height:34pt">'
          '<div style="left:122pt;top:104pt;font-size:9pt;font-weight:700;letter-spacing:.32em">CUSIN · ANTIGNANO</div>'
          '<div style="left:122pt;top:370pt;font-size:62pt;line-height:70pt;font-weight:400">INDICE</div>'
-         '<div class="riga" style="left:386pt;top:378pt;height:400pt;border-left-color:#152b61"></div>')
+         '<div class="riga" style="left:386pt;top:378pt;height:400pt;background:#152b61"></div>')
     y = 470
     for t, n in voci:
         h += (f'<div style="left:122pt;top:{y}pt;width:250pt;text-align:center;font-size:13.5pt;font-weight:700;letter-spacing:.08em">{t.upper()}</div>'
