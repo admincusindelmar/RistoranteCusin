@@ -294,3 +294,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Quattro creatività in linea Holo (`comunicazione/pranzo-weekend/`), senza date, da far uscire a rotazione ogni mercoledì: terrazza, polpo, mazzancolle, tipografica su avorio. Ciascuna in 4:5 e 9:16, con testi per Instagram, Facebook e inserzione.
 - A pranzo nel weekend si servono la carta e i percorsi (Gioacchino, 7.12.2026).
 - 8.12.2026: aggiunte le creatività 5 (cannolo di verza) e 6 (medaglioni di mazzancolle) dalle foto del giorno, corrette con bilanciamento del bianco pieno (luce calda da cucina) e strette sul piatto con una leggera vignettatura. Riconoscimento dei piatti da confermare con la sala.
+
+## 8.12.2026 · Foglio «I nostri consigli · Un percorso vino o bollicine»
+- `sorgenti/percorso-vino.html` → `pdf/Percorso-vino-bollicine_Stampa.pdf`, con la grafica e i margini del menù. Stessi vini del foglio «Abbinamento alle degustazioni», con i prezzi del percorso dati da Gioacchino: La Toscana 20, Bevi bene 30, Le bolle 30.
+- Nomi nella grafia dei produttori, come nel foglio degli abbinamenti: «Dea Rosa» (scritto «Dea rosè» nella richiesta), «Conte della Vipera» (scritto «Conte alla vipera»), Müller Thurgau di Cantina Terlano, Etna Rosato di Le Chiuse.
