@@ -298,3 +298,11 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 ## 8.12.2026 · Foglio «I nostri consigli · Un percorso vino o bollicine»
 - `sorgenti/percorso-vino.html` → `pdf/Percorso-vino-bollicine_Stampa.pdf`, con la grafica e i margini del menù. Stessi vini del foglio «Abbinamento alle degustazioni», con i prezzi del percorso dati da Gioacchino: La Toscana 20, Bevi bene 30, Le bolle 30.
 - Nomi nella grafia dei produttori, come nel foglio degli abbinamenti: «Dea Rosa» (scritto «Dea rosè» nella richiesta), «Conte della Vipera» (scritto «Conte alla vipera»), Müller Thurgau di Cantina Terlano, Etna Rosato di Le Chiuse.
+
+## 8.12.2026 · Carta dei vini: modifiche di Gioacchino e sagome delle regioni
+- Tolti: Vivia (bianchi Toscana), i due Maso Furli (bianchi Trentino Alto Adige), Bellussì (bollicine rosate, con la regione Veneto), Paul Goerg (Champagne).
+- Prezzi: Cantina Terlano (nome ufficiale italiano; in tedesco Kellerei Terlan) Terlaner 30, Chardonnay 27, Gewürztraminer 30, Müller Thurgau 24, Pinot Grigio 27, Kreuth 38, Vorberg 49, Winkl 34; Ca' Brusade 22; Chenin da 38 a 28; Sancerre 40; tutte le mezze bottiglie 16; Freccianera Satèn 46, Extra Brut 40, Brut Nature 54, 25 Blanc de Blancs 32.
+- The Petit: 53, e c'è anche il Rosé a 53. Del Rosé non si sa ancora il «gusto al palato»: è in giallo («da definire»).
+- Sagome delle regioni: quelle del file Canva erano tagliate già all'origine (Toscana, Sardegna, Veneto, Puglia...). Ora le regioni italiane si ridisegnano intere dai confini di @svg-maps/italy 2.0.0 (CC BY 4.0, `riferimenti/vini/mappe/`) con `genera_sagome_regioni.py`; Francia, California e Nuova Zelanda restano quelle di prima.
+- Niente isole nelle sagome (Gioacchino): resta solo la terra principale (niente Elba, niente Corsica); per la Nuova Zelanda le due isole maggiori.
+- Tutte le sagome hanno la stessa superficie apparente (non lo stesso riquadro), così Liguria e Puglia non sembrano più piccole. Nel file «originale» le sagome Canva sono cancellate e sostituite con queste.

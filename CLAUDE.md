@@ -18,6 +18,7 @@ Chi lavora qui deve sapere tutto ciò che sapeva Carmine. Le decisioni e il loro
   - `genera_carta_vini_originale.py` → `pdf/Carta-dei-Vini-2026_Originale-aggiornata.pdf`: la grafica originale senza fondo grigio, con i vini nuovi su pagine nello stesso stile;
   - `genera_carta_vini.py` → `pdf/Carta-dei-Vini-2026_Proposta-Cusin.pdf`: la proposta nella grafica del menù.
   I prezzi mancanti sono in giallo nei dati degli script.
+  Le sagome delle regioni (`sorgenti/vini-img/reg-*.png`) si rifanno con `python3 genera_sagome_regioni.py`: intere, senza isole, stessa superficie apparente.
 - **Social**: la linea grafica da seguire è in `comunicazione/LINEA-SOCIAL.md` (riferimento «Holo» del 7.12.2026 e Manuale di Marca v1 in `riferimenti/marchio/`).
 - `sorgenti/qr-menu-lingue.png` — il QR code dell'A3, che porta a https://www.cusindelmar.it/it/menu/ (in blu Cusin, fondo trasparente). L'originale ricevuto è in `riferimenti/2026-10-14_QR-menu-originale.jpg`.
 - `pdf/Menu-Autunno-2026_Stampa.pdf` — senza fondo, da stampare sulla carta avorio.

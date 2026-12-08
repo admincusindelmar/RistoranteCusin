@@ -37,19 +37,18 @@ CARTA = [
     v("Filemone", "Vermentino · Costa Toscana IGT · La Fralluca", FRESCO, "30"),
     v("Acqua di Venus", "Sangiovese, Vermentino, Chardonnay · Toscana IGT · Tenute Ruffino", FRESCO, "25"),
     v("Vermentino Orange", "Vermentino biologico senza solfiti aggiunti · Toscana IGT · Fattoria dei Barbi", MINERALE, "23", "Biologico"),
-    v("Vivia", "Vermentino, Ansonica, Viognier · Maremma DOC · Fattoria Le Mortelle", FRESCO, "24"),
     v("Vivi", "Vermentino · Toscana IGT · Tenuta del Buonamico, Montecarlo (Lucca)", MINERALE, "25"),
     v("Etichetta Bianca", "Trebbiano, Pinot bianco, Malvasia, Sémillon, Sauvignon · Montecarlo DOC · Tenuta del Buonamico", FRESCO, "26"),
     v("M.I.O.", "Viognier · Toscana IGT · Tenuta del Buonamico", MORBIDO, "26")]),
   (IT, "Trentino Alto Adige", [
-    v("Terlaner 2025", "Pinot bianco, Chardonnay, Sauvignon · Alto Adige Terlano DOC · Cantina Terlano", FRESCO, None, nuovo=NUOVO),
-    v("Chardonnay 2025", "Chardonnay · Alto Adige DOC · Cantina Terlano", MORBIDO, None, nuovo=NUOVO),
-    v("Gewürztraminer 2025", "Gewürztraminer · Alto Adige DOC · Cantina Terlano", MORBIDO, None, nuovo=NUOVO),
-    v("Müller Thurgau 2025", "Müller Thurgau · Alto Adige DOC · Cantina Terlano", FRESCO, None, nuovo=NUOVO),
-    v("Pinot Grigio 2025", "Pinot grigio · Alto Adige DOC · Cantina Terlano", FRESCO, None, nuovo=NUOVO),
-    v("Kreuth 2025", "Chardonnay · Alto Adige Terlano DOC · Cantina Terlano", MORBIDO, None, nuovo=NUOVO),
-    v("Vorberg 2024", "Pinot bianco Riserva · Alto Adige Terlano DOC · Cantina Terlano", STRUTT, None, nuovo=NUOVO),
-    v("Winkl 2025", "Sauvignon · Alto Adige Terlano DOC · Cantina Terlano", FRESCO, None, nuovo=NUOVO),
+    v("Terlaner 2025", "Pinot bianco, Chardonnay, Sauvignon · Alto Adige Terlano DOC · Cantina Terlano", FRESCO, "30", nuovo=NUOVO),
+    v("Chardonnay 2025", "Chardonnay · Alto Adige DOC · Cantina Terlano", MORBIDO, "27", nuovo=NUOVO),
+    v("Gewürztraminer 2025", "Gewürztraminer · Alto Adige DOC · Cantina Terlano", MORBIDO, "30", nuovo=NUOVO),
+    v("Müller Thurgau 2025", "Müller Thurgau · Alto Adige DOC · Cantina Terlano", FRESCO, "24", nuovo=NUOVO),
+    v("Pinot Grigio 2025", "Pinot grigio · Alto Adige DOC · Cantina Terlano", FRESCO, "27", nuovo=NUOVO),
+    v("Kreuth 2025", "Chardonnay · Alto Adige Terlano DOC · Cantina Terlano", MORBIDO, "38", nuovo=NUOVO),
+    v("Vorberg 2024", "Pinot bianco Riserva · Alto Adige Terlano DOC · Cantina Terlano", STRUTT, "49", nuovo=NUOVO),
+    v("Winkl 2025", "Sauvignon · Alto Adige Terlano DOC · Cantina Terlano", FRESCO, "34", nuovo=NUOVO),
     v("Castel Rechtental Riserva 2022", "Gewürztraminer · Alto Adige DOC · J. Hofstätter", MORBIDO, "52"),
     v("Oberkerschbaum Riserva 2022", "Sauvignon · Alto Adige DOC · J. Hofstätter", STRUTT, "52"),
     v("Barthenau Riserva 2022", "Pinot bianco · Alto Adige DOC · J. Hofstätter", STRUTT, "52"),
@@ -59,10 +58,9 @@ CARTA = [
     v("Gewürztraminer", "Gewürztraminer · J. Hofstätter", MORBIDO, "28"),
     v("De Vite", "Sauvignon, Pinot bianco, Müller Thurgau · J. Hofstätter", FRESCO, "25"),
     v("Müller Thurgau", "Müller Thurgau · J. Hofstätter", FRESCO, "23"),
-    v("Maso Furli Sauvignon", "Sauvignon biologico · DOC · Maso Furli", FRESCO, "29", "Biologico"),
-    v("Maso Furli Chardonnay", "Chardonnay biologico · DOC · Maso Furli", MORBIDO, "29", "Biologico")]),
+    ]),
   (IT, "Lombardia", [
-    v("Ca' Brusade", "Chardonnay · Curtefranca DOC · Freccianera, Fratelli Berlucchi", MORBIDO, None, nuovo=NUOVO)]),
+    v("Ca' Brusade", "Chardonnay · Curtefranca DOC · Freccianera, Fratelli Berlucchi", MORBIDO, "22", nuovo=NUOVO)]),
   (IT, "Veneto", [
     v("Scaia", "Chardonnay, Garganega · Trevenezie IGT · Famiglia Castagnedi", FRESCO, "26")]),
   (IT, "Umbria", [
@@ -88,8 +86,8 @@ CARTA = [
     v("Chablis 2024", "Chardonnay · Chablis, Borgogna · Domaine des Genèves", MINERALE, "54"),
     v("Château de Santenay 2017", "Chardonnay Vieilles Vignes · Borgogna AOC", STRUTT, "50"),
     v("Pouilly-Fumé 2025", "Sauvignon blanc, Cuvée Calcaire · Loira · Nicolas Gaudry", FRESCO, "44"),
-    v("Sancerre", "Sauvignon blanc · Sancerre, Loira · Serge Laporte", MINERALE, None, nuovo=NUOVO),
-    v("Chenin 2025", "Chenin blanc · Loira · Domaine des Hautes Ouches", MORBIDO, "38")]),
+    v("Sancerre", "Sauvignon blanc · Sancerre, Loira · Serge Laporte", MINERALE, "40", nuovo=NUOVO),
+    v("Chenin 2025", "Chenin blanc · Loira · Domaine des Hautes Ouches", MORBIDO, "28")]),
   (NZ, "Marlborough", [
     v("Kim Crawford 2023", "Sauvignon blanc · Marlborough · Ruffino", FRESCO, "32")]),
   (US, "California", [
@@ -97,10 +95,10 @@ CARTA = [
  ]),
  ("Le mezze bottiglie", "Half bottles · 37,5 cl", [
   (IT, "Toscana", [
-    v("Vivi", "Vermentino · Toscana IGT · Tenuta del Buonamico", MINERALE, None, nuovo=NUOVO),
-    v("Etichetta Bianca", "Trebbiano, Pinot bianco, Malvasia, Sémillon, Sauvignon · Montecarlo DOC · Tenuta del Buonamico", FRESCO, None, nuovo=NUOVO)]),
+    v("Vivi", "Vermentino · Toscana IGT · Tenuta del Buonamico", MINERALE, "16", nuovo=NUOVO),
+    v("Etichetta Bianca", "Trebbiano, Pinot bianco, Malvasia, Sémillon, Sauvignon · Montecarlo DOC · Tenuta del Buonamico", FRESCO, "16", nuovo=NUOVO)]),
   (IT, "Trentino Alto Adige", [
-    v("Gewürztraminer", "Gewürztraminer · Alto Adige DOC · J. Hofstätter", MORBIDO, None, nuovo=NUOVO)]),
+    v("Gewürztraminer", "Gewürztraminer · Alto Adige DOC · J. Hofstätter", MORBIDO, "16", nuovo=NUOVO)]),
   (IT, "Sardegna", [
     v("Karmis", "Vermentino, Vernaccia · Sardegna IGT · Contini", FRESCO, "16")]),
  ]),
@@ -127,10 +125,10 @@ CARTA = [
     v("Levii Brut", "Chardonnay millesimato · Metodo classico · Trento DOC", FRESCO, "28", BRUT + ". Rifermentazione in bottiglia"),
     v("Michei Extra Brut", "Chardonnay · Trento DOC · J. Hofstätter, Tenuta Maso Michei", MINERALE, "38", EXTRA)]),
   (IT, "Lombardia", [
-    v("Freccianera Satèn 2021", "Chardonnay · Franciacorta DOCG Brut · Fratelli Berlucchi", MORBIDO, None, BRUT, nuovo=NUOVO),
-    v("Freccianera Extra Brut 2021", "Chardonnay, Pinot bianco, Pinot nero · Franciacorta DOCG · Fratelli Berlucchi", MINERALE, None, EXTRA, nuovo=NUOVO),
-    v("Freccianera Brut Nature 2021", "Chardonnay, Pinot nero · Franciacorta DOCG · Fratelli Berlucchi", MINERALE, None, ZERO, nuovo=NUOVO),
-    v("Freccianera 25 Blanc de Blancs", "Franciacorta DOCG Brut · Fratelli Berlucchi", FRESCO, None, BRUT, nuovo=NUOVO),
+    v("Freccianera Satèn 2021", "Chardonnay · Franciacorta DOCG Brut · Fratelli Berlucchi", MORBIDO, "46", BRUT, nuovo=NUOVO),
+    v("Freccianera Extra Brut 2021", "Chardonnay, Pinot bianco, Pinot nero · Franciacorta DOCG · Fratelli Berlucchi", MINERALE, "40", EXTRA, nuovo=NUOVO),
+    v("Freccianera Brut Nature 2021", "Chardonnay, Pinot nero · Franciacorta DOCG · Fratelli Berlucchi", MINERALE, "54", ZERO, nuovo=NUOVO),
+    v("Freccianera 25 Blanc de Blancs", "Franciacorta DOCG Brut · Fratelli Berlucchi", FRESCO, "32", BRUT, nuovo=NUOVO),
     v("Marchese Antinori Cuvée Royale", "Pinot nero, Chardonnay, Pinot bianco · Franciacorta DOCG Brut · Antinori", MORBIDO, "50", BRUT),
     v("Marchese Antinori Blanc de Blancs", "Chardonnay · Franciacorta DOCG Brut · Tenuta Montenisa, Antinori", FRESCO, "48", BRUT)]),
   (IT, "Toscana", [
@@ -143,8 +141,6 @@ CARTA = [
     v("Levii Extra Brut Rosé", "Chardonnay, Pinot nero · Metodo classico · Trento DOC", MINERALE, "48", EXTRA + ". Rifermentazione in bottiglia")]),
   (IT, "Lombardia", [
     v("Marchese Antinori Rosé", "Franciacorta DOCG Brut · Tenuta Montenisa, Antinori", MORBIDO, "50", BRUT)]),
-  (IT, "Veneto", [
-    v("Bellussì", "Glera, Pinot nero · Valdobbiadene DOC millesimato · Bellussì", MINERALE, "30", "secco, residuo zuccherino 9–10 g/l")]),
   (IT, "Toscana", [
     v("Particolare", "Sangiovese, Syrah · Spumante Brut · Tenuta del Buonamico", MORBIDO, "30", BRUT)]),
   (IT, "Sicilia", [
@@ -160,9 +156,9 @@ CARTA = [
     v("Malard", "Pinot noir, Chardonnay · Maison Malard", STRUTT, "88"),
     v("Larmandier Premier Cru", "Blanc de Blancs Brut · Larmandier Père & Fils", MINERALE, "80", BRUT),
     v("Christophe Dedet", "Blanc de Blancs, Chardonnay 100% · Vaudemange · Brut", FRESCO, "68", BRUT),
-    v("Paul Goerg", "Pinot noir · Cuvée Extra Brut", MINERALE, "65", EXTRA),
     v("Jamart Carte Blanche", "Pinot meunier 100% · Brut", FRESCO, "62", BRUT),
-    v("The Petit Grand Cru", "Pinot noir 80%, Chardonnay 20% · Ambonnay · Brut", "Vivace e morbido", "60", BRUT),
+    v("The Petit Grand Cru", "Pinot noir 80%, Chardonnay 20% · Ambonnay · Brut", "Vivace e morbido", "53", BRUT),
+    v("The Petit Grand Cru Rosé", "Rosé · Ambonnay · Brut", '<span class="tbd">da definire</span>', "53", BRUT, nuovo=NUOVO),
     v("Boulard-Bauquaire Tradition", "Chardonnay 40%, Pinot noir 40%, Pinot meunier 20% · Brut", MORBIDO, "52", BRUT)]),
  ]),
  ("I Rossi", "Red wines", [
@@ -212,7 +208,7 @@ body { font-family: "Cormorant Garamond", Garamond, serif; color: #152b61; backg
 .sot { left: 215pt; top: 52pt; font-size: 15pt; font-style: italic; color: #675e53; letter-spacing: .06em; }
 .band { width: 52pt; height: 66pt; object-fit: contain; }
 .reg { left: 122pt; display: flex; align-items: center; gap: 12pt; height: 42pt; }
-.reg .m { width: 46pt; height: 42pt; flex: none; -webkit-mask-repeat: no-repeat; -webkit-mask-position: center; -webkit-mask-size: contain; }
+.reg .m { width: 58pt; height: 48pt; margin: -3pt 0; flex: none; -webkit-mask-repeat: no-repeat; -webkit-mask-position: center; }
 .reg h2 { font-size: 21pt; font-weight: 600; }
 .reg .paese { font-size: 9pt; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #675e53; margin-left: 2pt; }
 .v { left: 122pt; width: 392pt; }
@@ -231,6 +227,19 @@ body { font-family: "Cormorant Garamond", Garamond, serif; color: #152b61; backg
 HEAD = """<!doctype html><html lang="it"><head><meta charset="utf-8"><title>Cusin · Carta dei vini</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
 <style>{css}</style></head><body>"""
+
+
+def dim_sagoma(nome, lato=33, maxw=58, maxh=48):
+    """Misure (pt) di una sagoma: stessa superficie apparente per tutte (lato del quadrato equivalente),
+    senza superare il riquadro maxw × maxh. Così una regione lunga e stretta non sembra più piccola delle altre."""
+    import numpy as np
+    from PIL import Image
+    a = np.asarray(Image.open(IMG / f"reg-{nome}.png").convert("RGBA"))[:, :, 3] / 255.0
+    h_px, w_px = a.shape
+    sc = lato / (a.sum() ** 0.5)
+    w, h = w_px * sc, h_px * sc
+    r = min(1, maxw / w, maxh / h)
+    return w * r, h * r
 
 
 def dati(nome):
@@ -307,7 +316,12 @@ def pagina_html(p, num):
             if paese is None:
                 continue
             m = SAGOME.get(reg, "francia" if paese[1] == "Francia" else None)
-            mm = f'<div class="m" style="background:{col};-webkit-mask-image:url({dati("reg-" + m + ".png")})"></div>' if m else '<div class="m"></div>'
+            if m:
+                w, hh_ = dim_sagoma(m)
+                mm = (f'<div class="m" style="background:{col};-webkit-mask-image:url({dati("reg-" + m + ".png")});'
+                      f'-webkit-mask-size:{w:.1f}pt {hh_:.1f}pt"></div>')
+            else:
+                mm = '<div class="m"></div>'
             nome = reg if paese[1] == "Italia" else reg
             pa = "" if paese[1] == "Italia" else f'<span class="paese">{paese[1]}</span>'
             h += f'<div class="reg" style="top:{y}pt">{mm}<h2>{nome}</h2>{pa}</div>'
