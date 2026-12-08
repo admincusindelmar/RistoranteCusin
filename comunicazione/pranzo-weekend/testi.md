@@ -94,7 +94,7 @@ Sabato. Domenica. A pranzo.
 
 Il crudo, la carta, i nostri percorsi e il mare davanti: nel fine settimana Cusin vi aspetta anche a mezzogiorno.
 
-Scegliete il giorno e prenota ora dal link in bio.
+Prenota ora dal link in bio.
 
 #Cusin #Antignano #Livorno #PranzoDelWeekend #CucinaDiMare
 
