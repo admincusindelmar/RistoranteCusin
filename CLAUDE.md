@@ -12,6 +12,7 @@ Chi lavora qui deve sapere tutto ciò che sapeva Carmine. Le decisioni e il loro
 - `genera.sh` — rigenera i due PDF in `pdf/` con Chrome headless. Serve la connessione, perché i caratteri arrivano da Google Fonts.
 - `genera_cloud.py` — la stessa cosa nell'ambiente cloud di Claude Code, dove Chrome non scarica da solo i caratteri: `python3 genera_cloud.py`.
 - `genera_a3.py` — genera il **menù A3** orizzontale, solo fronte e solo in italiano, leggendo piatti, prezzi e allergeni da `sorgenti/menu.html`: `python3 genera_a3.py`. L'A3 non si modifica a mano: si corregge `menu.html` e si rilanciano tutti e due gli script. `sorgenti/menu-a3.generato.html` lo riscrive lo script ogni volta.
+- `genera_racconti_sala_grande.py` → `pdf/<Percorso>_racconto-sala-grande.pdf` — solo il racconto per la sala dei tre percorsi, a corpo grande, un foglio A4 ciascuno. Legge i `sorgenti/racconto-*.html` di `genera_racconti_degustazioni.py`: si rilancia dopo di lui.
 - `genera_a3_cucina.py` → `pdf/Menu-Autunno-2026_A3_Cucina.pdf` — l'A3 per la cucina: tutti i piatti con ingredienti e allergeni, solo in italiano, senza prezzi, QR e servizi. Legge `sorgenti/menu.html` come l'A3 di sala: si rilancia dopo ogni modifica del menù.
 - **Carta dei vini** (dal 06.12.2026), da `riferimenti/vini/2026-12-06_CartaVini2026-originale.pdf` (file Canva):
   - `genera_carta_vini_originale.py` → `pdf/Carta-dei-Vini-2026_Originale-aggiornata.pdf`: la grafica originale senza fondo grigio, con i vini nuovi su pagine nello stesso stile;
