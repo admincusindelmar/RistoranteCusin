@@ -75,5 +75,84 @@ def main():
         print("ok", nome)
 
 
+def germania():
+    """Sagoma della Germania (per «Mosella») da world-atlas 2.0.2 (Natural Earth 1:50m, riferimenti/vini/mappe/)."""
+    import math
+    from PIL import Image, ImageDraw
+    topo = json.loads((QUI / "riferimenti" / "vini" / "mappe" / "world-atlas-2.0.2-countries-50m.json").read_text())
+    sx, sy = topo["transform"]["scale"]; tx, ty = topo["transform"]["translate"]
+    archi = []
+    for a in topo["arcs"]:
+        x = y = 0; pts = []
+        for dx, dy in a:
+            x += dx; y += dy
+            pts.append((x * sx + tx, y * sy + ty))
+        archi.append(pts)
+    def arco(i):
+        return archi[i] if i >= 0 else archi[~i][::-1]
+    geo = next(g for g in topo["objects"]["countries"]["geometries"] if g.get("properties", {}).get("name") == "Germany")
+    poligoni = geo["arcs"] if geo["type"] == "MultiPolygon" else [geo["arcs"]]
+    anelli = []
+    for pol in poligoni:
+        anello = []
+        for i in pol[0]:
+            anello += arco(i)
+        anelli.append(anello)
+    k = math.cos(math.radians(51))
+    tutti = [(x * k, -y) for r in anelli for x, y in r]
+    x0, x1 = min(p[0] for p in tutti), max(p[0] for p in tutti)
+    y0, y1 = min(p[1] for p in tutti), max(p[1] for p in tutti)
+    sc = 1200 / max(x1 - x0, y1 - y0)
+    W, H = round((x1 - x0) * sc) + 8, round((y1 - y0) * sc) + 8
+    im = Image.new("L", (W, H), 0)
+    d = ImageDraw.Draw(im)
+    for r in anelli:
+        d.polygon([((x * k - x0) * sc + 4, (-y - y0) * sc + 4) for x, y in r], fill=255)
+    im = im.resize((W // 2, H // 2), Image.LANCZOS)      # bordo morbido come le altre
+    rgba = Image.new("RGBA", im.size, (0, 0, 0, 0)); rgba.putalpha(im)
+    nero = Image.new("RGBA", im.size, (0, 0, 0, 255)); nero.putalpha(im)
+    nero.save(IMG / "reg-germania.png")
+    togli_isolette(IMG / "reg-germania.png")
+    print("ok germania")
+
+
+def bandiere():
+    """Bandiere tutte sullo stesso modello (8.12.2026): la francese di Canva fa da stampo (asta, pieghe, ombre),
+    e da lì si ricavano l'italiana e la tedesca. Neozelandese e californiana sono già su questo modello."""
+    import numpy as np
+    from PIL import Image
+    fr = np.asarray(Image.open(IMG / "bandiera-fr.png").convert("RGBA")).astype(float)
+    H, W = fr.shape[:2]
+    L = fr[:, :, :3] @ [0.299, 0.587, 0.114]
+    al = fr[:, :, 3]
+    x0, x1, y0, y1 = 60, 259, 54, 373          # tessuto della bandiera nello stampo
+    tess = np.zeros((H, W), bool)
+    tess[y0:, x0 - 2:x1 + 3] = al[y0:, x0 - 2:x1 + 3] > 0
+    xs = np.arange(W)
+    fascia = np.clip((xs - x0) * 3 // (x1 - x0 + 1), 0, 2)
+    medie = [L[y0 + 20:y0 + 200, x0 + k * 67 + 8:x0 + k * 67 + 58].mean() for k in range(3)]
+    ombra = L / np.array(medie)[fascia][None, :]
+    def fai(nome, colori, verticale=True):
+        out = fr.copy()
+        if verticale:
+            idx = np.broadcast_to(fascia[None, :], (H, W))
+        else:
+            ys = np.arange(H)
+            idx = np.broadcast_to(np.clip((ys - y0) * 3 // (y1 - y0 + 1), 0, 2)[:, None], (H, W))
+        base = np.array(colori, float)[idx]
+        nuovo = np.clip(base * ombra[:, :, None] + (ombra[:, :, None] - 1) * 35, 0, 255)
+        out[:, :, :3] = np.where(tess[:, :, None], nuovo, fr[:, :, :3])
+        Image.fromarray(out.astype(np.uint8)).save(IMG / f"bandiera-{nome}.png")
+        print("ok bandiera", nome)
+    fai("it", [(0, 146, 70), (244, 245, 240), (206, 43, 55)])
+    fai("de", [(26, 26, 26), (221, 0, 0), (255, 206, 0)], verticale=False)
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--bandiere" in sys.argv:
+        bandiere()
+    elif "--germania" in sys.argv:
+        germania()
+    else:
+        main()

@@ -191,8 +191,8 @@ COLORI = {"I Bianchi": "#e2cd86", "Le mezze bottiglie": "#e2cd86", "I Rosati": "
           "Le Bollicine rosate": "#dcb0aa", "Champagne": "#8fa8c4", "I Rossi": "#8d3d4b"}
 SAGOME = {"Toscana": "toscana", "Trentino Alto Adige": "trentino", "Lombardia": "lombardia", "Veneto": "veneto",
           "Umbria": "umbria", "Liguria": "liguria", "Puglia": "puglia", "Sicilia": "sicilia", "Sardegna": "sardegna",
-          "Marlborough": "nuovazelanda", "California": "california"}
-BANDIERE = {"Italia": "it", "Francia": "fr", "Nuova Zelanda": "nz", "Stati Uniti": "us"}
+          "Marlborough": "nuovazelanda", "California": "california", "Mosella": "germania"}
+BANDIERE = {"Italia": "it", "Francia": "fr", "Nuova Zelanda": "nz", "Stati Uniti": "us", "Germania": "de"}
 Y0, YMAX = 100, 798          # area dei vini (pt)
 
 CSS = """
@@ -204,9 +204,11 @@ body { font-family: "Cormorant Garamond", Garamond, serif; color: #152b61; backg
 .tbd { background: #fff0a0; box-shadow: 0 0 0 1.5px #fff0a0; }
 .bott { left: 131pt; top: 37pt; width: 66pt; height: 23pt; object-fit: contain; object-position: left center; }
 .tit { left: 215pt; top: 22pt; font-size: 21pt; font-weight: 600; letter-spacing: .32em; white-space: nowrap; }
-.filo { left: 196pt; top: 48.5pt; width: 334pt; height: 0; border-top: 1px solid #b8975a; }
+/* linea dell'intestazione: un riempimento di spessore fisso (non un bordo da 1px, che nel PDF cambia spessore) */
+.filo { left: 196pt; top: 48pt; width: 334pt; height: .9pt; background: #b8975a; }
 .sot { left: 215pt; top: 52pt; font-size: 15pt; font-style: italic; color: #675e53; letter-spacing: .06em; }
-.band { width: 52pt; height: 66pt; object-fit: contain; }
+/* bandiere 320×400 px a 52×65 pt: l'asta (righe 45–51) sta a 7,9 pt dal bordo alto */
+.band { width: 52pt; height: 65pt; }
 .reg { left: 122pt; display: flex; align-items: center; gap: 12pt; height: 42pt; }
 .reg .m { width: 58pt; height: 48pt; margin: -3pt 0; flex: none; display: flex; align-items: center; justify-content: center; }
 .reg h2 { font-size: 21pt; font-weight: 600; }
@@ -220,7 +222,6 @@ body { font-family: "Cormorant Garamond", Garamond, serif; color: #152b61; backg
 .riga { left: 518.5pt; width: 0; border-left: 1.2px solid #d6c6a5; }
 .piede { left: 113.4pt; width: 433.4pt; top: 806pt; border-top: 1px solid rgba(21,43,97,.25); padding-top: 6pt;
   display: flex; justify-content: space-between; font-size: 8pt; letter-spacing: .24em; text-transform: uppercase; color: #675e53; }
-.de { width: 40pt; height: 56pt; background: linear-gradient(#111 0 33%, #d00 33% 66%, #fc0 66%); clip-path: polygon(0 0, 100% 0, 100% 82%, 50% 100%, 0 82%); }
 #misura { position: absolute; left: 0; top: 0; width: 392pt; }
 """
 
@@ -286,8 +287,6 @@ def vino_html(x):
 
 
 def bandiera(paese, left, top):
-    if paese == "Germania":
-        return f'<div class="de" style="left:{left + 6}pt;top:{top + 4}pt"></div>'
     return f'<img class="band" src="{(IMG / ("bandiera-" + BANDIERE[paese] + ".png")).as_uri()}" style="left:{left}pt;top:{top}pt">'
 
 
@@ -325,9 +324,10 @@ def pagina_html(p, num):
     col = COLORI[tit]
     paesi = [d[0][1] for t, d, *_ in p["voci"] if t == "reg" and d[0]]
     paese_testa = paesi[0] if paesi else "Italia"
+    stretto = ' style="letter-spacing:.12em"' if len(tit) > 16 else ""     # titoli lunghi: non arrivano alla bandiera
     # 8.12.2026: la linea va sotto la bottiglia (prima nel codice) e parte da dietro la bottiglia
-    h = (f'<div class="filo" style="left:170pt;width:360pt"></div><img class="bott" src="{tinta("bottiglia.png", col)}"><div class="tit">{tit.upper()}</div>'
-         f'<div class="sot">{en}</div>' + bandiera(paese_testa, 498, 36))
+    h = (f'<div class="filo" style="left:170pt;width:335pt"></div><img class="bott" src="{tinta("bottiglia.png", col)}"><div class="tit"{stretto}>{tit.upper()}</div>'
+         f'<div class="sot">{en}</div>' + bandiera(paese_testa, 498, 40.6))      # asta centrata sulla linea (48,45 pt)
     blocco = None
     righe = []
     for t, d, y, *rest in p["voci"]:
@@ -364,7 +364,7 @@ def pagina_html(p, num):
 def calici_html():
     h = (f'<img src="{(IMG / "calici.png").as_uri()}" style="left:122pt;top:75pt;width:138pt">'
          '<div class="tit" style="left:122pt;top:24pt">SERVIZIO</div><div class="sot" style="left:122pt;top:52pt">Service</div>'
-         '<div class="filo" style="left:122pt;top:48.5pt;width:408pt"></div>'
+         '<div class="filo" style="left:122pt;width:408pt"></div>'
          '<h2 style="left:122pt;top:225pt;font-size:17pt;font-weight:600">Al calice <span style="font-weight:400;font-style:italic;color:#675e53">· By the glass</span></h2>'
          '<p style="left:122pt;top:252pt;width:400pt;font-size:13pt;line-height:17pt">Per ogni tipologia una selezione di etichette in rotazione. Prezzo per calice.'
          '<br><i style="color:#675e53">For each type a selection of rotating labels. Price per glass.</i></p>')
