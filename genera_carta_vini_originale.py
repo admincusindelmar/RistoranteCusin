@@ -35,7 +35,7 @@ TERLANO = [
 ]
 CA_BRUSADE = [("Ca' Brusade", "Chardonnay - DOC Curtefranca, Freccianera Fratelli Berlucchi", "Morbido e Rotondo", "22")]
 SANCERRE = [("Sancerre", "Sauvignon Blanc - Sancerre, Loira - Serge Laporte", "Minerale", "40")]
-PETIT_ROSE = ("The Petit Rosé", "Brut Rosé - Ambonnay - Grand Cru", '<span class="tbd">da definire</span>', "53")
+PETIT_ROSE = ("The Petit Rosé", "Brut Rosé - Ambonnay - Grand Cru", "Agrumato, Fresco e con note floreali - " + BRUT, "53")
 # prezzi cambiati sulle pagine originali: (pagina originale, prezzo vecchio, y del prezzo) -> prezzo nuovo
 PREZZI = {(6, "38", 391): "28", (11, "60", 615): "53"}
 MEZZE = [

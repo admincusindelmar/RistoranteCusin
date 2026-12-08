@@ -158,7 +158,7 @@ CARTA = [
     v("Christophe Dedet", "Blanc de Blancs, Chardonnay 100% · Vaudemange · Brut", FRESCO, "68", BRUT),
     v("Jamart Carte Blanche", "Pinot meunier 100% · Brut", FRESCO, "62", BRUT),
     v("The Petit Grand Cru", "Pinot noir 80%, Chardonnay 20% · Ambonnay · Brut", "Vivace e morbido", "53", BRUT),
-    v("The Petit Grand Cru Rosé", "Rosé · Ambonnay · Brut", '<span class="tbd">da definire</span>', "53", BRUT, nuovo=NUOVO),
+    v("The Petit Grand Cru Rosé", "Rosé · Ambonnay · Brut", "Agrumato, fresco e con note floreali", "53", BRUT, nuovo=NUOVO),
     v("Boulard-Bauquaire Tradition", "Chardonnay 40%, Pinot noir 40%, Pinot meunier 20% · Brut", MORBIDO, "52", BRUT)]),
  ]),
  ("I Rossi", "Red wines", [
