@@ -316,6 +316,8 @@ def impagina(pg):
                     pagine.append(cur); cur = {"sez": (tit, en), "voci": []}; y = Y0
                     if i > 0:
                         cur["voci"].append(("reg", (paese, reg), y)); y += 50
+                if paese is None and y < 118:     # voce senza regione in cima alla pagina: stacco dalla punta della bandiera
+                    y = 118
                 if i == 0 and reg:
                     cur["voci"].append(("reg", (paese, reg), y)); y += 50
                 cur["voci"].append(("vino", x, y, h)); y += h
@@ -358,7 +360,7 @@ def pagina_html(p, num):
             blocco = None
         else:
             hh = rest[0]
-            h += f'<div class="v" style="top:{y}pt">{vino_html(d)}</div><div class="pz" style="top:{y + 16}pt">{prezzo(d["prezzo"])}</div>'
+            h += f'<div class="v" style="top:{y}pt">{vino_html(d)}</div><div class="pz" style="top:{y + (16 if d["dett"] else 0)}pt">{prezzo(d["prezzo"])}</div>'
             blocco = (blocco[0] if blocco else y - 3, y + hh - 6)
     if blocco:
         righe.append(blocco)

@@ -312,3 +312,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Proposta, «Mosella»: aggiunta la sagoma della Germania (world-atlas 2.0.2, Natural Earth 1:50m, `python3 genera_sagome_regioni.py --germania`), come la Francia per Borgogna e Loira.
 - Proposta, linee dei prezzi (8.12.2026): filetto di 0,75 pt; tutte le bandiere (in testa e accanto alle regioni) sono centrate sull'asse delle linee, e ogni tratto di linea si ferma 5 pt prima e dopo una bandiera, senza passarci sopra.
 - Proposta: tolta la scritta «novità» dai vini aggiunti (Gioacchino).
+- Proposta: «Le Bollicine selezionate Cusin» ha il prezzo sulla stessa riga del nome (le voci senza descrizione non lo abbassano più) e parte più in basso, staccata dalla punta della bandiera.
