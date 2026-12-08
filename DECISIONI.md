@@ -293,3 +293,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 ## 8.12.2026 · Pranzo del weekend, creatività a rotazione
 - Quattro creatività in linea Holo (`comunicazione/pranzo-weekend/`), senza date, da far uscire a rotazione ogni mercoledì: terrazza, polpo, mazzancolle, tipografica su avorio. Ciascuna in 4:5 e 9:16, con testi per Instagram, Facebook e inserzione.
 - A pranzo nel weekend si servono la carta e i percorsi (Gioacchino, 7.12.2026).
+- 8.12.2026: aggiunte le creatività 5 (cannolo di verza) e 6 (medaglioni di mazzancolle) dalle foto del giorno, corrette con bilanciamento del bianco pieno (luce calda da cucina) e strette sul piatto con una leggera vignettatura. Riconoscimento dei piatti da confermare con la sala.

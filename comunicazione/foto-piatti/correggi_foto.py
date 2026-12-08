@@ -25,11 +25,13 @@ REGOLE = {
     "2026-12-07_crudo-piatto-blu-1.jpg": (1.08, 1.00),
     "2026-12-07_crudo-piatto-blu-2.jpg": (1.08, 1.00),
     "2026-12-07_verza-tramonto.jpg": (1.00, 1.00),
+    "2026-12-08_cannolo-verza.jpg": (1.15, 0.88, "forte"),
+    "2026-12-08_medaglioni-mazzancolle.jpg": (1.12, 0.86, "forte"),
 }
 BIANCO = np.array([246.0, 243.0, 237.0])  # bianco del piatto: appena caldo, come la luce di sala
 
 
-def correggi(img, sat, luce):
+def correggi(img, sat, luce, wb_forza="normale"):
     a = np.asarray(img.convert("RGB")).astype(np.float64)
     lum = a.mean(axis=2)
     mx, mn = a.max(axis=2), a.min(axis=2)
@@ -37,12 +39,17 @@ def correggi(img, sat, luce):
     # pixel del piatto: chiari e quasi neutri
     soglia = np.percentile(lum, 70)
     maschera = (lum >= soglia) & (satpx < 0.12) & (lum < 252)
+    if wb_forza == "forte":  # con la luce calda il piatto non è neutro: si prende la zona chiara più ampia
+        maschera = (lum >= np.percentile(lum, 55)) & (lum < 250)
     if maschera.sum() > 500:
         ref = a[maschera].mean(axis=0)
         # bilanciamento del bianco a metà forza e con limiti, per non stravolgere i colori
-        wb = np.clip(ref.mean() / ref, 0.9, 1.12) ** 0.7 * np.array([1.01, 1.0, 0.985])
+        if wb_forza == "forte":  # luce calda da cucina: bilanciamento pieno
+            wb = np.clip(ref.mean() / ref, 0.75, 1.35) * np.array([1.01, 1.0, 0.985])
+        else:
+            wb = np.clip(ref.mean() / ref, 0.9, 1.12) ** 0.7 * np.array([1.01, 1.0, 0.985])
         # esposizione: il piatto verso 236, senza mai bruciare
-        esp = np.clip(236 / ref.mean(), 0.97, 1.25) * luce
+        esp = np.clip(236 / (ref * wb).mean(), 0.97 if wb_forza != "forte" else 0.8, 1.3) * luce
         a = a * wb * esp
     # punto del nero, leggero
     nero = min(np.percentile(a.mean(axis=2), 0.3), 18)
@@ -65,12 +72,12 @@ def correggi(img, sat, luce):
 
 def main():
     OUT.mkdir(exist_ok=True)
-    for nome, (sat, luce) in REGOLE.items():
+    for nome, regola in REGOLE.items():
         im = Image.open(SRC / nome)
         if nome.startswith("2026-12-07_verza"):
             out = im.convert("RGB")  # già lavorata: si lascia com'è
         else:
-            out = correggi(im, sat, luce)
+            out = correggi(im, *regola)
         out.save(OUT / nome, quality=93)
         print("ok", nome)
 

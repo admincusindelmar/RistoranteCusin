@@ -1,4 +1,4 @@
-# Pranzo del weekend · 4 creatività a rotazione (8.12.2026)
+# Pranzo del weekend · 6 creatività a rotazione (8.12.2026)
 
 Escono ogni mercoledì e ricordano che sabato e domenica Cusin è aperto anche a pranzo. Linea Holo.
 Ogni creatività ha il post (`post-*.png`, 1080 × 1350) e la versione verticale (`storia-*.png`, 1080 × 1920) per storie, reel e inserzioni.
@@ -11,6 +11,8 @@ Nessuna data nelle immagini: si possono riusare ogni settimana. Si rigenerano co
 | 2ª | 2 · Il weekend comincia a tavola (polpo) |
 | 3ª | 3 · Un pranzo che vale il viaggio (mazzancolle) |
 | 4ª | 4 · Sabato. Domenica. (tipografica) |
+| 5ª | 5 · Il cannolo di verza |
+| 6ª | 6 · Croccanti e leggere (medaglioni di mazzancolle) |
 Poi si ricomincia. Quando arrivano foto nuove dei piatti, si cambia la foto della 2 e della 3.
 
 ---
@@ -111,8 +113,56 @@ Prenota ora: [LINK DI PRENOTAZIONE]
 
 ---
 
+## 5 · Il cannolo di verza.
+
+**Instagram**
+Il cannolo di verza: robiola, pera e olio al wakame, dentro una foglia di cavolo scottata.
+
+È uno dei piatti della nostra carta, e lo trovate anche nel percorso vegetariano Livorno senza pesce. Sabato e domenica Cusin è aperto anche a pranzo.
+
+Prenota ora dal link in bio.
+
+#Cusin #Antignano #Livorno #PranzoDelWeekend #Vegetariano
+
+**Facebook**
+Il cannolo di verza: robiola, pera e olio al wakame, dentro una foglia di cavolo scottata.
+È uno dei piatti della nostra carta, e lo trovate anche nel percorso vegetariano Livorno senza pesce. Sabato e domenica Cusin è aperto anche a pranzo.
+Prenota ora: [LINK DI PRENOTAZIONE]
+
+**Inserzione**
+- Testo principale: Il cannolo di verza con robiola e pera, dalla nostra carta. Sabato e domenica Cusin è aperto anche a pranzo, sul mare di Antignano.
+- Titolo: Il pranzo del weekend da Cusin
+- Descrizione: Cusin · Antignano, Livorno
+- Pulsante: Prenota ora
+
+---
+
+## 6 · Croccanti e leggere.
+
+**Instagram**
+Croccanti fuori, morbide dentro: i medaglioni di mazzancolle in pastella leggera di farina di riso, su maionese agli agrumi.
+
+Li trovate nella nostra carta. Sabato e domenica Cusin è aperto anche a pranzo.
+
+Prenota ora dal link in bio.
+
+#Cusin #Antignano #Livorno #PranzoDelWeekend #CucinaDiMare
+
+**Facebook**
+Croccanti fuori, morbide dentro: i medaglioni di mazzancolle in pastella leggera di farina di riso, su maionese agli agrumi.
+Li trovate nella nostra carta. Sabato e domenica Cusin è aperto anche a pranzo.
+Prenota ora: [LINK DI PRENOTAZIONE]
+
+**Inserzione**
+- Testo principale: Croccanti fuori, morbide dentro: i medaglioni di mazzancolle in pastella di riso. Sabato e domenica Cusin è aperto anche a pranzo, sul mare di Antignano.
+- Titolo: Sabato e domenica, anche a pranzo
+- Descrizione: Cusin · Antignano, Livorno
+- Pulsante: Prenota ora
+
+---
+
 ## Come sponsorizzarli
-- Una sola campagna «Pranzo del weekend» con le 4 creatività dentro lo stesso gruppo di inserzioni: Meta mostra di più quella che funziona meglio.
+- Una sola campagna «Pranzo del weekend» con le 6 creatività dentro lo stesso gruppo di inserzioni: Meta mostra di più quella che funziona meglio.
 - Dal mercoledì alla domenica a mezzogiorno, con budget totale e programmazione delle inserzioni; pubblico entro 25–30 km da Antignano.
 - Nelle inserzioni il link va nel pulsante «Prenota ora», quindi nel testo non serve «link in bio».
 - Il post organico del mercoledì si programma da Meta Business Suite (Pianifica), una settimana per volta o un mese alla volta: la ripetizione automatica non esiste.
