@@ -289,3 +289,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 ## 7.12.2026 · Carosello del pranzo di Natale
 - Carosello in linea Holo (`comunicazione/2026-12-25_natale/carosello-*.png`): copertina con la foto della terrazza, tre slide avorio con il menù, chiusura blu. Niente foto di piatti perché non ce ne sono ancora di quelli di Natale; niente prezzo nelle immagini.
 - Didascalia riscritta senza emoji e con 5 hashtag, un solo invito («Prenota ora»), come chiede il Manuale.
+
+## 8.12.2026 · Pranzo del weekend, creatività a rotazione
+- Quattro creatività in linea Holo (`comunicazione/pranzo-weekend/`), senza date, da far uscire a rotazione ogni mercoledì: terrazza, polpo, mazzancolle, tipografica su avorio. Ciascuna in 4:5 e 9:16, con testi per Instagram, Facebook e inserzione.
+- A pranzo nel weekend si servono la carta e i percorsi (Gioacchino, 7.12.2026).
