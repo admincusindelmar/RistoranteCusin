@@ -313,3 +313,10 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Proposta, linee dei prezzi (8.12.2026): filetto di 0,75 pt; tutte le bandiere (in testa e accanto alle regioni) sono centrate sull'asse delle linee, e ogni tratto di linea si ferma 5 pt prima e dopo una bandiera, senza passarci sopra.
 - Proposta: tolta la scritta «novità» dai vini aggiunti (Gioacchino).
 - Proposta: «Le Bollicine selezionate Cusin» ha il prezzo sulla stessa riga del nome (le voci senza descrizione non lo abbassano più) e parte più in basso, staccata dalla punta della bandiera.
+
+## 8.12.2026 · Carta dei vini, proposta: ordine per stile e vini da spingere
+- Solo nella proposta (la versione originale resta nell'ordine di Canva). I vini non sono più in ordine di prezzo: dentro ogni regione vanno per stile, dal più leggero al più strutturato (fresco e sapido → minerale → morbido e rotondo → strutturato e persistente), così i prezzi risultano mescolati e il cliente sceglie per gusto.
+- In ogni gruppo di stile vengono prima i vini da spingere; la bottiglia più cara della regione chiude il suo gruppo (fa da riferimento senza aprire la lista).
+- Vini da spingere (Gioacchino): Chiuse Etna Rosato, i due Crémant d'Alsace di Charles Baur, i vini di Campo al Noce, le bollicine Levii, Sal Do, Kim Crawford.
+- Anche le regioni: prima l'Italia, poi l'estero; dentro ciascuno, prima le regioni con vini da spingere (Sicilia sale al secondo posto nelle bollicine rosate, Nuova Zelanda e California passano davanti a Mosella e Francia nei bianchi).
+- Le regole sono in `riordina()` e `da_spingere()` in `genera_carta_vini.py`: per cambiare i vini da spingere si modifica `da_spingere()`.

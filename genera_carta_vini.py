@@ -183,6 +183,45 @@ CARTA = [
  ]),
 ]
 
+# --- Ordine dentro ogni regione (8.12.2026, Gioacchino) -----------------------------------------------
+# Non per prezzo: per stile, dal più leggero al più strutturato, così i prezzi risultano mescolati e il cliente
+# sceglie per gusto. In ogni gruppo di stile vengono prima i vini da spingere; la bottiglia più cara della regione
+# chiude il suo gruppo (resta come riferimento, ma non apre la lista). Il resto mantiene l'ordine di partenza.
+STILI = ["fresco", "agrumato", "minerale", "vivace", "morbido", "rotondo", "strutturato"]
+
+
+def stile(x):
+    g = x["gusto"].lower()
+    for i, k in enumerate(STILI):
+        if g.startswith(k):
+            return i
+    return len(STILI)
+
+
+def da_spingere(x):
+    return ("Campo al Noce" in x["dett"] or x["nome"].startswith("Levii") or x["nome"] == "Chiuse"
+            or "Charles Baur" in x["nome"] or x["nome"].startswith("Sal Do") or x["nome"].startswith("Kim Crawford"))
+
+
+def riordina(vini):
+    prezzi = [float(x["prezzo"].replace(",", ".")) for x in vini if x["prezzo"]]
+    top = max(prezzi) if len(vini) > 2 and prezzi else None
+    def chiave(ix):
+        i, x = ix
+        cara = x["prezzo"] and float(x["prezzo"].replace(",", ".")) == top and not da_spingere(x)
+        return (stile(x), 0 if da_spingere(x) else 2 if cara else 1, i)
+    return [x for _, x in sorted(enumerate(vini), key=chiave)]
+
+
+for _, _, gruppi in CARTA:
+    for k, (paese, reg, vini) in enumerate(gruppi):
+        gruppi[k] = (paese, reg, riordina(vini))
+    # anche le regioni: prima l'Italia, poi l'estero; dentro ciascuno, prima le regioni con vini da spingere
+    ordine = sorted(enumerate(gruppi), key=lambda ig: (-1 if ig[1][0] is None else 0 if ig[1][0][1] == "Italia" else 1,
+                                                      0 if any(da_spingere(x) for x in ig[1][2]) else 1, ig[0]))
+    gruppi[:] = [g for _, g in ordine]
+
+
 CALICI = [("Calice di bianco", "8"), ("Calice di rosato", "8"), ("Calice di rosso", "8"), ("Calice di bollicina bianca", "10"),
           ("Calice di bollicina rosata", "10"), ("Calice di Franciacorta", "14"), ("Calice di Champagne", "23")]
 
