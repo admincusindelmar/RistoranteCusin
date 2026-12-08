@@ -70,13 +70,10 @@ CARTA = [
   (IT, "Liguria", [
     v("Vermentino", "Vermentino · Colli di Luni DOC · Tenuta La Ghiaia", FRESCO, "22"),
     v("Atys", "Vermentino con lieviti indigeni · Colli di Luni DOC · Tenuta La Ghiaia", MINERALE, "27")]),
-  (IT, "Puglia", [
-    v("Tormaresca", "Chardonnay · Puglia IGT · Tormaresca, Antinori", FRESCO, "18")]),
   (IT, "Sicilia", [
     v("Scalunera", "Carricante · Etna Bianco DOC · Torre Mora", MINERALE, "30")]),
   (IT, "Sardegna", [
     v("Karmis", "Vermentino, Vernaccia · Sardegna IGT · Contini", FRESCO, "26"),
-    v("Elibaria", "Vermentino · Sardegna DOCG · Contini", STRUTT, "26"),
     v("Indolente", "Vermentino · DOC · Tenuta Asinara", MORBIDO, "30"),
     v("Bentu Luna Unda", "Vermentino · Sardegna DOC · Bentu Luna", MINERALE, "35"),
     v("Bentu Luna V Isola Nuraghi", "Vernaccia · IGT · Bentu Luna", STRUTT, "35")]),

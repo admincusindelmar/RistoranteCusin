@@ -320,3 +320,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Vini da spingere (Gioacchino): Chiuse Etna Rosato, i due Crémant d'Alsace di Charles Baur, i vini di Campo al Noce, le bollicine Levii, Sal Do, Kim Crawford.
 - Anche le regioni: prima l'Italia, poi l'estero; dentro ciascuno, prima le regioni con vini da spingere (Sicilia sale al secondo posto nelle bollicine rosate, Nuova Zelanda e California passano davanti a Mosella e Francia nei bianchi).
 - Le regole sono in `riordina()` e `da_spingere()` in `genera_carta_vini.py`: per cambiare i vini da spingere si modifica `da_spingere()`.
+- 8.12.2026: tolti Tormaresca (con la regione Puglia) ed Elibaria (Sardegna) da entrambe le carte. La proposta scende a 15 pagine.

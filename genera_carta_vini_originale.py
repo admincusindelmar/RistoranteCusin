@@ -76,8 +76,10 @@ INDICE = [("CALICI", "1"), ("BIANCHI", "2 - 7"), ("MEZZE BOTTIGLIE", "8"), ("ROS
 # Voci tolte l'8.12.2026 (pagina originale -> rettangolo da cancellare, ritaglio che sale, spostamento, linea dei prezzi da ridisegnare)
 #   2: Vivia tolto, Vivi / Etichetta Bianca / M.I.O. salgono di una voce
 #   3: i due Maso Furli tolti (erano in fondo)
+#   4: Puglia (Tormaresca) tolta, era in fondo
 #   10: Bellussì e la regione Veneto tolti, la Toscana sale al loro posto
-SPOSTA = {2: ((115, 571, 560, 796), (115, 625, 560, 796), -54, (519.3, 203.8, 745.2)),
+SPOSTA = {4: ((110, 680, 560, 795), None, 0, None),      # Puglia con il Tormaresca, tolti l'8.12.2026 (erano in fondo)
+          2: ((115, 571, 560, 796), (115, 625, 560, 796), -54, (519.3, 203.8, 745.2)),
           3: ((115, 690, 560, 796), None, 0, (519.3, 170.7, 693)),
           10: ((110, 526, 560, 797), (110, 666, 560, 797), -143, None)}
 TOGLI = {11: [(115, 660, 560, 716)]}      # Paul Goerg: al suo posto The Petit Rosé
@@ -298,12 +300,13 @@ body { font-family: "Cormorant Garamond", serif; color: #191919; }
             for r in correzioni.get(k, []):
                 p.add_redact_annot(fitz.Rect(r))
             p.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_NONE)
-            if ref == 5:        # Karmis 37,5 cl tolto dai bianchi della Sardegna: le voci sotto salgono di una riga
+            if ref == 5:        # Karmis 37,5 cl (spostato nelle mezze) ed Elibaria (tolto l'8.12.2026) via dai bianchi della Sardegna:
+                                # Indolente e i due Bentu Luna salgono di due voci
                 p.add_redact_annot(fitz.Rect(115, 350, 560, 612))
                 p.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_REMOVE_IF_TOUCHED)
-                clip = fitz.Rect(115, 404, 560, 612)
-                p.show_pdf_page(fitz.Rect(clip.x0, clip.y0 - 52, clip.x1, clip.y1 - 52), ritaglio(W, 5, clip), 0, clip=clip)
-                p.draw_line((521, 308.5), (521, 531), color=GRIGIO_RIGA, width=1.5)
+                clip = fitz.Rect(115, 455, 560, 612)
+                p.show_pdf_page(fitz.Rect(clip.x0, clip.y0 - 105, clip.x1, clip.y1 - 105), ritaglio(W, 5, clip), 0, clip=clip)
+                p.draw_line((521, 308.5), (521, 478), color=GRIGIO_RIGA, width=1.5)
             if ref in SPOSTA:
                 tog, clip, dy, linea = SPOSTA[ref]
                 if clip:        # si copia la pagina già corretta, non l'originale
