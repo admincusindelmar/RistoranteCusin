@@ -321,3 +321,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Anche le regioni: prima l'Italia, poi l'estero; dentro ciascuno, prima le regioni con vini da spingere (Sicilia sale al secondo posto nelle bollicine rosate, Nuova Zelanda e California passano davanti a Mosella e Francia nei bianchi).
 - Le regole sono in `riordina()` e `da_spingere()` in `genera_carta_vini.py`: per cambiare i vini da spingere si modifica `da_spingere()`.
 - 8.12.2026: tolti Tormaresca (con la regione Puglia) ed Elibaria (Sardegna) da entrambe le carte. La proposta scende a 15 pagine.
+
+## 14.12.2026 · Proposte di menù di prova (Ghiotta, 50 Special, Mi garba)
+- Dai tre file Word di Gioacchino: `sorgenti/proposte-prova-2026-12.html` → `pdf/Proposte-menu-prova_Stampa.pdf` (tre pagine) e un PDF per ciascuno (`pdf/Proposta-*_prova.pdf`). Grafica e margini dei percorsi del menù, solo italiano, senza allergeni: sono prove.
+- Refusi corretti: «Carpacci odi» → Carpaccio di, «Mazzara» → Mazara, «Amouse bouche 3» → Tre amuse-bouche, «Ostrica Doge» → Ostrica del Doge; voci generiche («Benvenuto», «Pre dessert», «Dolce») scritte come «Il benvenuto della cucina», «Il pre-dessert della cucina», «Il dolce della cucina».
