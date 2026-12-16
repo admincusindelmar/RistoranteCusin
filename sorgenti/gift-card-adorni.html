@@ -4,7 +4,7 @@
 <style>
 /* Gift card di Cusin, linea Holo, formato DL 210 × 99 mm orizzontale, fronte e retro (16.12.2026).
    Entra con la lettera A4 piegata in tre in una busta DL; si stampa anche a due per foglio A4.
-   Foto della sala senza piatti, raffreddata (niente toni rosa: sorgenti/gift-img/sala-gift.jpg), che sfuma nel blu.
+   Foto della sala senza piatti né tramonto (sorgenti/gift-img/sala-gift.jpg, da sala-2), a taglio netto: niente sfumature.
    Monogramma sul blu, mai sulla foto. */
 @page { size: 210mm 99mm; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -13,9 +13,9 @@ body { background: #152B61; color: #F4EDE2; font-family: "Cormorant Garamond", s
 .nb { white-space: nowrap; }
 .pag { width: 210mm; height: 99mm; position: relative; overflow: hidden; background: #152B61; break-after: page; }
 .pag:last-child { break-after: auto; }
-.foto { position: absolute; left: 0; top: 0; width: 122mm; height: 99mm; background: url(gift-img/sala-gift.jpg) 30% 60%/cover no-repeat; }
-.foto::after { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: 45%; background: linear-gradient(90deg, rgba(21,43,97,0), #152B61); }
-.lato { position: absolute; left: 112mm; right: 8mm; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+/* foto a taglio netto, senza sfumature (la sfumatura sui toni caldi diventava rosa): separata dal blu da un filetto champagne */
+.foto { position: absolute; left: 0; top: 0; width: 104mm; height: 99mm; background: url(gift-img/sala-gift.jpg) 50% 50%/cover no-repeat; border-right: .8pt solid #D6C6A5; }
+.lato { position: absolute; left: 104mm; right: 0; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .mono { height: 15mm; margin-bottom: 4mm; }
 .eti { font-size: 7.5pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; padding-left: .3em; }
 h1 { font-weight: 500; font-size: 25pt; line-height: 1.05; margin-top: 2.5mm; }
