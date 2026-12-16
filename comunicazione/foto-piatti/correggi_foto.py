@@ -33,6 +33,9 @@ REGOLE = {
     "2026-12-16_risotto-gambero-caffe-2.jpg": (1.08, 1.0),
     "2026-12-16_tonno-caramellato-verticale.jpg": (1.08, 1.0),
     "2026-12-16_tonno-caramellato-2.jpg": (1.08, 1.0),
+    "2026-12-16_gambero-rosso-sfoglia-1.jpg": (1.08, 1.04),
+    "2026-12-16_gambero-rosso-sfoglia-2.jpg": (1.08, 1.04),
+    "2026-12-16_gambero-rosso-sfoglia-3.jpg": (1.08, 1.04),
     "2026-12-08_cannolo-verza.jpg": (1.15, 0.88, "forte"),
     "2026-12-08_medaglioni-mazzancolle.jpg": (1.12, 0.86, "forte"),
 }
