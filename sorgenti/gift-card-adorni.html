@@ -4,7 +4,7 @@
 <style>
 /* Gift card di Cusin, linea Holo, formato DL 210 × 99 mm orizzontale, fronte e retro (16.12.2026).
    Entra con la lettera A4 piegata in tre in una busta DL; si stampa anche a due per foglio A4.
-   Fronte senza foto: blu pieno e monogramma grande (in attesa di una foto della sala senza tramonto e senza piatti).
+   Fronte: il cappellino al cavolo nero di Approdo di mare, a taglio netto.
    Monogramma sul blu, mai sulla foto. */
 @page { size: 210mm 99mm; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -13,14 +13,13 @@ body { background: #152B61; color: #F4EDE2; font-family: "Cormorant Garamond", s
 .nb { white-space: nowrap; }
 .pag { width: 210mm; height: 99mm; position: relative; overflow: hidden; background: #152B61; break-after: page; }
 .pag:last-child { break-after: auto; }
-/* fronte senza foto (16.12.2026: le foto della sala sono tutte al tramonto o con piatti): come l'ultima slide
-   del carosello gift card Holo, blu pieno con il monogramma champagne grande a sinistra e un filetto verticale */
-.mono-grande { position: absolute; left: 30mm; top: 50%; transform: translate(-50%, -50%); height: 62mm; }
-.verticale { position: absolute; left: 62mm; top: 16mm; bottom: 16mm; width: .8pt; background: #D6C6A5; }
-.lato { position: absolute; left: 66mm; right: 4mm; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+/* fronte con il cappellino al cavolo nero di Approdo di mare (foto del 16.12.2026, gift-img/approdo-cappellino.jpg):
+   foto a taglio netto, niente sfumature, separata dal blu da un filetto champagne; monogramma sul blu */
+.foto { position: absolute; left: 0; top: 0; width: 99mm; height: 99mm; background: url(gift-img/approdo-cappellino.jpg) 50% 50%/cover no-repeat; border-right: .8pt solid #D6C6A5; }
+.lato { position: absolute; left: 99mm; right: 0; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .mono { height: 15mm; margin-bottom: 4mm; }
 .eti { font-size: 7.5pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; padding-left: .3em; }
-h1 { font-weight: 500; font-size: 30pt; line-height: 1.05; margin-top: 2.5mm; }
+h1 { font-weight: 500; font-size: 26pt; line-height: 1.05; margin-top: 2.5mm; }
 .riga { font-size: 12.5pt; font-style: italic; margin-top: 2mm; }
 .valore { font-size: 14pt; color: #D6C6A5; margin-top: 2.5mm; letter-spacing: .02em; }
 /* retro */
@@ -35,12 +34,12 @@ h1 { font-weight: 500; font-size: 30pt; line-height: 1.05; margin-top: 2.5mm; }
 .luogo { position: absolute; bottom: 7.5mm; right: 9mm; font-size: 6.5pt; letter-spacing: .26em; text-transform: uppercase; color: #D6C6A5; }
 </style></head><body>
 <section class="pag">
-  <img class="mono-grande" src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
-  <div class="verticale"></div>
+  <div class="foto"></div>
   <div class="lato">
+    <img class="mono" src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
     <p class="eti">La gift card di Cusin</p>
-    <h1>Una sera da fissare.</h1>
-    <p class="riga">Una cena per <span class="nb">due persone</span></p>
+    <h1>Una sera<br>da fissare.</h1>
+    <p class="riga">Approdo di mare per <span class="nb">due persone</span></p>
     <p class="valore">Valore <span class="nb">130 €</span></p>
   </div>
 </section>
