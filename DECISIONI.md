@@ -325,3 +325,9 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 ## 14.12.2026 · Proposte di menù di prova (Ghiotta, 50 Special, Mi garba)
 - Dai tre file Word di Gioacchino: `sorgenti/proposte-prova-2026-12.html` → `pdf/Proposte-menu-prova_Stampa.pdf` (tre pagine) e un PDF per ciascuno (`pdf/Proposta-*_prova.pdf`). Grafica e margini dei percorsi del menù, solo italiano, senza allergeni: sono prove.
 - Refusi corretti: «Carpacci odi» → Carpaccio di, «Mazzara» → Mazara, «Amouse bouche 3» → Tre amuse-bouche, «Ostrica Doge» → Ostrica del Doge; voci generiche («Benvenuto», «Pre dessert», «Dolce») scritte come «Il benvenuto della cucina», «Il pre-dessert della cucina», «Il dolce della cucina».
+
+## 16.12.2026 · Gift card per Angela Adorni (regalo di Sara Guacci)
+- `sorgenti/gift-card-adorni.html` → `pdf/Gift-card_Angela-Adorni.pdf` (A5 verticale) e `sorgenti/lettera-gift-adorni.html` → `pdf/Lettera-gift-card_Angela-Adorni.pdf` (A4). Si rifanno con il render di Chrome come gli altri file; per una gift card nuova si copiano i due HTML e si cambiano nomi, valore e date.
+- Gift card in linea Holo, come il carosello gift card: foto della terrazza senza piatti (`riferimenti/sala/sala-1.jpg`) che sfuma nel blu, «La gift card di Cusin», «Una sera da fissare.», cena per due persone, valore 130 €.
+- Condizioni prese dal carosello gift card: validità 60 giorni dall'emissione (16.12.2026 → 13 febbraio 2027, perché il 14 febbraio è escluso), esclusi il 25 e il 31 dicembre; coperto e acqua compresi, vini e altre bevande a parte. Niente invito a telefonare: si prenota indicando la gift card a nome della destinataria. Da verificare con la pagina gift card del sito, che da qui non si apre.
+- Lettera firmata «Gioacchino Cusin e tutta la squadra di Cusin», al «voi».
