@@ -24,3 +24,6 @@
 ## Video (`video/`, 6–7 secondi, verticali 478×850)
 - tonno-scottato-zucca-1.mp4, -2.mp4: il piatto che gira.
 - scampo-crema-zucca-1.mp4, -2.mp4: il piatto che gira.
+
+## Versioni sistemate
+In `comunicazione/foto-piatti/corrette/2026-12-16/` (script `comunicazione/foto-piatti/correggi_2026-12-16.py`): luce e bianco del piatto corretti, e ritagli che tolgono il vecchio segnatavolo (terrazza di giorno e i tre tramonti), il cartello rosso con la spirale (pesce bianco), la bottiglia di un'altra marca (tonno con crosta scura) e i bicchieri sullo sfondo (sfoglia b). Le foto della sala erano già lavorate: solo ritaglio.
