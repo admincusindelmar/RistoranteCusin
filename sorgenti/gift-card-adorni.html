@@ -2,45 +2,56 @@
 <html lang="it"><head><meta charset="utf-8"><title>Cusin · Gift card</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
 <style>
-/* Gift card di Cusin in linea Holo (comunicazione/LINEA-SOCIAL.md), formato A5 verticale, 16.12.2026.
-   Foto vera della sala senza piatti che sfuma nel blu Cusin, testi Cormorant, dettagli in champagne. */
-@page { size: 148mm 210mm; margin: 0; }
+/* Gift card di Cusin, linea Holo, formato DL 210 × 99 mm orizzontale, fronte e retro (16.12.2026).
+   Entra con la lettera A4 piegata in tre in una busta DL; si stampa anche a due per foglio A4.
+   Foto della sala senza piatti, raffreddata (niente toni rosa: sorgenti/gift-img/sala-gift.jpg), che sfuma nel blu.
+   Monogramma sul blu, mai sulla foto. */
+@page { size: 210mm 99mm; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { width: 148mm; height: 210mm; background: #152B61; color: #F4EDE2; font-family: "Cormorant Garamond", serif;
-  font-variant-numeric: lining-nums; text-align: center; position: relative; overflow: hidden;
+body { background: #152B61; color: #F4EDE2; font-family: "Cormorant Garamond", serif; font-variant-numeric: lining-nums;
   -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .nb { white-space: nowrap; }
-.foto { position: absolute; left: 0; top: 0; width: 148mm; height: 104mm; background: url(../riferimenti/sala/sala-1.jpg) 40% 62%/cover no-repeat; }
-.foto::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(rgba(21,43,97,0), #152B61); }
-.mono-alto { position: absolute; top: 9mm; left: 50%; transform: translateX(-50%); height: 15mm; }
-.testo { position: absolute; left: 12mm; right: 12mm; top: 92mm; }
-.eti { font-size: 8.5pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; }
-h1 { font-weight: 500; font-size: 31pt; line-height: 1.05; margin-top: 3mm; }
-.riga { font-size: 14pt; font-style: italic; margin-top: 2.5mm; }
-.valore { font-size: 15pt; color: #D6C6A5; margin-top: 2mm; letter-spacing: .02em; }
-.filo { width: 14mm; height: .6pt; background: #D6C6A5; margin: 6mm auto 5mm; }
-.per { font-size: 9pt; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: #D6C6A5; }
-.nome { font-size: 20pt; font-weight: 500; margin-top: 1.2mm; }
-.da { font-size: 13pt; font-style: italic; margin-top: 3mm; }
-.cond { position: absolute; left: 14mm; right: 14mm; bottom: 19mm; font-size: 8.6pt; line-height: 1.35; color: rgba(244,237,226,.82); }
+.pag { width: 210mm; height: 99mm; position: relative; overflow: hidden; background: #152B61; break-after: page; }
+.pag:last-child { break-after: auto; }
+.foto { position: absolute; left: 0; top: 0; width: 122mm; height: 99mm; background: url(gift-img/sala-gift.jpg) 30% 60%/cover no-repeat; }
+.foto::after { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: 45%; background: linear-gradient(90deg, rgba(21,43,97,0), #152B61); }
+.lato { position: absolute; left: 112mm; right: 8mm; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.mono { height: 15mm; margin-bottom: 4mm; }
+.eti { font-size: 7.5pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; padding-left: .3em; }
+h1 { font-weight: 500; font-size: 25pt; line-height: 1.05; margin-top: 2.5mm; }
+.riga { font-size: 12.5pt; font-style: italic; margin-top: 2mm; }
+.valore { font-size: 14pt; color: #D6C6A5; margin-top: 2.5mm; letter-spacing: .02em; }
+/* retro */
+.retro { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 22mm; }
+.per { font-size: 8pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; padding-left: .3em; }
+.nome { font-size: 22pt; font-weight: 500; margin-top: 1.5mm; }
+.da { font-size: 13pt; font-style: italic; margin-top: 2mm; }
+.filo { width: 14mm; height: .6pt; background: #D6C6A5; margin: 5mm auto; }
+.cond { font-size: 9pt; line-height: 1.4; color: rgba(244,237,226,.85); }
 .cond p + p { margin-top: 1mm; }
-.mono-basso { position: absolute; bottom: 7mm; left: 50%; transform: translateX(-50%); height: 9mm; }
+.mono-retro { position: absolute; bottom: 6mm; left: 50%; transform: translateX(-50%); height: 8mm; }
+.luogo { position: absolute; bottom: 7.5mm; right: 9mm; font-size: 6.5pt; letter-spacing: .26em; text-transform: uppercase; color: #D6C6A5; }
 </style></head><body>
-<div class="foto"></div>
-<img class="mono-alto" src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
-<div class="testo">
-  <p class="eti">La gift card di Cusin</p>
-  <h1>Una sera da fissare.</h1>
-  <p class="riga">Una cena per <span class="nb">due persone</span>, sul mare di Antignano.</p>
-  <p class="valore">Valore <span class="nb">130 €</span></p>
-  <div class="filo"></div>
+<section class="pag">
+  <div class="foto"></div>
+  <div class="lato">
+    <img class="mono" src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
+    <p class="eti">La gift card di Cusin</p>
+    <h1>Una sera<br>da fissare.</h1>
+    <p class="riga">Una cena per <span class="nb">due persone</span></p>
+    <p class="valore">Valore <span class="nb">130 €</span></p>
+  </div>
+</section>
+<section class="pag retro">
   <p class="per">Per</p>
   <p class="nome">Angela Adorni</p>
   <p class="da">con l'affetto di <span class="nb">Sara Guacci</span></p>
-</div>
-<div class="cond">
-  <p>Valida fino al <span class="nb">13 febbraio 2027</span>, esclusi il <span class="nb">25 e il 31 dicembre</span>.<br>Coperto e acqua compresi, vini e altre bevande a parte.</p>
-  <p>Per prenotare indicate la gift card a nome di <span class="nb">Angela Adorni</span>.</p>
-</div>
-<img class="mono-basso" src="../riferimenti/logo/monogramma-champagne.png" alt="">
+  <div class="filo"></div>
+  <div class="cond">
+    <p>Valida fino al <span class="nb">13 febbraio 2027</span>, esclusi il <span class="nb">25 e il 31 dicembre</span>.<br>Coperto e acqua compresi, vini e altre bevande a parte.</p>
+    <p>Per prenotare indicate la gift card a nome di <span class="nb">Angela Adorni</span>.</p>
+  </div>
+  <img class="mono-retro" src="../riferimenti/logo/monogramma-champagne.png" alt="">
+  <p class="luogo">Antignano · Livorno</p>
+</section>
 </body></html>
