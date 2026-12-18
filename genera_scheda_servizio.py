@@ -36,14 +36,14 @@ SALE = [
                              ("4 (14)", "4"), ("7", "7"), ("8", "8"),
                              ("9", "9")]),
 ]
-PORTATE = [("A", "Antipasto"), ("P", "Primo"), ("S", "Secondo"), ("D", "Dolce")]
+PORTATE = [("pax", "Persone"), ("A", "Antipasto"), ("P", "Primo"), ("S", "Secondo"), ("D", "Dolce")]
 MENU = [("T", "Menù di terra"), ("M", "Menù di mare")]
-NUM_COLS = ["pax"] + [m + p for m, _ in MENU for p, _ in PORTATE]
+NUM_COLS = [m + p for m, _ in MENU for p, _ in PORTATE]
 
 W, H = landscape(A4)
 MX = 12 * mm
 X0 = MX
-COL_W = [26 * mm, 18 * mm] + [19 * mm] * 8 + [None]
+COL_W = [24 * mm] + [18 * mm] * 10 + [None]
 COL_W[-1] = W - 2 * MX - sum(COL_W[:-1])  # note
 XS = [X0]
 for w in COL_W:
@@ -56,7 +56,7 @@ TOT_H = 10 * mm
 
 def vlines(c, ytop, ybot):
     for i, x in enumerate(XS[1:-1], start=1):
-        big = i in (2, 6, 10)
+        big = i in (1, 6, 11)
         c.setLineWidth(1.1 if big else 0.4)
         c.setStrokeColor(BLU if big else CHAMPAGNE)
         c.line(x, ytop, x, ybot)
@@ -122,16 +122,15 @@ def main():
         c.drawCentredString((x0 + x1) / 2, yy, s)
 
     ctext(XS[0], XS[1], y - hh / 2 - 1.2 * mm, "TAVOLO")
-    ctext(XS[1], XS[2], y - hh / 2 - 1.2 * mm, "PERSONE")
-    ctext(XS[10], XS[11], y - hh / 2 - 1.2 * mm, "NOTE / ESIGENZE")
+    ctext(XS[11], XS[12], y - hh / 2 - 1.2 * mm, "NOTE / ESIGENZE")
     for i, (_, lab) in enumerate(MENU):
-        a, b = XS[2 + 4 * i], XS[6 + 4 * i]
+        a, b = XS[1 + 5 * i], XS[6 + 5 * i]
         ctext(a, b, y - 5 * mm, lab.upper())
         c.setStrokeColor(CHAMPAGNE)
         c.setLineWidth(0.5)
         c.line(a + 3 * mm, y - 6.5 * mm, b - 3 * mm, y - 6.5 * mm)
         for j, (_, plab) in enumerate(PORTATE):
-            ctext(XS[2 + 4 * i + j], XS[3 + 4 * i + j], y - 10.5 * mm,
+            ctext(XS[1 + 5 * i + j], XS[2 + 5 * i + j], y - 10.5 * mm,
                   plab, "Helvetica", 8)
     y -= hh
 
@@ -167,8 +166,8 @@ def main():
                 num_field(c, name, XS[1 + ci], y - ROW_H, COL_W[1 + ci], ROW_H)
                 parts[key].append(name)
             c.acroForm.textfield(
-                name=f"t{tk}_note", x=XS[10] + 1.2 * mm, y=y - ROW_H + 1.2 * mm,
-                width=COL_W[10] - 2.4 * mm, height=ROW_H - 2.4 * mm,
+                name=f"t{tk}_note", x=XS[11] + 1.2 * mm, y=y - ROW_H + 1.2 * mm,
+                width=COL_W[11] - 2.4 * mm, height=ROW_H - 2.4 * mm,
                 fontName="Helvetica", fontSize=8, borderWidth=0,
                 fillColor=None, textColor=BLU, value="",
                 fieldFlags="multiline")
