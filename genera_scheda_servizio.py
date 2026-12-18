@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Scheda di servizio compilabile: tavoli divisi per sala, persone e portate
-di terra e di mare (antipasto, primo, secondo, dolce).
+"""Schede di servizio compilabili: tavoli divisi per sala, persone e portate.
 
-Uscita: pdf/Scheda-servizio-tavoli.pdf (A4 orizzontale, campi compilabili,
-subtotali per sala e totale calcolati da soli nei lettori che lo consentono:
-Acrobat Reader, Chrome, Edge).
+Uscite (A4 orizzontale, campi compilabili, subtotali per sala e totale
+calcolati da soli nei lettori che lo consentono: Acrobat Reader, Chrome, Edge):
+- pdf/Scheda-servizio-tavoli.pdf: terra e mare, 4 portate, senza totale
+  persone;
+- pdf/schede-servizio/Scheda-servizio_Terra-Mare_*.pdf: terra e mare, con la
+  colonna «Totale persone» in fondo alla riga, nelle quattro sequenze
+  (4 portate, antipasto in più, primo in più, antipasto e primo in più);
+- pdf/schede-servizio/Scheda-servizio_Menu-unico_*.pdf: le stesse quattro
+  sequenze con un menù unico.
 
     python3 genera_scheda_servizio.py
 """
@@ -36,34 +41,38 @@ SALE = [
                              ("4 (14)", "4"), ("7", "7"), ("8", "8"),
                              ("9", "9")]),
 ]
-PORTATE = [("pax", "Persone"), ("A", "Antipasto"), ("P", "Primo"), ("S", "Secondo"), ("D", "Dolce")]
-MENU = [("T", "Menù di terra"), ("M", "Menù di mare")]
-NUM_COLS = [m + p for m, _ in MENU for p, _ in PORTATE]
+MENU_TM = [("T", "Menù di terra"), ("M", "Menù di mare")]
+MENU_UNICO = [("U", "Menù unico")]
+A, P, S, D = ("A", "Antipasto"), ("P", "Primo"), ("S", "Secondo"), ("D", "Dolce")
+A1, A2 = ("A1", "1° antipasto"), ("A2", "2° antipasto")
+P1, P2 = ("P1", "1° primo"), ("P2", "2° primo")
+SEQUENZE = [
+    ("4-portate", "", [A, P, S, D]),
+    ("antipasto-in-piu", "Antipasto in più", [A1, A2, P, S, D]),
+    ("primo-in-piu", "Primo in più", [A, P1, P2, S, D]),
+    ("antipasto-e-primo-in-piu", "Antipasto e primo in più",
+     [A1, A2, P1, P2, S, D]),
+]
+DIR = BASE / "pdf" / "schede-servizio"
+
+# (file, sottotitolo, menù, portate, colonna «totale persone»)
+SCHEDE = [(OUT, "Terra e mare", MENU_TM, [A, P, S, D], False)]
+for suff, sub, seq in SEQUENZE:
+    SCHEDE.append((DIR / f"Scheda-servizio_Terra-Mare_{suff}.pdf",
+                   " · ".join(x for x in ("Terra e mare", sub) if x),
+                   MENU_TM, seq, True))
+for suff, sub, seq in SEQUENZE:
+    SCHEDE.append((DIR / f"Scheda-servizio_Menu-unico_{suff}.pdf",
+                   " · ".join(x for x in ("Menù unico", sub) if x),
+                   MENU_UNICO, seq, False))
 
 W, H = landscape(A4)
 MX = 12 * mm
 X0 = MX
-COL_W = [24 * mm] + [18 * mm] * 10 + [None]
-COL_W[-1] = W - 2 * MX - sum(COL_W[:-1])  # note
-XS = [X0]
-for w in COL_W:
-    XS.append(XS[-1] + w)
-
 ROW_H = 9.5 * mm
 BAND_H = 7 * mm
 SUB_H = 7 * mm
 TOT_H = 10 * mm
-
-def vlines(c, ytop, ybot):
-    for i, x in enumerate(XS[1:-1], start=1):
-        big = i in (1, 6, 11)
-        c.setLineWidth(1.1 if big else 0.4)
-        c.setStrokeColor(BLU if big else CHAMPAGNE)
-        c.line(x, ytop, x, ybot)
-
-
-calc = {}   # campo -> lista dei campi da sommare
-order = []  # ordine di calcolo
 
 
 def num_field(c, name, x, y, w, h, bold=False, readonly=False):
@@ -76,7 +85,40 @@ def num_field(c, name, x, y, w, h, bold=False, readonly=False):
         tooltip=name)
 
 
-def main():
+def genera(out, sottotitolo, menu, portate, col_tot):
+    """Una scheda. Colonne: tavolo, per ogni menù persone + portate,
+    [totale persone], note."""
+    calc, order = {}, []
+    gruppi = [[("pax", "Persone")] + portate for _ in menu]
+    num_cols, labels, bounds = [], [], [1]
+    for (mk, _), g in zip(menu, gruppi):
+        for k, lab in g:
+            num_cols.append(mk + k)
+            labels.append(lab)
+        bounds.append(len(num_cols) + 1)
+    if col_tot:
+        num_cols.append("tot")
+        labels.append("Totale")
+        bounds.append(len(num_cols) + 1)
+    n = len(num_cols)
+    avail = W - 2 * MX
+    w_tav = 22 * mm
+    w_num = min(18 * mm, (avail - w_tav - 42 * mm) / n)
+    col_w = [w_tav] + [w_num] * n
+    col_w.append(avail - sum(col_w))
+    xs = [X0]
+    for w in col_w:
+        xs.append(xs[-1] + w)
+    i_note = n + 1
+
+    def vlines(c, ytop, ybot):
+        for i, x in enumerate(xs[1:-1], start=1):
+            big = i in bounds
+            c.setLineWidth(1.1 if big else 0.4)
+            c.setStrokeColor(BLU if big else CHAMPAGNE)
+            c.line(x, ytop, x, ybot)
+
+    TMP.parent.mkdir(parents=True, exist_ok=True)
     c = canvas.Canvas(str(TMP), pagesize=(W, H))
     c.setTitle("Cusin · Scheda di servizio")
     c.setAuthor("Cusin")
@@ -91,7 +133,8 @@ def main():
     c.drawString(X0 + 17 * mm, top - 8.5 * mm, "Scheda di servizio")
     c.setFont("Helvetica", 8)
     c.setFillColor(GRIGIO)
-    c.drawString(X0 + 17 * mm, top - 13 * mm, "CUSIN  ·  TAVOLI E PORTATE")
+    c.drawString(X0 + 17 * mm, top - 13 * mm,
+                 "CUSIN  ·  " + sottotitolo.upper())
 
     # data e servizio, compilabili
     fx = W - MX - 150 * mm
@@ -113,61 +156,85 @@ def main():
     y = top - 19 * mm
     hh = 13 * mm
     c.setFillColor(BLU)
-    c.rect(X0, y - hh, W - 2 * MX, hh, stroke=0, fill=1)
+    c.rect(X0, y - hh, avail, hh, stroke=0, fill=1)
     c.setFillColor(white)
-    c.setFont("Helvetica-Bold", 9)
 
     def ctext(x0, x1, yy, s, font="Helvetica-Bold", size=9):
         c.setFont(font, size)
         c.drawCentredString((x0 + x1) / 2, yy, s)
 
-    ctext(XS[0], XS[1], y - hh / 2 - 1.2 * mm, "TAVOLO")
-    ctext(XS[11], XS[12], y - hh / 2 - 1.2 * mm, "NOTE / ESIGENZE")
-    for i, (_, lab) in enumerate(MENU):
-        a, b = XS[1 + 5 * i], XS[6 + 5 * i]
+    def portata(x0, x1, s, bold=False):
+        f = "Helvetica-Bold" if bold else "Helvetica"
+        if c.stringWidth(s, f, 8) <= (x1 - x0) - 1.5 * mm:
+            ctext(x0, x1, y - 10.5 * mm, s, f, 8)
+        else:  # su due righe: «2°» sopra, «antipasto» sotto
+            a, b = s.split(" ", 1)
+            size = 8
+            while c.stringWidth(b, f, size) > (x1 - x0) - 1.2 * mm:
+                size -= 0.25
+            ctext(x0, x1, y - 8.9 * mm, a, f, size)
+            ctext(x0, x1, y - 11.8 * mm, b, f, size)
+
+    ctext(xs[0], xs[1], y - hh / 2 - 1.2 * mm, "TAVOLO")
+    ctext(xs[i_note], xs[i_note + 1], y - hh / 2 - 1.2 * mm, "NOTE / ESIGENZE")
+    for gi, (_, lab) in enumerate(menu):
+        a, b = xs[bounds[gi]], xs[bounds[gi + 1]]
         ctext(a, b, y - 5 * mm, lab.upper())
         c.setStrokeColor(CHAMPAGNE)
         c.setLineWidth(0.5)
         c.line(a + 3 * mm, y - 6.5 * mm, b - 3 * mm, y - 6.5 * mm)
-        for j, (_, plab) in enumerate(PORTATE):
-            ctext(XS[1 + 5 * i + j], XS[2 + 5 * i + j], y - 10.5 * mm,
-                  plab, "Helvetica", 8)
+    for ci, lab in enumerate(labels):
+        if col_tot and ci == n - 1:
+            ctext(xs[n], xs[n + 1], y - 5 * mm, "TOTALE")
+            ctext(xs[n], xs[n + 1], y - 10.5 * mm, "persone", "Helvetica", 8)
+        else:
+            portata(xs[1 + ci], xs[2 + ci], lab)
     y -= hh
 
-    grid_top = y
-    tot_parts = {k: [] for k in NUM_COLS}
+    tot_parts = {k: [] for k in num_cols}
+    pax_keys = [mk + "pax" for mk, _ in menu]
 
     for sala, sk, tavoli in SALE:
-        # fascia della sala
         c.setFillColor(CHAMPAGNE)
-        c.rect(X0, y - BAND_H, W - 2 * MX, BAND_H, stroke=0, fill=1)
+        c.rect(X0, y - BAND_H, avail, BAND_H, stroke=0, fill=1)
         c.setFillColor(BLU)
         c.setFont("Helvetica-Bold", 9.5)
         c.drawString(X0 + 3 * mm, y - BAND_H + 2.3 * mm, sala.upper())
         y -= BAND_H
-        parts = {k: [] for k in NUM_COLS}
+        parts = {k: [] for k in num_cols}
         for i, (lab, tk) in enumerate(tavoli):
             if i % 2:
                 c.setFillColor(CARTA)
-                c.rect(X0, y - ROW_H, W - 2 * MX, ROW_H, stroke=0, fill=1)
+                c.rect(X0, y - ROW_H, avail, ROW_H, stroke=0, fill=1)
+            if col_tot:
+                c.setFillColor(CHAMPAGNE)
+                c.setFillAlpha(0.35)
+                c.rect(xs[n], y - ROW_H, w_num, ROW_H, stroke=0, fill=1)
+                c.setFillAlpha(1)
             c.setFillColor(BLU)
             c.setFont("Times-Bold", 15)
             if "(" in lab:
-                n, rest = lab.split(" ", 1)
-                c.drawString(X0 + 4 * mm, y - ROW_H + 3 * mm, n)
+                nn, rest = lab.split(" ", 1)
+                c.drawString(X0 + 4 * mm, y - ROW_H + 3 * mm, nn)
                 c.setFont("Times-Roman", 10)
                 c.setFillColor(GRIGIO)
-                c.drawString(X0 + 4 * mm + c.stringWidth(n, "Times-Bold", 15)
+                c.drawString(X0 + 4 * mm + c.stringWidth(nn, "Times-Bold", 15)
                              + 1.5 * mm, y - ROW_H + 3 * mm, rest)
             else:
                 c.drawString(X0 + 4 * mm, y - ROW_H + 3 * mm, lab)
-            for ci, key in enumerate(NUM_COLS):
+            for ci, key in enumerate(num_cols):
                 name = f"t{tk}_{key}"
-                num_field(c, name, XS[1 + ci], y - ROW_H, COL_W[1 + ci], ROW_H)
+                ro = key == "tot"
+                num_field(c, name, xs[1 + ci], y - ROW_H, col_w[1 + ci],
+                          ROW_H, bold=ro, readonly=False)
+                if ro:
+                    calc[name] = [f"t{tk}_{k}" for k in pax_keys]
+                    order.append(name)
                 parts[key].append(name)
             c.acroForm.textfield(
-                name=f"t{tk}_note", x=XS[11] + 1.2 * mm, y=y - ROW_H + 1.2 * mm,
-                width=COL_W[11] - 2.4 * mm, height=ROW_H - 2.4 * mm,
+                name=f"t{tk}_note", x=xs[i_note] + 1.2 * mm,
+                y=y - ROW_H + 1.2 * mm,
+                width=col_w[i_note] - 2.4 * mm, height=ROW_H - 2.4 * mm,
                 fontName="Helvetica", fontSize=8, borderWidth=0,
                 fillColor=None, textColor=BLU, value="",
                 fieldFlags="multiline")
@@ -179,11 +246,10 @@ def main():
         # subtotale della sala
         c.setFillColor(GRIGIO)
         c.setFont("Helvetica-Oblique", 8.5)
-        c.drawRightString(XS[1] - 2 * mm, y - SUB_H + 2.3 * mm,
-                          "Totale")
-        for ci, key in enumerate(NUM_COLS):
+        c.drawRightString(xs[1] - 2 * mm, y - SUB_H + 2.3 * mm, "Totale")
+        for ci, key in enumerate(num_cols):
             name = f"s{sk}_{key}"
-            num_field(c, name, XS[1 + ci], y - SUB_H, COL_W[1 + ci], SUB_H,
+            num_field(c, name, xs[1 + ci], y - SUB_H, col_w[1 + ci], SUB_H,
                       bold=True, readonly=True)
             calc[name] = parts[key]
             order.append(name)
@@ -196,13 +262,13 @@ def main():
 
     # totale generale
     c.setFillColor(BLU)
-    c.rect(X0, y - TOT_H, W - 2 * MX, TOT_H, stroke=0, fill=1)
+    c.rect(X0, y - TOT_H, avail, TOT_H, stroke=0, fill=1)
     c.setFillColor(white)
     c.setFont("Helvetica-Bold", 10)
     c.drawString(X0 + 3 * mm, y - TOT_H + 3.4 * mm, "TOTALE")
-    for ci, key in enumerate(NUM_COLS):
+    for ci, key in enumerate(num_cols):
         name = f"tot_{key}"
-        num_field(c, name, XS[1 + ci], y - TOT_H, COL_W[1 + ci], TOT_H,
+        num_field(c, name, xs[1 + ci], y - TOT_H, col_w[1 + ci], TOT_H,
                   bold=True, readonly=True)
         calc[name] = tot_parts[key]
         order.append(name)
@@ -210,13 +276,18 @@ def main():
 
     c.setStrokeColor(BLU)
     c.setLineWidth(0.8)
-    c.rect(X0, bottom, W - 2 * MX, top - 19 * mm - bottom, stroke=1, fill=0)
+    c.rect(X0, bottom, avail, top - 19 * mm - bottom, stroke=1, fill=0)
 
     c.setFont("Times-Italic", 8)
     c.setFillColor(GRIGIO)
     c.drawCentredString(W / 2, 6 * mm, "Cusin · Scheda di servizio")
     c.save()
-    add_calculations()
+    add_calculations(out, calc, order)
+
+
+def main():
+    for scheda in SCHEDE:
+        genera(*scheda)
 
 
 def js(code):
@@ -224,7 +295,7 @@ def js(code):
                              NameObject("/JS"): TextStringObject(code)})
 
 
-def add_calculations():
+def add_calculations(out, calc, order):
     r = PdfReader(str(TMP))
     w = PdfWriter()
     w.append(r)
@@ -249,6 +320,8 @@ def add_calculations():
             fields = ", ".join(f'"{f}"' for f in calc[str(name)])
             aa[NameObject("/C")] = js(
                 f'AFSimple_Calculate("SUM", new Array({fields}));')
+        if str(name).endswith("_tot") and str(name).startswith("t"):
+            a[NameObject("/Ff")] = __import__("pypdf").generic.NumberObject(1)
         a[NameObject("/AA")] = aa
         a[NameObject("/Q")] = __import__("pypdf").generic.NumberObject(1)
     acro = w._root_object["/AcroForm"]
@@ -256,10 +329,11 @@ def add_calculations():
     acro[NameObject("/NeedAppearances")] = \
         __import__("pypdf").generic.BooleanObject(True)
     w.add_metadata({"/Title": "Cusin · Scheda di servizio"})
-    with open(OUT, "wb") as f:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with open(out, "wb") as f:
         w.write(f)
     TMP.unlink()
-    print(OUT)
+    print(out.relative_to(BASE))
 
 
 if __name__ == "__main__":
