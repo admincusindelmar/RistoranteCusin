@@ -211,17 +211,12 @@ def genera(out, sottotitolo, menu, portate, col_tot):
                 c.setFillAlpha(0.35)
                 c.rect(xs[n], y - ROW_H, w_num, ROW_H, stroke=0, fill=1)
                 c.setFillAlpha(1)
-            c.setFillColor(BLU)
-            c.setFont("Times-Bold", 15)
-            if "(" in lab:
-                nn, rest = lab.split(" ", 1)
-                c.drawString(X0 + 4 * mm, y - ROW_H + 3 * mm, nn)
-                c.setFont("Times-Roman", 10)
-                c.setFillColor(GRIGIO)
-                c.drawString(X0 + 4 * mm + c.stringWidth(nn, "Times-Bold", 15)
-                             + 1.5 * mm, y - ROW_H + 3 * mm, rest)
-            else:
-                c.drawString(X0 + 4 * mm, y - ROW_H + 3 * mm, lab)
+            # numero del tavolo compilabile, già scritto con quello di sempre
+            c.acroForm.textfield(
+                name=f"t{tk}_tavolo", x=X0 + 1.2 * mm, y=y - ROW_H + 1.2 * mm,
+                width=w_tav - 2.4 * mm, height=ROW_H - 2.4 * mm,
+                fontName="Times-Bold", fontSize=14, borderWidth=0,
+                fillColor=None, textColor=BLU, value=lab, maxlen=12)
             for ci, key in enumerate(num_cols):
                 name = f"t{tk}_{key}"
                 ro = key == "tot"
@@ -306,7 +301,7 @@ def add_calculations(out, calc, order):
         if name is None:
             continue
         refs[str(name)] = annot
-        is_num = not (str(name).endswith("_note")
+        is_num = not (str(name).endswith(("_note", "_tavolo"))
                       or str(name) in ("data", "servizio"))
         if not is_num:
             continue
@@ -325,6 +320,17 @@ def add_calculations(out, calc, order):
         a[NameObject("/AA")] = aa
         a[NameObject("/Q")] = __import__("pypdf").generic.NumberObject(1)
     acro = w._root_object["/AcroForm"]
+    # risorse dei caratteri dei campi (ReportLab ne scrive due copie e
+    # se ne salva una sola): le si riscrive tutte
+    fonts = DictionaryObject()
+    for tag, base in (("/Helv", "/Helvetica"), ("/HeBo", "/Helvetica-Bold"),
+                      ("/TiBo", "/Times-Bold")):
+        fonts[NameObject(tag)] = w._add_object(DictionaryObject({
+            NameObject("/Type"): NameObject("/Font"),
+            NameObject("/Subtype"): NameObject("/Type1"),
+            NameObject("/BaseFont"): NameObject(base),
+            NameObject("/Encoding"): NameObject("/WinAnsiEncoding")}))
+    acro[NameObject("/DR")] = DictionaryObject({NameObject("/Font"): fonts})
     acro[NameObject("/CO")] = ArrayObject([refs[n] for n in order])
     acro[NameObject("/NeedAppearances")] = \
         __import__("pypdf").generic.BooleanObject(True)
