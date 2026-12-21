@@ -339,3 +339,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Serve per vendere le gift card al banco prima di Natale, senza rifare il file ogni volta. Valore, tagli e validità li decide Gioacchino.
 - Messaggi per WhatsApp, social e sala in `comunicazione/2026-12_gift-card/messaggi.md`.
 - 21.12.2026, Gioacchino: taglio da 100 € (stampato sul fronte e sul retro), validità 45 giorni dalla data di emissione. Sul retro restano da scrivere a mano «Per», «Da», «Emessa il», «Valida fino al» e il numero.
+
+## 21.12.2026 · Margini dei piatti
+- `gestione/Margini-piatti.xlsx`: tutti i piatti della carta d'autunno, i dolci e i tre percorsi, con i prezzi copiati dal menù del 21.12.2026. Si compilano a mano il costo ingredienti a porzione e le porzioni vendute al mese (celle gialle). Il foglio calcola prezzo senza IVA (10%), food cost, margine a porzione e al mese, e dà un giudizio: «Bene» fino al 30%, «Da guardare» fino al 35%, «Troppo alto» sopra (soglie modificabili).
+- Esclusi acqua, coperto e servizi. Se cambiano i prezzi della carta, vanno corretti anche qui.
