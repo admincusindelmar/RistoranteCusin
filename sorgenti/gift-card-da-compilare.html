@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Cusin · Gift card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+/* Gift card di Cusin DA COMPILARE A MANO (21.12.2026), copia di gift-card-adorni.html:
+   stesso fronte, retro avorio con righe per penna blu (sul blu non si scrive). Linea Holo, formato DL 210 × 99 mm orizzontale, fronte e retro (16.12.2026).
+   Entra con la lettera A4 piegata in tre in una busta DL; si stampa anche a due per foglio A4.
+   Fronte: la terrazza di giorno sul mare, a taglio netto.
+   Monogramma sul blu, mai sulla foto. */
+@page { size: 210mm 99mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #152B61; color: #F4EDE2; font-family: "Cormorant Garamond", serif; font-variant-numeric: lining-nums;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.nb { white-space: nowrap; }
+.pag { width: 210mm; height: 99mm; position: relative; overflow: hidden; background: #152B61; break-after: page; }
+.pag:last-child { break-after: auto; }
+/* fronte con la terrazza di giorno sul mare di Antignano (foto del 16.12.2026, gift-img/terrazza-giorno.jpg, ritagliata sopra
+   il tavolo in primo piano che ha il vecchio segnatavolo con l'ammonite); prima c'era il cappellino al cavolo nero:
+   foto a taglio netto, niente sfumature, separata dal blu da un filetto champagne; monogramma sul blu */
+.foto { position: absolute; left: 0; top: 0; width: 99mm; height: 99mm; background: url(gift-img/terrazza-giorno.jpg) 50% 50%/cover no-repeat; border-right: .8pt solid #D6C6A5; }
+.lato { position: absolute; left: 99mm; right: 0; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.mono { height: 15mm; margin-bottom: 4mm; }
+.eti { font-size: 7.5pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; padding-left: .3em; }
+h1 { font-weight: 500; font-size: 26pt; line-height: 1.05; margin-top: 2.5mm; }
+.riga { font-size: 12.5pt; font-style: italic; margin-top: 2mm; }
+.valore { font-size: 14pt; color: #D6C6A5; margin-top: 2.5mm; letter-spacing: .02em; }
+/* retro */
+.retro { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 22mm; }
+.per { font-size: 8pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; padding-left: .3em; }
+.nome { font-size: 22pt; font-weight: 500; margin-top: 1.5mm; }
+.da { font-size: 13pt; font-style: italic; margin-top: 2mm; }
+.filo { width: 14mm; height: .6pt; background: #D6C6A5; margin: 5mm auto; }
+.cond { font-size: 9pt; line-height: 1.4; color: rgba(244,237,226,.85); }
+.cond p + p { margin-top: 1mm; }
+.mono-retro { position: absolute; bottom: 6mm; left: 50%; transform: translateX(-50%); height: 8mm; }
+.luogo { position: absolute; bottom: 7.5mm; right: 9mm; font-size: 6.5pt; letter-spacing: .26em; text-transform: uppercase; color: #D6C6A5; }
+
+/* retro da compilare: avorio, testo blu, righe per la penna */
+.retro-bianco { background: #F4EDE2; color: #152B61; display: block; padding: 9mm 14mm 0 14mm; }
+.retro-bianco .per { color: #675E53; }
+.campi { display: grid; grid-template-columns: auto 1fr auto 1fr; column-gap: 3mm; row-gap: 5.2mm; align-items: end; margin-top: 4mm; }
+.campi .e { font-size: 7.5pt; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #675E53; white-space: nowrap; }
+.campi .l { border-bottom: .6pt solid rgba(21,43,97,.45); height: 6mm; }
+.campi .lungo { grid-column: span 3; }
+.retro-bianco .cond { color: #675E53; text-align: center; margin-top: 6mm; }
+.retro-bianco .mono-retro { bottom: 5mm; }
+.retro-bianco .luogo { color: #675E53; }
+.retro-bianco .num { position: absolute; bottom: 7.5mm; left: 14mm; font-size: 6.5pt; letter-spacing: .26em; text-transform: uppercase; color: #675E53; }
+</style></head><body>
+<section class="pag">
+  <div class="foto"></div>
+  <div class="lato">
+    <img class="mono" src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
+    <p class="eti">La gift card di Cusin</p>
+    <h1>Una sera<br>da fissare.</h1>
+    <p class="riga">Sul mare di <span class="nb">Antignano</span></p>
+  </div>
+</section>
+<section class="pag retro-bianco">
+  <p class="per" style="text-align:center">La gift card di Cusin</p>
+  <div class="campi">
+    <span class="e">Per</span><span class="l lungo"></span>
+    <span class="e">Da</span><span class="l lungo"></span>
+    <span class="e">Valore €</span><span class="l"></span><span class="e">Valida fino al</span><span class="l"></span>
+  </div>
+  <div class="cond">
+    <p>Per prenotare indicate il numero della gift card.</p>
+  </div>
+  <p class="num">N. ________</p>
+  <img class="mono-retro" src="../riferimenti/logo/monogramma-blu.png" alt="">
+  <p class="luogo">Antignano · Livorno</p>
+</section>
+</body></html>

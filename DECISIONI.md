@@ -333,3 +333,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Lettera firmata «Gioacchino Cusin e tutta la squadra di Cusin», al «voi».
 - 16.12.2026: foto della sfoglia con gambero rosso (probabile primo piatto di Approdo di mare, «Gambero rosso e Timilia»: da confermare) in `riferimenti/piatti/2026-12-16_gambero-rosso-sfoglia-*.jpg`, corrette in `comunicazione/foto-piatti/corrette/`. Gift card Adorni approvata da Gioacchino.
 - 16.12.2026, più tardi: sul fronte della gift card Adorni il cappellino è sostituito dalla foto nuova della terrazza di giorno (`riferimenti/foto-2026-12-16/sala/terrazza-giorno-sole.jpg` → `sorgenti/gift-img/terrazza-giorno.jpg`): mare blu, cielo azzurro, nessun piatto, come chiesto all'inizio. Ritagliata sopra il tavolo in primo piano, che ha il vecchio segnatavolo con l'ammonite; sugli altri tavoli i segnatavolo sono di spalle e non mostrano il logo. Le foto e i video del 16.12 sono catalogati in `riferimenti/foto-2026-12-16/INDICE.md`.
+
+## 21.12.2026 · Gift card da compilare a mano
+- `sorgenti/gift-card-da-compilare.html` → `pdf/Gift-card_Da-compilare.pdf` con `python3 genera_gift_card.py`: formato DL come la gift card Adorni, stesso fronte (terrazza di giorno), ma senza valore né menù. Il retro è avorio con testo blu, perché sul blu non si scrive con una penna normale: righe per «Per», «Da», «Valore €», «Valida fino al» e il numero.
+- Serve per vendere le gift card al banco prima di Natale, senza rifare il file ogni volta. Valore, tagli e validità li decide Gioacchino.
+- Messaggi per WhatsApp, social e sala in `comunicazione/2026-12_gift-card/messaggi.md`.
