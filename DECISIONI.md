@@ -338,3 +338,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - `sorgenti/gift-card-da-compilare.html` → `pdf/Gift-card_Da-compilare.pdf` con `python3 genera_gift_card.py`: formato DL come la gift card Adorni, stesso fronte (terrazza di giorno), ma senza valore né menù. Il retro è avorio con testo blu, perché sul blu non si scrive con una penna normale: righe per «Per», «Da», «Valore €», «Valida fino al» e il numero.
 - Serve per vendere le gift card al banco prima di Natale, senza rifare il file ogni volta. Valore, tagli e validità li decide Gioacchino.
 - Messaggi per WhatsApp, social e sala in `comunicazione/2026-12_gift-card/messaggi.md`.
+- 21.12.2026, Gioacchino: taglio da 100 € (stampato sul fronte e sul retro), validità 45 giorni dalla data di emissione. Sul retro restano da scrivere a mano «Per», «Da», «Emessa il», «Valida fino al» e il numero.
