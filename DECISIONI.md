@@ -353,3 +353,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Cinque portate prese dalla carta d'autunno, in tono con la festa: Ostrica del Doge, polpo al cioccolato bianco, risotto al gambero rosso, scaloppata di tonno alla nocciola, goloso cioccolato e lampone. Alla carta fanno 88,50 € a persona.
 - In giallo: servizio (pranzo e/o cena) e prezzo, da decidere con Gioacchino. La cucina deve confermare i piatti. Il pranzo si fa solo sabato e domenica.
 - Messaggi e calendario in `comunicazione/2027-02-14_san-valentino/messaggi.md`.
+- 22.12.2026: proposta di prezzo per San Valentino **68 € a persona**, se il food cost lo permette (non ancora deciso, il menù resta in giallo). Con l'IVA al 10% sono 61,82 € netti: per stare al 30% di food cost gli ingredienti di un coperto devono costare al massimo 18,55 € (21,64 € al 35%). Aggiunta la riga in `gestione/Margini-piatti.xlsx`, da compilare con il costo della cucina.
