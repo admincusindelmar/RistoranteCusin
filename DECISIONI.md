@@ -347,3 +347,9 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 ## 22.12.2026 · Incassi e margini 2027
 - `gestione/Incassi-e-margini-2027.xlsx`: un foglio per mese con l'incasso di ogni giorno (con IVA) e i coperti, le fatture delle materie prime (senza IVA), il costo dei dipendenti e gli altri costi del mese. Il «Riepilogo 2027» si compila da solo, con grafico.
 - Le incidenze si calcolano sull'incasso senza IVA (10%). Obiettivi indicativi, modificabili in «Impostazioni»: materie prime fino al 30%, personale fino al 35%, margine «Bene» dal 10%.
+
+## 22.12.2026 · San Valentino 2027 (bozza)
+- Domenica 14 febbraio 2027. `sorgenti/san-valentino.html` → `pdf/Menu-San-Valentino-2027_BOZZA.pdf` con `python3 genera_san_valentino.py`. Grafica dei menù delle feste: solo in italiano, senza allergeni, acqua compresa.
+- Cinque portate prese dalla carta d'autunno, in tono con la festa: Ostrica del Doge, polpo al cioccolato bianco, risotto al gambero rosso, scaloppata di tonno alla nocciola, goloso cioccolato e lampone. Alla carta fanno 88,50 € a persona.
+- In giallo: servizio (pranzo e/o cena) e prezzo, da decidere con Gioacchino. La cucina deve confermare i piatti. Il pranzo si fa solo sabato e domenica.
+- Messaggi e calendario in `comunicazione/2027-02-14_san-valentino/messaggi.md`.
