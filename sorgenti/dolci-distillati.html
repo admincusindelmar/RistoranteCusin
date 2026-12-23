@@ -41,13 +41,13 @@
   p { text-wrap: pretty; }
 
   /* Dolci */
-  .citazione { text-align: center; margin: 8mm auto 0; max-width: 130mm; }
+  .citazione { text-align: center; margin: 5.5mm auto 0; max-width: 130mm; }
   .citazione .frase { font-style: italic; font-size: 21px; line-height: 25px; margin: 0; text-wrap: balance; }
   .citazione .autore { font-size: 10.5px; letter-spacing: .3em; text-transform: uppercase; font-weight: 600; margin: 3mm 0 0; }
-  .citazione .testo { font-size: 15.5px; line-height: 20px; margin: 5mm 0 0; }
+  .citazione .testo { font-size: 15.5px; line-height: 20px; margin: 3.5mm 0 0; }
   .citazione .testo-en { font-style: italic; font-size: 14px; line-height: 17px; color: var(--secondario); margin: 1mm 0 0; }
-  .filetto-corto { width: 48px; height: 1px; background: var(--champagne); margin: 6mm auto; }
-  .dolci { display: flex; flex-direction: column; gap: 4.6mm; }
+  .filetto-corto { width: 48px; height: 1px; background: var(--champagne); margin: 4.5mm auto; }
+  .dolci { display: flex; flex-direction: column; gap: 3.2mm; }   /* 23.12.2026: da 4,6 a 3,2 mm per le descrizioni di meringotto e cuore di mela */
   .riga { display: grid; grid-template-columns: 1fr 14mm; column-gap: 4mm; align-items: start; }
   .riga h2 { font-weight: 600; font-size: 20.7px; line-height: 21px; margin: 0; }
   .prezzo { font-size: 17.5px; line-height: 22px; font-weight: 600; text-align: right; }
@@ -93,18 +93,20 @@
     </div>
     <div class="filetto-corto"></div>
     <div class="dolci">
-      <div class="riga"><div><h2>Panna cotta al ponce</h2>
+      <div class="riga"><div><h2>Meringotto</h2>
+        <p class="desc">Base di pastafrolla, <span class="nb">crema pasticcera</span> e meringa</p>
         <p class="abb"><i>Vino dolce in abbinamento, al calice</i> · <span class="nb">Viognier Passito</span> <span class="p">8</span></p>
         <p class="all"><span class="dieta">Senza lattosio</span></p></div>
-        <div class="prezzo">8</div></div>
+        <div class="prezzo"><span class="tbd">—</span></div></div>
       <div class="riga"><div><h2>Cheesecake New York</h2>
         <p class="abb"><i>Vino dolce in abbinamento, al calice</i> · <span class="nb">Ansonica Passito</span> <span class="p">8</span></p>
         <p class="all"><span class="dieta">Senza lattosio</span><span class="dieta">Senza glutine</span></p></div>
         <div class="prezzo">10</div></div>
-      <div class="riga"><div><h2>Mousse al latte con <span class="nb">caramello salato</span></h2>
+      <div class="riga"><div><h2>Cuore di mela</h2>
+        <p class="desc"><span class="nb">Tarte tatin</span> di mela con <span class="nb">frutta a guscio</span> e <span class="nb">cioccolato bianco</span></p>
         <p class="abb"><i>Vino dolce in abbinamento, al calice</i> · <span class="nb">Aleatico Passito</span> <span class="p">8</span></p>
         <p class="all"><span class="dieta">Senza lattosio</span></p></div>
-        <div class="prezzo">10</div></div>
+        <div class="prezzo"><span class="tbd">—</span></div></div>
       <div class="riga"><div><h2>Goloso cioccolato e lampone</h2>
         <p class="desc"><span class="nb">Cioccolato fondente</span> al 70% e <span class="nb">coulis di lampone</span> con <span class="nb">biscotto al cacao</span></p>
         <p class="abb"><i>Vino dolce in abbinamento, al calice</i> · <span class="nb">Vermouth Rosso</span> <span class="p">8</span></p>
