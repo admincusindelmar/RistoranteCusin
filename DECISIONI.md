@@ -333,3 +333,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Lettera firmata «Gioacchino Cusin e tutta la squadra di Cusin», al «voi».
 - 16.12.2026: foto della sfoglia con gambero rosso (probabile primo piatto di Approdo di mare, «Gambero rosso e Timilia»: da confermare) in `riferimenti/piatti/2026-12-16_gambero-rosso-sfoglia-*.jpg`, corrette in `comunicazione/foto-piatti/corrette/`. Gift card Adorni approvata da Gioacchino.
 - 16.12.2026, più tardi: sul fronte della gift card Adorni il cappellino è sostituito dalla foto nuova della terrazza di giorno (`riferimenti/foto-2026-12-16/sala/terrazza-giorno-sole.jpg` → `sorgenti/gift-img/terrazza-giorno.jpg`): mare blu, cielo azzurro, nessun piatto, come chiesto all'inizio. Ritagliata sopra il tavolo in primo piano, che ha il vecchio segnatavolo con l'ammonite; sugli altri tavoli i segnatavolo sono di spalle e non mostrano il logo. Le foto e i video del 16.12 sono catalogati in `riferimenti/foto-2026-12-16/INDICE.md`.
+
+## 23.12.2026 · Gift card da 120 € regalata da Laura Paolini
+- `sorgenti/gift-card-paolini.html` → `pdf/Gift-card_Laura-Paolini.pdf` (DL fronte e retro, come quella di Angela Adorni) e `sorgenti/lettera-gift-paolini.html` → `pdf/Lettera-gift-card_Laura-Paolini.pdf`.
+- Nome di chi la riceve ancora sconosciuto: sulla card e nella lettera c'è una riga vuota. Niente percorso degustazione: valore 120 €, senza «due persone» né «coperto e acqua compresi».
+- Validità come la card Adorni: fino al 28 febbraio 2027, escluso il 14 febbraio (da confermare per questa).
