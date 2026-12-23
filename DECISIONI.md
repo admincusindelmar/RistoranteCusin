@@ -336,5 +336,5 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 
 ## 23.12.2026 · Gift card da 120 € regalata da Laura Paolini
 - `sorgenti/gift-card-paolini.html` → `pdf/Gift-card_Laura-Paolini.pdf` (DL fronte e retro, come quella di Angela Adorni) e `sorgenti/lettera-gift-paolini.html` → `pdf/Lettera-gift-card_Laura-Paolini.pdf`.
-- Nome di chi la riceve ancora sconosciuto: sulla card e nella lettera c'è una riga vuota. Niente percorso degustazione: valore 120 €, senza «due persone» né «coperto e acqua compresi».
+- La ricevono Massimiliano Paolini e Bruna Orlandini (nomi dati da Gioacchino il 23.12.2026): sulla card e nella lettera. Niente percorso degustazione: valore 120 €, senza «due persone» né «coperto e acqua compresi».
 - Validità come la card Adorni: fino al 28 febbraio 2027, escluso il 14 febbraio (da confermare per questa).
