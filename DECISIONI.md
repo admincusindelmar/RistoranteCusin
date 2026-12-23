@@ -341,5 +341,5 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 
 ## 23.12.2026 · Carta dei dolci
 - Tolti la panna cotta al ponce e la mousse al latte con caramello salato. Al loro posto: **Meringotto** (base di pastafrolla, crema pasticcera e meringa; latte e burro senza lattosio, uova, zucchero) e **Cuore di mela** (tarte tatin di mela con frutta a guscio e cioccolato bianco; mele, burro senza lattosio, panna vegetale, zucchero, miele, colla di pesce, frutta a guscio, farina di riso, cioccolato bianco senza lattosio, tuorli). Tutti e due «Senza lattosio» (Gioacchino).
-- Prezzi in giallo, da comunicare. Abbinamenti al calice lasciati quelli dei dolci che sostituiscono (Viognier Passito e Aleatico Passito): da confermare.
+- Prezzi e vini come i dolci che sostituiscono (Gioacchino): Meringotto 8 con Viognier Passito, Cuore di mela 10 con Aleatico Passito. Descrizioni accorciate come gli altri dolci: «Pastafrolla, crema pasticcera e meringa», «Tarte tatin di mela e cioccolato bianco».
 - Spaziature della pagina strette (fra i dolci 3,2 mm, citazione e filetto più vicini) perché le due descrizioni nuove facevano sbordare il piede.
