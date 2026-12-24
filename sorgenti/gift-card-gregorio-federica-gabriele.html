@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Cusin · Gift card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+/* Gift card di Cusin (Approdo di mare per due, da Gregorio, Federica e Gabriele), linea Holo, formato DL 210 × 99 mm orizzontale, fronte e retro (16.12.2026).
+   Entra con la lettera A4 piegata in tre in una busta DL; si stampa anche a due per foglio A4.
+   Fronte: la terrazza di giorno sul mare, a taglio netto.
+   Monogramma sul blu, mai sulla foto. */
+@page { size: 210mm 99mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #152B61; color: #F4EDE2; font-family: "Cormorant Garamond", serif; font-variant-numeric: lining-nums;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.nb { white-space: nowrap; }
+.pag { width: 210mm; height: 99mm; position: relative; overflow: hidden; background: #152B61; break-after: page; }
+.pag:last-child { break-after: auto; }
+/* fronte con la terrazza di giorno sul mare di Antignano (foto del 16.12.2026, gift-img/terrazza-giorno.jpg, ritagliata sopra
+   il tavolo in primo piano che ha il vecchio segnatavolo con l'ammonite); prima c'era il cappellino al cavolo nero:
+   foto a taglio netto, niente sfumature, separata dal blu da un filetto champagne; monogramma sul blu */
+.foto { position: absolute; left: 0; top: 0; width: 99mm; height: 99mm; background: url(gift-img/terrazza-giorno.jpg) 50% 50%/cover no-repeat; border-right: .8pt solid #D6C6A5; }
+.lato { position: absolute; left: 99mm; right: 0; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.mono { height: 15mm; margin-bottom: 4mm; }
+.eti { font-size: 7.5pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; padding-left: .3em; }
+h1 { font-weight: 500; font-size: 26pt; line-height: 1.05; margin-top: 2.5mm; }
+.riga { font-size: 12.5pt; font-style: italic; margin-top: 2mm; }
+.valore { font-size: 14pt; color: #D6C6A5; margin-top: 2.5mm; letter-spacing: .02em; }
+/* retro */
+.retro { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 22mm; }
+.per { font-size: 8pt; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #D6C6A5; padding-left: .3em; }
+.nome { font-size: 22pt; font-weight: 500; margin-top: 1.5mm; }
+.da { font-size: 13pt; font-style: italic; margin-top: 2mm; }
+.filo { width: 14mm; height: .6pt; background: #D6C6A5; margin: 5mm auto; }
+.cond { font-size: 9pt; line-height: 1.4; color: rgba(244,237,226,.85); }
+.cond p + p { margin-top: 1mm; }
+.mono-retro { position: absolute; bottom: 6mm; left: 50%; transform: translateX(-50%); height: 8mm; }
+.luogo { position: absolute; bottom: 7.5mm; right: 9mm; font-size: 6.5pt; letter-spacing: .26em; text-transform: uppercase; color: #D6C6A5; }
+/* nome di chi la riceve da scrivere a mano (24.12.2026) */
+.riga-vuota { width: 70mm; height: 11mm; margin: 1.5mm auto 0; border-bottom: .6pt solid #D6C6A5; }
+</style></head><body>
+<section class="pag">
+  <div class="foto"></div>
+  <div class="lato">
+    <img class="mono" src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
+    <p class="eti">La gift card di Cusin</p>
+    <h1>Una sera<br>da fissare.</h1>
+    <p class="riga">Approdo di mare per <span class="nb">due persone</span></p>
+    <p class="valore">Valore <span class="nb">130 €</span></p>
+  </div>
+</section>
+<section class="pag retro">
+  <p class="per">Per</p>
+  <p class="nome riga-vuota"></p>
+  <p class="da">con l'affetto di <span class="nb">Gregorio, Federica</span> e <span class="nb">Gabriele</span></p>
+  <div class="filo"></div>
+  <div class="cond">
+    <p>Valida fino al <span class="nb">28 febbraio 2027</span>, escluso il <span class="nb">14 febbraio</span>.<br>Coperto e acqua compresi, vini e altre bevande a parte.</p>
+    <p>Per prenotare indicate questa gift card.</p>
+  </div>
+  <img class="mono-retro" src="../riferimenti/logo/monogramma-champagne.png" alt="">
+  <p class="luogo">Antignano · Livorno</p>
+</section>
+</body></html>
