@@ -2,54 +2,67 @@
 <html lang="it"><head><meta charset="utf-8"><title>Cusin · Gift card</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
 <style>
-/* Gift card di Cusin in forma di lettera, un solo foglio A4 (26.12.2026). I campi (chi riceve, chi regala)
-   diventano campi compilabili con genera_gift_lettera.py; il prezzo non c'è; validità fissa di 60 giorni, festività escluse (26.12.2026). Standard dello staff:
-   riferimenti/marchio/LINEE-GUIDA-STAFF.md (niente sconti, il mare sullo sfondo, prima cucina e vino). */
+/* Gift card di Cusin in forma di lettera, un solo foglio A4 compilabile (26.12.2026).
+   Campi: chi riceve, chi regala (genera_gift_lettera.py). Niente prezzo, niente vino (chi regala può non includerlo);
+   validità fissa di 60 giorni, festività escluse. Standard dello staff: riferimenti/marchio/LINEE-GUIDA-STAFF.md. */
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { width: 210mm; height: 297mm; background: #fff; color: #152B61; font-family: "Cormorant Garamond", serif; font-weight: 500;
-  font-variant-numeric: lining-nums; display: flex; flex-direction: column; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  font-variant-numeric: lining-nums; display: flex; flex-direction: column; text-align: center;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .nb { white-space: nowrap; }
-.fascia { background: #152B61; color: #F4EDE2; text-align: center; padding: 15mm 20mm 13mm; }
-.fascia img { height: 17mm; }
-.fascia .eti { font-size: 9pt; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #D6C6A5; margin-top: 4mm; padding-left: .32em; }
-.fascia h1 { font-weight: 500; font-size: 34pt; line-height: 1.05; margin-top: 2.5mm; }
-.fascia .filo { width: 14mm; height: .6pt; background: #D6C6A5; margin: 5mm auto 0; }
-.lettera { flex: 1; display: flex; flex-direction: column; padding: 12mm 28mm 14mm; }
-.data { text-align: right; font-size: 12.5pt; font-style: italic; color: #675E53; }
-.a { font-size: 14pt; margin-top: 4mm; }
-.corpo { margin-top: 7mm; font-size: 13.5pt; line-height: 1.62; }
-.corpo p + p { margin-top: 4.5mm; }
+.fascia { background: #152B61; color: #F4EDE2; padding: 13mm 20mm 11mm; }
+.fascia img { height: 19mm; }
+.fascia .eti { font-size: 8.5pt; font-weight: 600; letter-spacing: .38em; text-transform: uppercase; color: #D6C6A5; margin-top: 5mm; padding-left: .38em; }
+.fascia h1 { font-weight: 400; font-size: 36pt; line-height: 1.05; margin-top: 3mm; letter-spacing: .01em; }
+/* cornice sottile champagne sulla parte bianca */
+.lettera { flex: 1; margin: 7mm 11mm 5mm; border: .6pt solid #D6C6A5; padding: 10mm 22mm 8mm; display: flex; flex-direction: column; align-items: center; position: relative; }
+.lettera::before { content: ""; position: absolute; inset: 1.6mm; border: .3pt solid rgba(214,198,165,.7); pointer-events: none; }
+.etic { font-size: 8.5pt; font-weight: 600; letter-spacing: .34em; text-transform: uppercase; color: #8a7a5c; padding-left: .34em; }
+.dedica .da { font-size: 13pt; font-style: italic; color: #675E53; margin-top: 7mm; }
 /* campo da compilare: riga champagne; dentro un segnaposto invisibile che lo script ritrova */
-.campo { display: inline-block; border-bottom: .7pt solid #D6C6A5; height: 1.15em; vertical-align: -3pt; position: relative; }
+.campo { display: block; margin: 1mm auto 0; border-bottom: .6pt solid #D6C6A5; height: 9mm; position: relative; }
 .campo i { font-size: 4pt; color: rgba(255,255,255,0); position: absolute; left: 0; bottom: 1pt; font-style: normal; }
-.validita { margin-top: 8mm; align-self: center; border-top: .7pt solid #D6C6A5; border-bottom: .7pt solid #D6C6A5; padding: 2.5mm 7mm; font-size: 12pt; letter-spacing: .03em; text-align: center; }
+.ornamento { margin: 7mm auto 6mm; display: flex; align-items: center; gap: 3mm; }
+.ornamento span { width: 16mm; height: .6pt; background: #D6C6A5; }
+.ornamento b { width: 2mm; height: 2mm; background: #D6C6A5; transform: rotate(45deg); }
+.corpo { max-width: 128mm; font-size: 14pt; line-height: 1.7; }
+.corpo p + p { margin-top: 4mm; }
+.corpo .apertura { font-style: italic; font-size: 15pt; }
+.validita { margin-top: 6mm; border-top: .6pt solid #D6C6A5; border-bottom: .6pt solid #D6C6A5; padding: 2.6mm 8mm; font-size: 11.5pt; letter-spacing: .04em; }
 .validita b { font-weight: 600; }
-.saluto { margin-top: 9mm; font-size: 13.5pt; line-height: 1.5; }
-.firma { font-size: 17pt; font-style: italic; margin-top: 3mm; }
-.firma-sotto { font-size: 11pt; letter-spacing: .04em; color: #675E53; margin-top: 1mm; }
-.piede { margin-top: auto; border-top: 1px solid rgba(21,43,97,.25); padding-top: 3mm; display: flex; justify-content: space-between;
-  font-size: 8pt; letter-spacing: .24em; text-transform: uppercase; color: #675E53; }
+.nota { font-size: 11pt; font-style: italic; color: #675E53; margin-top: 3mm; }
+.saluto { margin-top: auto; padding-top: 5mm; }
+.saluto .vi { font-size: 13.5pt; }
+.firma { font-size: 19pt; font-style: italic; margin-top: 2mm; }
+.firma-sotto { font-size: 10.5pt; letter-spacing: .05em; color: #675E53; margin-top: .5mm; }
+.piede { margin: 0 11mm 6mm; display: flex; justify-content: space-between; font-size: 7.5pt; letter-spacing: .26em; text-transform: uppercase; color: #8a7a5c; }
 </style></head><body>
 <div class="fascia">
   <img src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
   <p class="eti">La gift card di Cusin</p>
   <h1>Una sera da regalare.</h1>
-  <div class="filo"></div>
 </div>
 <div class="lettera">
-  <p class="a">Per <span class="campo" style="width:110mm"><i>CAMPODEST</i></span>,</p>
+  <div class="dedica">
+    <p class="etic">Per</p>
+    <span class="campo" style="width:120mm"><i>CAMPODEST</i></span>
+    <p class="da">con l'affetto di</p>
+    <span class="campo" style="width:120mm"><i>CAMPODONO</i></span>
+  </div>
+  <div class="ornamento"><span></span><b></b><span></span></div>
   <div class="corpo">
-    <p>qualcuno ha pensato a voi e ha scelto di regalarvi un'esperienza: una sera da Cusin, ad <span class="nb">Antignano, con</span> l'affetto di <span class="campo" style="width:105mm"><i>CAMPODONO</i></span>.</p>
-    <p>Una sera da vivere senza guardare l'orologio. I piatti arrivano uno dopo l'altro, ognuno con la sua storia e il sapore della stagione; per ciascuno la sala sceglie il calice che lo accompagna. Intorno, una sala tranquilla, a pochi tavoli, dove si parla piano e il tempo rallenta.</p>
-    <p>Scegliete voi la sera, e le persone con cui condividerla. Questa lettera è la vostra gift card: conservatela e indicatela al momento della prenotazione.</p>
+    <p class="apertura">Qualcuno ha pensato a voi e ha scelto di regalarvi un'esperienza: una sera da Cusin, ad Antignano.</p>
+    <p>Una sera da vivere senza guardare l'orologio. I piatti arrivano uno dopo l'altro, ognuno con la sua storia e il sapore della stagione, in una sala tranquilla, a pochi tavoli, dove si parla piano e il tempo rallenta.</p>
+    <p>Scegliete voi la sera, e le persone con cui condividerla.</p>
   </div>
   <div class="validita">Valida <b>60 giorni</b> dalla consegna · <b>escluse le festività</b></div>
-<div class="saluto">
-    <p>Con i nostri più cari saluti,</p>
+  <p class="nota">Questa lettera è la vostra gift card: conservatela e indicatela al momento della prenotazione.</p>
+  <div class="saluto">
+    <p class="vi">Vi aspettiamo,</p>
     <p class="firma">Gioacchino Cusin</p>
     <p class="firma-sotto">e tutta la squadra di Cusin</p>
   </div>
-  <div class="piede"><span>Cusin · Antignano, Livorno</span><span>Gift card</span></div>
 </div>
+<div class="piede"><span>Cusin · Antignano, Livorno</span><span>Gift card</span></div>
 </body></html>

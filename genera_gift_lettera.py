@@ -12,8 +12,8 @@ from genera_cloud import CHROME, QUI
 SRC = QUI / "sorgenti" / "gift-lettera-modificabile.html"
 OUT = QUI / "pdf" / "Gift-card_Lettera-compilabile.pdf"
 CAMPI = {  # segnaposto: (nome del campo, larghezza in mm, testo d'aiuto)
-    "CAMPODEST": ("chi_riceve", 110, "Nome di chi riceve la gift card"),
-    "CAMPODONO": ("chi_regala", 105, "Nome di chi regala"),
+    "CAMPODEST": ("chi_riceve", 120, "Nome di chi riceve la gift card"),
+    "CAMPODONO": ("chi_regala", 120, "Nome di chi regala"),
 }
 MM = 72 / 25.4
 
@@ -35,14 +35,16 @@ def main():
         w.field_type = fitz.PDF_WIDGET_TYPE_TEXT
         w.field_name = nome
         w.field_label = aiuto
-        w.rect = fitz.Rect(r.x0, base - 17, r.x0 + larg * MM, base)
+        w.rect = fitz.Rect(r.x0, base - 22, r.x0 + larg * MM, base)
         w.text_font = "TiRo"      # Times: il carattere con grazie più vicino al Cormorant fra quelli dei campi PDF
-        w.text_fontsize = 13
+        w.text_fontsize = 16
         w.text_color = (21 / 255, 43 / 255, 97 / 255)
         w.fill_color = None
         w.border_color = None
         w.field_value = ""
         p.add_widget(w)
+        doc.xref_set_key(w.xref, "Q", "1")    # testo centrato, come la dedica
+        w.update()
     doc.save(OUT, garbage=3, deflate=True)
     tmp.unlink()
     print("creato pdf/" + OUT.name)

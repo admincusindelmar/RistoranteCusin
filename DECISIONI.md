@@ -354,3 +354,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Gioacchino: la gift card è la lettera, un file solo, senza prezzo. `sorgenti/gift-lettera-modificabile.html` + `genera_gift_lettera.py` → `pdf/Gift-card_Lettera-compilabile.pdf`: A4, fascia blu con monogramma champagne, «La gift card di Cusin», «Una sera da fissare.»; campi compilabili `data`, `chi_riceve`, `chi_regala`, `valida_fino_al` (carattere Times, l'unico con grazie disponibile nei campi PDF).
 - Formule neutre, che vanno bene con uno o più nomi: «Per …,» e «… una sera da Cusin, ad Antignano, con l'affetto di …». Testo secondo gli standard dello staff: prima cucina, calice scelto dalla sala, sala tranquilla a pochi tavoli; il mare non è il tema.
 - 26.12.2026, più tardi: titolo «Una sera da regalare.» e testo più evocativo («qualcuno ha pensato a voi e ha scelto di regalarvi un'esperienza…»). Tolti i campi data e validità: validità fissa, in un riquadro, «Valida 60 giorni dalla consegna · escluse le festività». Restano i campi `chi_riceve` e `chi_regala`.
+
+## 26.12.2026 · Gift card-lettera: niente vino, grafica più elegante
+- Nel testo non si parla più del vino in abbinamento: chi regala può non includerlo.
+- Impaginazione centrata, doppio filetto champagne, rombo decorativo; i nomi compilati si centrano sulla riga (chiave PDF `/Q 1` sui campi).
+- Una sola pagina A4.
