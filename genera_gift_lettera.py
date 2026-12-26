@@ -12,10 +12,8 @@ from genera_cloud import CHROME, QUI
 SRC = QUI / "sorgenti" / "gift-lettera-modificabile.html"
 OUT = QUI / "pdf" / "Gift-card_Lettera-compilabile.pdf"
 CAMPI = {  # segnaposto: (nome del campo, larghezza in mm, testo d'aiuto)
-    "CAMPODATA": ("data", 45, "Data"),
     "CAMPODEST": ("chi_riceve", 110, "Nome di chi riceve la gift card"),
     "CAMPODONO": ("chi_regala", 105, "Nome di chi regala"),
-    "CAMPOVALID": ("valida_fino_al", 50, "Data di scadenza"),
 }
 MM = 72 / 25.4
 

@@ -2,8 +2,8 @@
 <html lang="it"><head><meta charset="utf-8"><title>Cusin · Gift card</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
 <style>
-/* Gift card di Cusin in forma di lettera, un solo foglio A4 (26.12.2026). I campi (chi riceve, chi regala, data, validità)
-   diventano campi compilabili con genera_gift_lettera.py; il prezzo non c'è. Standard dello staff:
+/* Gift card di Cusin in forma di lettera, un solo foglio A4 (26.12.2026). I campi (chi riceve, chi regala)
+   diventano campi compilabili con genera_gift_lettera.py; il prezzo non c'è; validità fissa di 60 giorni, festività escluse (26.12.2026). Standard dello staff:
    riferimenti/marchio/LINEE-GUIDA-STAFF.md (niente sconti, il mare sullo sfondo, prima cucina e vino). */
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -17,12 +17,14 @@ body { width: 210mm; height: 297mm; background: #fff; color: #152B61; font-famil
 .fascia .filo { width: 14mm; height: .6pt; background: #D6C6A5; margin: 5mm auto 0; }
 .lettera { flex: 1; display: flex; flex-direction: column; padding: 12mm 28mm 14mm; }
 .data { text-align: right; font-size: 12.5pt; font-style: italic; color: #675E53; }
-.a { font-size: 14pt; margin-top: 9mm; }
+.a { font-size: 14pt; margin-top: 4mm; }
 .corpo { margin-top: 7mm; font-size: 13.5pt; line-height: 1.62; }
 .corpo p + p { margin-top: 4.5mm; }
 /* campo da compilare: riga champagne; dentro un segnaposto invisibile che lo script ritrova */
 .campo { display: inline-block; border-bottom: .7pt solid #D6C6A5; height: 1.15em; vertical-align: -3pt; position: relative; }
 .campo i { font-size: 4pt; color: rgba(255,255,255,0); position: absolute; left: 0; bottom: 1pt; font-style: normal; }
+.validita { margin-top: 8mm; align-self: center; border-top: .7pt solid #D6C6A5; border-bottom: .7pt solid #D6C6A5; padding: 2.5mm 7mm; font-size: 12pt; letter-spacing: .03em; text-align: center; }
+.validita b { font-weight: 600; }
 .saluto { margin-top: 9mm; font-size: 13.5pt; line-height: 1.5; }
 .firma { font-size: 17pt; font-style: italic; margin-top: 3mm; }
 .firma-sotto { font-size: 11pt; letter-spacing: .04em; color: #675E53; margin-top: 1mm; }
@@ -32,19 +34,18 @@ body { width: 210mm; height: 297mm; background: #fff; color: #152B61; font-famil
 <div class="fascia">
   <img src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
   <p class="eti">La gift card di Cusin</p>
-  <h1>Una sera da fissare.</h1>
+  <h1>Una sera da regalare.</h1>
   <div class="filo"></div>
 </div>
 <div class="lettera">
-  <p class="data">Antignano, <span class="campo" style="width:45mm"><i>CAMPODATA</i></span></p>
   <p class="a">Per <span class="campo" style="width:110mm"><i>CAMPODEST</i></span>,</p>
   <div class="corpo">
-    <p>c'è qualcuno che ha pensato a voi con un regalo speciale: una sera da Cusin, ad <span class="nb">Antignano, con</span> l'affetto di <span class="campo" style="width:105mm"><i>CAMPODONO</i></span>.</p>
-    <p>Vi aspettano una cucina di mare che segue le stagioni, un calice scelto dalla sala per ogni piatto e il tempo di stare a tavola senza fretta, in una sala tranquilla, a pochi tavoli. Scegliete voi la sera, e le persone con cui condividerla.</p>
-    <p>Questa lettera è la vostra gift card: conservatela e indicatela al momento della prenotazione. È valida fino al <span class="campo" style="width:50mm"><i>CAMPOVALID</i></span>.</p>
-    <p>Saremo felici di accogliervi e di rendere questa serata all'altezza del pensiero di chi ve l'ha regalata.</p>
+    <p>qualcuno ha pensato a voi e ha scelto di regalarvi un'esperienza: una sera da Cusin, ad <span class="nb">Antignano, con</span> l'affetto di <span class="campo" style="width:105mm"><i>CAMPODONO</i></span>.</p>
+    <p>Una sera da vivere senza guardare l'orologio. I piatti arrivano uno dopo l'altro, ognuno con la sua storia e il sapore della stagione; per ciascuno la sala sceglie il calice che lo accompagna. Intorno, una sala tranquilla, a pochi tavoli, dove si parla piano e il tempo rallenta.</p>
+    <p>Scegliete voi la sera, e le persone con cui condividerla. Questa lettera è la vostra gift card: conservatela e indicatela al momento della prenotazione.</p>
   </div>
-  <div class="saluto">
+  <div class="validita">Valida <b>60 giorni</b> dalla consegna · <b>escluse le festività</b></div>
+<div class="saluto">
     <p>Con i nostri più cari saluti,</p>
     <p class="firma">Gioacchino Cusin</p>
     <p class="firma-sotto">e tutta la squadra di Cusin</p>
