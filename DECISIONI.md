@@ -349,3 +349,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 
 ## 26.12.2026 · Standard di base dello staff
 - Gioacchino ha dato il documento di Carmine sul lavoro sulla Marca come regole da tenere sempre in considerazione. Le regole operative sono in `riferimenti/marchio/LINEE-GUIDA-STAFF.md`, richiamate in testa a CLAUDE.md; il documento originale non è in cartella perché contiene dati riservati.
+
+## 26.12.2026 · La gift card diventa la lettera
+- Gioacchino: la gift card è la lettera, un file solo, senza prezzo. `sorgenti/gift-lettera-modificabile.html` + `genera_gift_lettera.py` → `pdf/Gift-card_Lettera-compilabile.pdf`: A4, fascia blu con monogramma champagne, «La gift card di Cusin», «Una sera da fissare.»; campi compilabili `data`, `chi_riceve`, `chi_regala`, `valida_fino_al` (carattere Times, l'unico con grazie disponibile nei campi PDF).
+- Formule neutre, che vanno bene con uno o più nomi: «Per …,» e «… una sera da Cusin, ad Antignano, con l'affetto di …». Testo secondo gli standard dello staff: prima cucina, calice scelto dalla sala, sala tranquilla a pochi tavoli; il mare non è il tema.

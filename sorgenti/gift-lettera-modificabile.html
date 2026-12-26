@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Cusin · Gift card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+/* Gift card di Cusin in forma di lettera, un solo foglio A4 (26.12.2026). I campi (chi riceve, chi regala, data, validità)
+   diventano campi compilabili con genera_gift_lettera.py; il prezzo non c'è. Standard dello staff:
+   riferimenti/marchio/LINEE-GUIDA-STAFF.md (niente sconti, il mare sullo sfondo, prima cucina e vino). */
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 210mm; height: 297mm; background: #fff; color: #152B61; font-family: "Cormorant Garamond", serif; font-weight: 500;
+  font-variant-numeric: lining-nums; display: flex; flex-direction: column; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.nb { white-space: nowrap; }
+.fascia { background: #152B61; color: #F4EDE2; text-align: center; padding: 15mm 20mm 13mm; }
+.fascia img { height: 17mm; }
+.fascia .eti { font-size: 9pt; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #D6C6A5; margin-top: 4mm; padding-left: .32em; }
+.fascia h1 { font-weight: 500; font-size: 34pt; line-height: 1.05; margin-top: 2.5mm; }
+.fascia .filo { width: 14mm; height: .6pt; background: #D6C6A5; margin: 5mm auto 0; }
+.lettera { flex: 1; display: flex; flex-direction: column; padding: 12mm 28mm 14mm; }
+.data { text-align: right; font-size: 12.5pt; font-style: italic; color: #675E53; }
+.a { font-size: 14pt; margin-top: 9mm; }
+.corpo { margin-top: 7mm; font-size: 13.5pt; line-height: 1.62; }
+.corpo p + p { margin-top: 4.5mm; }
+/* campo da compilare: riga champagne; dentro un segnaposto invisibile che lo script ritrova */
+.campo { display: inline-block; border-bottom: .7pt solid #D6C6A5; height: 1.15em; vertical-align: -3pt; position: relative; }
+.campo i { font-size: 4pt; color: rgba(255,255,255,0); position: absolute; left: 0; bottom: 1pt; font-style: normal; }
+.saluto { margin-top: 9mm; font-size: 13.5pt; line-height: 1.5; }
+.firma { font-size: 17pt; font-style: italic; margin-top: 3mm; }
+.firma-sotto { font-size: 11pt; letter-spacing: .04em; color: #675E53; margin-top: 1mm; }
+.piede { margin-top: auto; border-top: 1px solid rgba(21,43,97,.25); padding-top: 3mm; display: flex; justify-content: space-between;
+  font-size: 8pt; letter-spacing: .24em; text-transform: uppercase; color: #675E53; }
+</style></head><body>
+<div class="fascia">
+  <img src="../riferimenti/logo/monogramma-champagne.png" alt="Cusin">
+  <p class="eti">La gift card di Cusin</p>
+  <h1>Una sera da fissare.</h1>
+  <div class="filo"></div>
+</div>
+<div class="lettera">
+  <p class="data">Antignano, <span class="campo" style="width:45mm"><i>CAMPODATA</i></span></p>
+  <p class="a">Per <span class="campo" style="width:110mm"><i>CAMPODEST</i></span>,</p>
+  <div class="corpo">
+    <p>c'è qualcuno che ha pensato a voi con un regalo speciale: una sera da Cusin, ad <span class="nb">Antignano, con</span> l'affetto di <span class="campo" style="width:105mm"><i>CAMPODONO</i></span>.</p>
+    <p>Vi aspettano una cucina di mare che segue le stagioni, un calice scelto dalla sala per ogni piatto e il tempo di stare a tavola senza fretta, in una sala tranquilla, a pochi tavoli. Scegliete voi la sera, e le persone con cui condividerla.</p>
+    <p>Questa lettera è la vostra gift card: conservatela e indicatela al momento della prenotazione. È valida fino al <span class="campo" style="width:50mm"><i>CAMPOVALID</i></span>.</p>
+    <p>Saremo felici di accogliervi e di rendere questa serata all'altezza del pensiero di chi ve l'ha regalata.</p>
+  </div>
+  <div class="saluto">
+    <p>Con i nostri più cari saluti,</p>
+    <p class="firma">Gioacchino Cusin</p>
+    <p class="firma-sotto">e tutta la squadra di Cusin</p>
+  </div>
+  <div class="piede"><span>Cusin · Antignano, Livorno</span><span>Gift card</span></div>
+</div>
+</body></html>
