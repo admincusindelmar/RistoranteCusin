@@ -346,3 +346,6 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 
 ## 24.12.2026 · Gift card Approdo di mare per due, da Gregorio, Federica e Gabriele
 - `sorgenti/gift-card-gregorio-federica-gabriele.html` → `pdf/Gift-card_Approdo_Gregorio-Federica-Gabriele.pdf`: come la card Adorni (DL fronte e retro, terrazza di giorno, «Approdo di mare per due persone», valore 130 €, coperto e acqua compresi, vini a parte, valida fino al 28 febbraio 2027 escluso il 14 febbraio). Nome di chi la riceve su una riga vuota, da scrivere a mano. Lettera A4 con lo spazio per il nome: `sorgenti/lettera-gift-gregorio-federica-gabriele.html` → `pdf/Lettera-gift-card_Approdo_Gregorio-Federica-Gabriele.pdf`.
+
+## 26.12.2026 · Standard di base dello staff
+- Gioacchino ha dato il documento di Carmine sul lavoro sulla Marca come regole da tenere sempre in considerazione. Le regole operative sono in `riferimenti/marchio/LINEE-GUIDA-STAFF.md`, richiamate in testa a CLAUDE.md; il documento originale non è in cartella perché contiene dati riservati.

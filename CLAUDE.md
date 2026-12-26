@@ -4,6 +4,8 @@ Qui si porta a termine la **carta d'autunno 2026 del ristorante Cusin** (Antigna
 
 Il lavoro passa di mano il 09.10.2026. Fin qui lo ha seguito **Carmine Pellegrino**, consulente esterno amico del titolare, partendo dal semidefinitivo di **Noemi Granchi**, direttore di sala. Da ora lo continua Noemi con questa cartella. Il titolare è **Gioacchino Cusin**.
 
+**Standard di base dello staff (dal 26.12.2026):** prima di ogni testo, post, carta, gift card, mail o risposta a una recensione si leggono `riferimenti/marchio/LINEE-GUIDA-STAFF.md`. Niente sconti né promozioni; Cusin è un ristorante indipendente, l'albergo solo come informazione pratica; il mare sullo sfondo, prima la cucina e il vino.
+
 Chi lavora qui deve sapere tutto ciò che sapeva Carmine. Le decisioni e il loro perché sono in `DECISIONI.md`, i punti aperti in `STATO.md`: **leggerli entrambi prima di modificare il menù.**
 
 ## Cosa c'è
