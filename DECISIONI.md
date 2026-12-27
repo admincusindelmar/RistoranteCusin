@@ -359,3 +359,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Nel testo non si parla più del vino in abbinamento: chi regala può non includerlo.
 - Impaginazione centrata, doppio filetto champagne, rombo decorativo; i nomi compilati si centrano sulla riga (chiave PDF `/Q 1` sui campi).
 - Una sola pagina A4.
+
+## 27.12.2026 · Il racconto per la sala della carta
+- `genera_racconto_carta.py` → `pdf/Carta_racconto-sala.pdf`: tutti i piatti della carta (antipasti, crudo, primi, secondi) con una breve spiegazione da dire in sala, nella stessa linea dei racconti delle degustazioni a corpo grande. Contorni e dolci esclusi. Tre fogli A4: antipasti e crudo, primi, secondi.
+- Le spiegazioni sono ricavate dalle descrizioni di `sorgenti/menu.html` e dalle note già in questo file (Calasole = tramonto, Timilia, vongole Blumar, fritto della Zia). Se il menù cambia, si aggiornano i testi nello script.
