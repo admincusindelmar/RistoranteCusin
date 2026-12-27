@@ -355,3 +355,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Messaggi e calendario in `comunicazione/2027-02-14_san-valentino/messaggi.md`.
 - 22.12.2026: proposta di prezzo per San Valentino **68 € a persona**, se il food cost lo permette (non ancora deciso, il menù resta in giallo). Con l'IVA al 10% sono 61,82 € netti: per stare al 30% di food cost gli ingredienti di un coperto devono costare al massimo 18,55 € (21,64 € al 35%). Aggiunta la riga in `gestione/Margini-piatti.xlsx`, da compilare con il costo della cucina.
 - 27.12.2026: **prezzo di San Valentino 68 € a persona**, inserito nel menù e nei messaggi su richiesta del ristorante. Il food cost resta da verificare con la cucina (tetto 18,55 € a coperto per il 30%). In giallo resta solo il servizio (pranzo e/o cena); il file resta «_BOZZA» finché c'è giallo.
+
+## 27.12.2026 · Talloncini del guardaroba
+- `python3 genera_talloncini.py` → `pdf/Talloncini-guardaroba_1-30.pdf`: numeri da 1 a 30, dieci copie per numero (300 talloncini), quadrati da 48 mm, 20 per foglio A4, 15 fogli. Due numeri per foglio, così dopo il taglio restano già divisi.
+- Grafica del menù: numero grande in blu, filetto champagne, «Cusin». Il cerchietto champagne in alto segna dove forare per la gruccia, e indica anche il verso (6 e 9 non si confondono). Linee grigie di taglio fra i talloncini.
+- Numeri e copie si cambiano in cima allo script.
