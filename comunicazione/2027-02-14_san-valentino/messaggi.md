@@ -2,7 +2,7 @@
 
 Menù: `pdf/Menu-San-Valentino-2027_BOZZA.pdf` (da `sorgenti/san-valentino.html`).
 Prima di pubblicare, Gioacchino decide **prezzo** e **servizio** (solo pranzo, o pranzo e cena) e la cucina conferma i piatti.
-Al posto di [PREZZO] e [SERVIZIO] si scrive quello che decide lui.
+Prezzo deciso: 68 € a persona (27.12.2026). Al posto di [SERVIZIO] si scrive quello che decide Gioacchino.
 
 Riferimento per il prezzo: gli stessi piatti alla carta costano 88,50 € a persona (7,70 + 22 + 23 + 25,80 + 10). I percorsi sono a 45 e 65 €, Natale era a 75 €.
 
@@ -18,13 +18,13 @@ Riferimento per il prezzo: gli stessi piatti alla carta costano 88,50 € a pers
 Buongiorno, siamo Cusin.
 Domenica 14 febbraio vi aspettiamo per San Valentino, sul mare di Antignano: [SERVIZIO], con un menù di cinque portate pensato per due.
 Ostrica del Doge, polpo al cioccolato bianco, risotto al gambero rosso, tonno in crosta di nocciola e, per finire, cioccolato e lampone.
-[PREZZO] € a persona, acqua compresa. I posti sono pochi: per prenotare rispondete a questo messaggio.
+68 € a persona, acqua compresa. I posti sono pochi: per prenotare rispondete a questo messaggio.
 
 ## Didascalia per Instagram e Facebook
 
 San Valentino da Cusin, domenica 14 febbraio.
 Cinque portate sul mare di Antignano, dall'Ostrica del Doge al cioccolato e lampone.
-[PREZZO] € a persona, acqua compresa. Posti limitati: prenotate in DM o su WhatsApp.
+68 € a persona, acqua compresa. Posti limitati: prenotate in DM o su WhatsApp.
 
 ## Promemoria (5 febbraio)
 
