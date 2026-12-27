@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Il racconto per la sala dei piatti della carta (27.12.2026), senza contorni.
+"""Il racconto per la sala dei piatti della carta e dei dolci (27.12.2026), senza contorni.
 Stessa linea dei racconti delle degustazioni a corpo grande (genera_racconti_sala_grande.py).
 I nomi dei piatti sono quelli di sorgenti/menu.html: se il menù cambia, si aggiornano qui.
 Scrive sorgenti/racconto-carta-sala.html e pdf/Carta_racconto-sala.pdf."""
@@ -42,10 +42,19 @@ SEZIONI = [
   ("Cacciucco vegetale", "Il piatto simbolo di Livorno, senza pesce: un brodo di alga kombu con funghi, pomodoro, cipollotto, melone invernale e cavolo nero, servito con la cialda di pane croccante. È vegetariano."),
   ("Tagliata toscana", "Per chi sceglie la terra: la tagliata di manzo alla toscana con le patate arrosto."),
  ]),
+ ("Dolci", "Quasi tutti senza lattosio, alcuni anche senza glutine. Per ognuno c'è un vino dolce al calice in abbinamento.", [
+  ("Meringotto", "Una base di pastafrolla, crema pasticcera e la meringa in cima. È senza lattosio. Al calice lo accompagna il Viognier Passito."),
+  ("Cheesecake New York", "La classica cheesecake di New York, nella nostra versione senza lattosio e senza glutine. In abbinamento l'Ansonica Passito."),
+  ("Cuore di mela", "Una tarte tatin di mela caramellata con il cioccolato bianco. È senza lattosio. Con l'Aleatico Passito."),
+  ("Goloso cioccolato e lampone", "Per chi ama il cioccolato: fondente al 70% con una coulis di lampone e un biscotto al cacao. È senza lattosio. Con il Vermouth Rosso."),
+  ("Tiramisù", "Un grande classico italiano, nella nostra versione senza lattosio e senza glutine. Con il Vermouth Rosato."),
+  ("Selezione di formaggi", "Per chi preferisce chiudere con il salato. In abbinamento il Coteaux de l'Aubance del Domaine Dittière, un vino dolce della Loira da uve Chenin."),
+ ]),
 ]
 
 NB = ["olio extravergine", "melone invernale", "cavolo nero", "pepe del Madagascar", "Benedetto Cavalieri",
-      "gambero rosso", "farina di riso", "olive taggiasche", "tartufo nero", "kiwi e lime"]
+      "gambero rosso", "farina di riso", "olive taggiasche", "tartufo nero", "kiwi e lime", "Viognier Passito", "Ansonica Passito",
+      "Aleatico Passito", "Vermouth Rosso", "Vermouth Rosato", "Domaine Dittière", "fondente al 70%"]
 
 def nb(t):
     for x in NB:
@@ -85,13 +94,13 @@ def html():
         out.append(f'<section class="{"prima" if i == 0 or stessa else ""}">')
         if not stessa:
             out.append('<div class="testa"><img src="cusin-monogramma-blu.png" alt="Cusin"></div>')
-            out.append('<p class="numero">IL RACCONTO PER LA SALA</p><h1>La carta</h1>')
+            out.append('<p class="numero">IL RACCONTO PER LA SALA</p><h1>' + ("I dolci" if sez == "Dolci" else "La carta") + '</h1>')
         out.append(f'<h2>{sez}</h2><p class="apre">{nb(apre)}</p>')
         for nome, testo in piatti:
             out.append(f'<div class="piatto"><b>{nome}</b><p class="sala">«{nb(testo)}»</p></div>')
         if i == len(SEZIONI) - 1:
             out.append('<p class="piccolo">Le frasi tra virgolette sono una traccia per la sala: vanno dette con parole proprie, '
-                       'in due o tre frasi al massimo per piatto. Contorni e dolci non sono compresi.</p>')
+                       'in due o tre frasi al massimo per piatto. I contorni non sono compresi.</p>')
         out.append('</section>')
     out.append('</body></html>')
     return "\n".join(out)
