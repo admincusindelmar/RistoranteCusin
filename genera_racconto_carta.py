@@ -8,47 +8,45 @@ from pathlib import Path
 from genera_cloud import scarica, CHROME, QUI
 from playwright.sync_api import sync_playwright
 
-# (sezione, frase d'apertura, [(nome, racconto)])
+# (sezione, frase d'apertura, [(nome, racconto)]): frasi da dire quando il piatto arriva in tavola
 SEZIONI = [
- ("Antipasti", "Per iniziare, il mare in piccoli assaggi.", [
-  ("Mare caldo", "Un'insalata di mare servita tiepida, condita con citronette al limone e olio extravergine. Intorno il finocchio alla curcuma, il sedano e una crema di arancia e carote che le dà dolcezza."),
-  ("Polpo al cioccolato bianco", "Un vecchio amico della nostra carta che torna con un gioco nuovo: il cioccolato bianco accompagna la dolcezza della barbabietola, in crema e in foglie scottate, con la patata e le olive taggiasche a dare sapidità."),
-  ("Medaglioni di mazzancolle", "Le mazzancolle in una pastella leggera di farina di riso, croccanti fuori e morbide dentro, appoggiate su una maionese agli agrumi che le rinfresca."),
-  ("Cannolo di verza", "La foglia di verza diventa un cannolo, ripieno di robiola e pera. La senape e l'olio al wakame danno un tocco deciso e una nota di mare. È vegetariano."),
-  ("Seppia e cipolla dorata", "La seppia su un fondo bruno di cipolla dorata, che ritorna nel piatto in due consistenze: morbida e croccante."),
-  ("Antipasto toscano", "Per chi vuole la terra: prosciutto crudo toscano e una selezione di pecorini."),
+ ("Antipasti", "Si comincia dal mare, in piccoli assaggi.", [
+  ("Mare caldo", "Il mare arriva ancora tiepido: un'insalata condita con la citronette al limone e l'olio extravergine. Il finocchio alla curcuma porta il colore del sole, la crema di arancia e carote la sua dolcezza."),
+  ("Polpo al cioccolato bianco", "Un vecchio amico della nostra cucina, che torna con un gioco nuovo. Il cioccolato bianco incontra la dolcezza della barbabietola, in crema e in foglie appena scottate; la patata la ammorbidisce, le olive taggiasche portano il sale."),
+  ("Medaglioni di mazzancolle", "Le mazzancolle avvolte in una pastella leggera di farina di riso: croccanti fuori, morbide dentro. Sotto, la maionese agli agrumi le rinfresca a ogni morso."),
+  ("Cannolo di verza", "La foglia di verza si chiude come un cannolo e racchiude la robiola e la pera. La senape sveglia il palato, l'olio al wakame, un'alga, porta un respiro di mare."),
+  ("Seppia e cipolla dorata", "La seppia, il mare della nostra costa. La accompagna la cipolla dorata, che trovate in due modi: sciolta in un fondo bruno e croccante."),
+  ("Antipasto toscano", "Un assaggio della nostra terra: il prosciutto crudo toscano e i pecorini, da gustare piano."),
  ]),
- ("Il crudo", "Il plateau si compone a modo vostro, ed è perfetto da condividere al centro del tavolo.", [
-  ("Ostrica del Doge", "Si serve al pezzo: sapida e pulita, il sapore del mare al primo sorso."),
-  ("Scampo e gambero rosso crudi", "Al pezzo, per chi ama la dolcezza dei crostacei al naturale."),
-  ("Tartare di tonno e carpaccio di pescato", "In porzione, da dividere o da tenere per sé."),
-  ("Le nostre salse", "Incluse nel crudo: la maionese all'arancia e la maionese kiwi e lime, per accompagnare ogni pezzo come si preferisce."),
+ ("Il crudo", "Il mare come arriva, senza cottura, al centro del tavolo.", [
+  ("Il vostro plateau di crudo", "Ecco il crudo che avete scelto: il mare al naturale, senza nient'altro. L'ostrica del Doge sa di scoglio e di sale, lo scampo e il gambero rosso hanno la dolcezza dei crostacei, il tonno e il pescato la morbidezza del crudo."),
+  ("Le nostre salse", "Accanto trovate le nostre due maionesi: all'arancia, e al kiwi e lime. Vanno usate con leggerezza, solo per accompagnare il sapore del mare."),
  ]),
- ("Primi piatti", "La pasta artigianale Benedetto Cavalieri, i risotti e un primo vegetariano.", [
-  ("Paccheri cacio e pepe e gambero rosso", "Il consiglio dello Chef. Un classico romano incontra il mare: il cacio e pepe con il gambero rosso e la sua bisque. Da provare con una spolverata di pepe del Madagascar."),
-  ("Tagliolini al pepe e tartufo", "Tagliolini artigianali al pepe con le mazzancolle e il profumo del tartufo nero."),
-  ("Spaghetto alle vongole", "Lo spaghetto Benedetto Cavalieri con le vongole Blumar, fiocchi di pomodoro e un olio al lime che rinfresca il piatto."),
-  ("Spaghetto al pomodoro", "La semplicità fatta bene: lo spaghetto Benedetto Cavalieri con la pomarola fresca."),
-  ("Risotto al Calasole", "Calasole vuol dire tramonto. Un risotto con il battuto toscano, calamari, totani, seppie e tartufo. È senza lattosio."),
-  ("Risotto al gambero rosso", "Il carnaroli al gambero rosso, mantecato con il nostro burro al caffè: una nota tostata che esalta la dolcezza del gambero."),
-  ("Ravioli e crema di zucca", "Ravioli ripieni di ricotta senza lattosio, su una crema di zucca, con il burro chiarificato alla salicornia che porta un ricordo di mare. Sono vegetariani."),
+ ("Primi piatti", "La pasta artigianale Benedetto Cavalieri e i nostri risotti.", [
+  ("Paccheri cacio e pepe e gambero rosso", "Un classico di terra che incontra il mare: i paccheri Benedetto Cavalieri cacio e pepe, con il gambero rosso e la sua bisque, che ne raccoglie tutto il sapore. Una spolverata di pepe del Madagascar lo completa."),
+  ("Tagliolini al pepe e tartufo", "Il pepe, la spezia più preziosa dei mercanti, è impastato nei tagliolini fatti a mano. Le mazzancolle portano il mare, il tartufo nero il profumo del bosco."),
+  ("Spaghetto alle vongole", "Lo spaghetto Benedetto Cavalieri, essiccato lentamente, per trenta ore, con le vongole Blumar. I fiocchi di pomodoro danno colore, l'olio al lime una nota fresca che pulisce il palato."),
+  ("Spaghetto al pomodoro", "La semplicità, quando è fatta bene: lo spaghetto Benedetto Cavalieri con la pomarola fresca, come a casa."),
+  ("Risotto al Calasole", "Calasole vuol dire tramonto, il momento in cui il mare cambia colore. Nel risotto ci sono il battuto toscano, i calamari, i totani e le seppie, e il tartufo a chiudere."),
+  ("Risotto al gambero rosso", "Il carnaroli al gambero rosso, mantecato con il burro al caffè che facciamo noi: un profumo tostato che esalta la dolcezza del gambero."),
+  ("Ravioli e crema di zucca", "I ravioli ripieni di ricotta riposano su una crema di zucca, il colore dell'autunno. Sopra, il burro chiarificato alla salicornia, l'«asparago di mare» che cresce sulle coste salmastre."),
  ]),
  ("Secondi piatti", "Il pescato alla griglia, in crosta e fritto leggero, e due piatti di terra e d'orto.", [
-  ("Spigola alla griglia", "Il consiglio dello Chef. La spigola alla griglia, semplice e saporita, con le verdure spicchiate."),
-  ("Grigliata di mare", "Mazzancolle, gambero rosso, scampi, tonno e lo spiedino di calamari, con due salse incluse: basilico e arancia. Su richiesta anche la salsa all'ostrica o al tartufo."),
-  ("Scaloppata di tonno alla nocciola", "Il tonno in crosta di nocciola, con una crema di acetosella dal gusto fresco e leggermente acidulo, olio al prezzemolo e verdure scottate."),
-  ("Baccalà in dolceforte", "Il dolceforte è un'antica salsa toscana in agrodolce: qui accompagna il baccalà con il cioccolato fondente, l'uvetta, i pinoli e la cipolla rossa caramellata."),
-  ("Il gran fritto di mare della Zia", "La nostra ricetta di famiglia: pesce e verdure fritti nella farina di riso, leggeri e croccanti."),
-  ("Cacciucco vegetale", "Il piatto simbolo di Livorno, senza pesce: un brodo di alga kombu con funghi, pomodoro, cipollotto, melone invernale e cavolo nero, servito con la cialda di pane croccante. È vegetariano."),
-  ("Tagliata toscana", "Per chi sceglie la terra: la tagliata di manzo alla toscana con le patate arrosto."),
+  ("Spigola alla griglia", "La spigola passata sulla griglia, con il sapore pulito del mare e un filo di fumo. Intorno, le verdure spicchiate."),
+  ("Grigliata di mare", "Il mare alla brace: le mazzancolle, il gambero rosso, gli scampi, il tonno e lo spiedino di calamari. Le due salse, al basilico e all'arancia, sono lì per accompagnarli."),
+  ("Scaloppata di tonno alla nocciola", "Il tonno si veste di una crosta di nocciola, croccante e tostata. La crema di acetosella, un'erba dal gusto fresco e leggermente acidulo, e l'olio al prezzemolo lo alleggeriscono."),
+  ("Baccalà in dolceforte", "Il dolceforte è un'antica salsa toscana in agrodolce. Qui avvolge il baccalà con il cioccolato fondente, l'uvetta e i pinoli, e la cipolla rossa caramellata."),
+  ("Il gran fritto di mare della Zia", "La ricetta di famiglia, quella della Zia: pesce e verdure nella farina di riso, fritti leggeri e croccanti, da mangiare subito."),
+  ("Cacciucco vegetale", "Il piatto di Livorno, qui senza pesce. Il brodo è di alga kombu, con i funghi e il pomodoro che gli danno la profondità del mare, il melone invernale e il cavolo nero. Sopra, come vuole la tradizione, il pane croccante."),
+  ("Tagliata toscana", "La terra toscana nel piatto: la tagliata di manzo alla toscana, con le patate arrosto."),
  ]),
- ("Dolci", "Quasi tutti senza lattosio, alcuni anche senza glutine. Per ognuno c'è un vino dolce al calice in abbinamento.", [
-  ("Meringotto", "Una base di pastafrolla, crema pasticcera e la meringa in cima. È senza lattosio. Al calice lo accompagna il Viognier Passito."),
-  ("Cheesecake New York", "La classica cheesecake di New York, nella nostra versione senza lattosio e senza glutine. In abbinamento l'Ansonica Passito."),
-  ("Cuore di mela", "Una tarte tatin di mela caramellata con il cioccolato bianco. È senza lattosio. Con l'Aleatico Passito."),
-  ("Goloso cioccolato e lampone", "Per chi ama il cioccolato: fondente al 70% con una coulis di lampone e un biscotto al cacao. È senza lattosio. Con il Vermouth Rosso."),
-  ("Tiramisù", "Un grande classico italiano, nella nostra versione senza lattosio e senza glutine. Con il Vermouth Rosato."),
-  ("Selezione di formaggi", "Per chi preferisce chiudere con il salato. In abbinamento il Coteaux de l'Aubance del Domaine Dittière, un vino dolce della Loira da uve Chenin."),
+ ("Dolci", "Il finale della serata.", [
+  ("Meringotto", "Tre strati che si sciolgono insieme: la pastafrolla, la crema pasticcera e la meringa che la copre. È senza lattosio."),
+  ("Cheesecake New York", "Un dolce che arriva da un porto dall'altra parte dell'oceano: la cheesecake di New York, nella nostra versione senza lattosio e senza glutine."),
+  ("Cuore di mela", "Il cuore di questo dolce è la mela, caramellata come in una tarte tatin, accompagnata dal cioccolato bianco. È senza lattosio."),
+  ("Goloso cioccolato e lampone", "Il cioccolato fondente al 70%, intenso, incontra l'acidità del lampone, con il croccante di un biscotto al cacao. È senza lattosio."),
+  ("Tiramisù", "Un grande classico italiano, nella nostra versione senza lattosio e senza glutine."),
+  ("Selezione di formaggi", "Per chiudere sul salato: una selezione di formaggi, da gustare con calma."),
  ]),
 ]
 
@@ -100,7 +98,7 @@ def html():
             out.append(f'<div class="piatto"><b>{nome}</b><p class="sala">«{nb(testo)}»</p></div>')
         if i == len(SEZIONI) - 1:
             out.append('<p class="piccolo">Le frasi tra virgolette sono una traccia per la sala: vanno dette con parole proprie, '
-                       'in due o tre frasi al massimo per piatto. I contorni non sono compresi.</p>')
+                       'in due o tre frasi al massimo per piatto. Si dicono quando il piatto arriva in tavola. I contorni non sono compresi.</p>')
         out.append('</section>')
     out.append('</body></html>')
     return "\n".join(out)
