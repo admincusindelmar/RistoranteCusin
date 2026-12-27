@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Cusin · Memorandum di sala</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+<style>
+  /* Memorandum per la sala (27.12.2026): A3 orizzontale da appendere, stampa solo fronte */
+  @page { size: A3 landscape; margin: 14mm 18mm 12mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Cormorant Garamond", Garamond, serif; font-weight: 500; font-variant-numeric: lining-nums;
+         color: #152b61; background: #fff; font-size: 29px; line-height: 34px; }
+  .nb { white-space: nowrap; }
+  .pagina { height: 271mm; display: flex; flex-direction: column; }
+  .testa { text-align: center; }
+  .testa img { height: 15mm; display: block; margin: 0 auto 3mm; }
+  .eti { font-size: 15px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: #675e53; margin: 0; }
+  h1 { font-weight: 500; font-size: 52px; line-height: 56px; margin: 1mm 0 0; }
+  .filetto { width: 40mm; height: 1px; background: #c7ad7c; margin: 4mm auto 6mm; }
+  .colonne { flex: 1; display: grid; grid-template-columns: 1.55fr 1fr; column-gap: 14mm; }
+  .col { display: flex; flex-direction: column; }
+  h2 { font-size: 21px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; margin: 0 0 4mm;
+       display: flex; align-items: center; gap: 4mm; }
+  h2::after { content: ""; flex: 1; height: 1px; background: #c7ad7c; }
+  .prima { display: grid; grid-template-columns: 1fr 1.08fr; column-gap: 9mm; }
+  h3 { font-size: 17px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #675e53; margin: 2mm 0 2.5mm; }
+  ul { list-style: none; margin: 0 0 4mm; padding: 0; }
+  li { display: grid; grid-template-columns: 8mm 1fr; column-gap: 3mm; margin-bottom: 3mm; break-inside: avoid; }
+  li::before { content: ""; width: 6.5mm; height: 6.5mm; border: 1.3px solid #152b61; margin-top: 1.8mm; }
+  .bisogno { margin-top: 6mm; background: #f4ede2; padding: 6mm 7mm 3mm; }
+  .bisogno h2::after { background: #c7ad7c; }
+  .piede { display: flex; justify-content: space-between; font-size: 14px; letter-spacing: .26em; text-transform: uppercase; color: #a08a63; margin-top: 4mm; }
+</style></head><body>
+<div class="pagina">
+  <div class="testa">
+    <img src="cusin-monogramma-blu.png" alt="Cusin">
+    <p class="eti">Memorandum per la sala</p>
+    <h1>Prima e dopo il servizio</h1>
+  </div>
+  <div class="filetto"></div>
+
+  <div class="colonne">
+    <div class="col">
+      <h2>Prima del servizio</h2>
+      <div class="prima">
+        <div>
+          <h3>La sala</h3>
+          <ul>
+            <li>Spazzare la sala</li>
+            <li>Pulire le ragnatele</li>
+            <li>Spolverare porte, colonne e basamenti</li>
+            <li>Pulire le fughe delle porte a vetro</li>
+            <li>Pulire le lampade</li>
+            <li>Cambiare, dove serve, il coprimacchia sotto le lampade</li>
+            <li>Mettere le lampade</li>
+            <li>Sistemare la numerazione dei tavoli</li>
+          </ul>
+        </div>
+        <div>
+          <h3>I tavoli</h3>
+          <ul>
+            <li>Controllare l'apparecchiatura</li>
+            <li><span>Controllare la mise&nbsp;en&nbsp;place</span></li>
+            <li>Pulire le posate</li>
+            <li>Preparare i tovaglioli</li>
+            <li>Pulire oliere, saliere e pepiere, e riempirle se serve</li>
+          </ul>
+          <h3>I banchi</h3>
+          <ul>
+            <li>Controllare i piatti da portata</li>
+            <li>Preparare il banco dei dolci</li>
+            <li>Preparare le glacette</li>
+            <li>Mettere i panni per la pulizia dei banchi</li>
+            <li>Sistemare le consegne di vino</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <h2>Dopo il servizio</h2>
+      <ul>
+        <li>Controllare e rifornire i frigoriferi di acqua, vino e bevande</li>
+        <li>Controllare i dolci e avvertire la cucina se ne mancano</li>
+        <li>Pulire il frigorifero dei dolci</li>
+        <li>Pulire i banchi di servizio</li>
+        <li>Risistemare i banchi e riordinare le attrezzature</li>
+        <li>Buttare la spazzatura</li>
+        <li>Spazzare le scale</li>
+      </ul>
+      <div class="bisogno">
+        <h2>Al bisogno</h2>
+        <ul>
+          <li>Pulire le vetrate</li>
+          <li>Pulire i soffitti</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="piede"><span>Cusin · Antignano, Livorno</span><span>Memorandum di sala</span></div>
+</div>
+</body></html>
