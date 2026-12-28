@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Cusin · Scheda incontro one to one</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+/* Scheda per gli incontri one to one con i collaboratori (28.12.2026). A4, solo fronte, uso interno.
+   Le domande sono al «tu» perché si dicono a voce al collaboratore. */
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Cormorant Garamond", serif; font-weight: 500; color: #152B61; font-variant-numeric: lining-nums; }
+.pag { width: 210mm; height: 297mm; overflow: hidden; padding: 11mm 16mm 9mm; display: flex; flex-direction: column; }
+.testa { text-align: center; }
+.testa img { height: 9mm; display: block; margin: 0 auto 2.5mm; }
+.eti { font-size: 8pt; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: #675E53; padding-left: .26em; }
+h1 { font-size: 23pt; font-weight: 500; margin-top: 1mm; }
+.dati { display: grid; grid-template-columns: auto 1fr auto 1fr; column-gap: 3mm; row-gap: 4mm; align-items: end; margin-top: 4.5mm; }
+.e { font-size: 7.5pt; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #675E53; white-space: nowrap; }
+.l { border-bottom: .6pt solid rgba(21,43,97,.4); height: 5.5mm; }
+.d { margin-top: 3.6mm; }
+.d h2 { font-size: 13.5pt; font-weight: 600; display: flex; gap: 2.5mm; align-items: baseline; }
+.d h2 b { font-weight: 600; color: #D6C6A5; font-size: 15pt; min-width: 5mm; }
+.d p { font-size: 10pt; font-style: italic; color: #675E53; margin: .3mm 0 0 7.5mm; }
+.righe { margin: 1mm 0 0 7.5mm; }
+.righe div { border-bottom: .5pt solid rgba(21,43,97,.28); height: 6mm; }
+.box { margin-top: 5mm; border-top: .8pt solid #D6C6A5; padding-top: 3mm; }
+.box h3 { font-size: 8pt; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; }
+.imp { display: grid; grid-template-columns: 1fr 26mm 26mm; column-gap: 4mm; margin-top: 1.5mm; }
+.imp .h { font-size: 7pt; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #675E53; }
+.imp .c { border-bottom: .5pt solid rgba(21,43,97,.28); height: 6mm; }
+.piede { margin-top: auto; display: flex; justify-content: space-between; font-size: 7.5pt; letter-spacing: .22em; text-transform: uppercase; color: #675E53; border-top: .5pt solid rgba(21,43,97,.25); padding-top: 2.5mm; }
+.nb { white-space: nowrap; }
+</style></head><body>
+<section class="pag">
+  <div class="testa">
+    <img src="cusin-monogramma-blu.png" alt="Cusin">
+    <p class="eti">Uso interno</p>
+    <h1>Incontro <span class="nb">one to one</span></h1>
+  </div>
+  <div class="dati">
+    <span class="e">Collaboratore</span><span class="l"></span><span class="e">Ruolo</span><span class="l"></span>
+    <span class="e">Data</span><span class="l"></span><span class="e">Incontro n.</span><span class="l"></span>
+  </div>
+
+  <div class="d"><h2><b>1</b>Come stai? Come ti trovi qui in questo periodo?</h2>
+    <p>Prima la persona, poi il lavoro.</p>
+    <div class="righe"><div></div><div></div><div></div></div></div>
+  <div class="d"><h2><b>2</b>Cosa sta andando bene nel tuo lavoro?</h2>
+    <p>Riconoscere un merito concreto.</p>
+    <div class="righe"><div></div><div></div><div></div></div></div>
+  <div class="d"><h2><b>3</b>Cosa ti rende difficile lavorare bene?</h2>
+    <p>Attrezzature, turni, passaggi fra cucina e sala, comunicazione.</p>
+    <div class="righe"><div></div><div></div><div></div><div></div></div></div>
+  <div class="d"><h2><b>4</b>Su cosa vorresti migliorare o imparare?</h2>
+    <p>Vini, crudo, lingue, gestione dei tavoli…</p>
+    <div class="righe"><div></div><div></div><div></div></div></div>
+  <div class="d"><h2><b>5</b>Cosa posso fare io per aiutarti?</h2>
+    <p>Un impegno mio, da riprendere al prossimo incontro.</p>
+    <div class="righe"><div></div><div></div><div></div></div></div>
+
+  <div class="box">
+    <h3>Impegni presi</h3>
+    <div class="imp">
+      <span class="h">Cosa</span><span class="h">Chi</span><span class="h">Entro il</span>
+      <span class="c"></span><span class="c"></span><span class="c"></span>
+      <span class="c"></span><span class="c"></span><span class="c"></span>
+      <span class="c"></span><span class="c"></span><span class="c"></span>
+    </div>
+    <div class="dati" style="margin-top:4mm">
+      <span class="e">Prossimo incontro</span><span class="l"></span><span class="e">Firma</span><span class="l"></span>
+    </div>
+  </div>
+  <div class="piede"><span>Cusin · Incontri <span class="nb">one to one</span></span><span>Ascoltare più che parlare</span></div>
+</section>
+</body></html>

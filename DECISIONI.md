@@ -360,3 +360,7 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - `python3 genera_talloncini.py` → `pdf/Talloncini-guardaroba_1-30.pdf`: numeri da 1 a 30, dieci copie per numero (300 talloncini), quadrati da 48 mm, 20 per foglio A4, 15 fogli. Due numeri per foglio, così dopo il taglio restano già divisi.
 - Grafica del menù: numero grande in blu, filetto champagne, «Cusin». Il cerchietto champagne in alto segna dove forare per la gruccia, e indica anche il verso (6 e 9 non si confondono). Linee grigie di taglio fra i talloncini.
 - Numeri e copie si cambiano in cima allo script.
+
+## 28.12.2026 · Scheda per gli incontri one to one
+- `sorgenti/scheda-one-to-one.html` → `pdf/Scheda-incontro-one-to-one.pdf` con `python3 genera_scheda_one_to_one.py`: un foglio A4 da stampare per ogni incontro con un collaboratore. Dati dell'incontro, le cinque domande con lo spazio per gli appunti, impegni presi (cosa, chi, entro il), data del prossimo incontro e firma.
+- Uso interno: le domande sono al «tu», perché si fanno a voce al collaboratore. Il registro al «voi» resta per i testi rivolti agli ospiti.
