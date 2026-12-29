@@ -38,26 +38,26 @@ NUOVO = """<section class="pag deg">
   <div class="testa">
     <img src="cusin-monogramma-blu.png" alt="Cusin">
     <p class="eti">Menù</p>
-    <h1><span class="tbd">Alla livornese</span></h1>
+    <h1>Alla livornese</h1>
     <p class="sotto">Due piatti della tradizione di Livorno</p>
   </div>
   <div class="corpo">
     <div class="sez">
       <p class="eti">Primo</p>
       <div class="voce"><h2>Pacchero cacciuccato</h2>
-        <p class="desc">Pacchero con il sugo del cacciucco</p><p class="all"><span class="tbd">Allergeni …</span></p></div>
+        <p class="desc">Pacchero cacciuccato con totani, cozze, polpo e seppia, in <span class="nb">salsa di pomodoro</span></p></div>
     </div>
     <div class="sez">
       <p class="eti">Secondo</p>
       <div class="voce"><h2>Baccalà alla livornese</h2>
-        <p class="desc">Baccalà alla livornese in salsa</p><p class="all"><span class="tbd">Allergeni …</span></p></div>
+        <p class="desc">Baccalà alla livornese in salsa</p></div>
     </div>
     <div class="filetto-corto"></div>
     <div>
       <div class="prezzo-deg"><b>30</b><span><span class="nb">a persona</span></span></div>
     </div>
   </div>
-  <div class="piede"><span>Cusin · Autunno 2026</span><span>0</span></div>
+  <p class="legenda">Per allergie e intolleranze rivolgetevi al nostro personale.</p><div class="piede"><span>Cusin · Autunno 2026</span><span></span></div>
 </section>"""
 
 EXTRA = """<style>
