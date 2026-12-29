@@ -367,3 +367,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 
 ## 27.12.2026 · Memorandum per la sala (A3)
 - `sorgenti/memo-sala-a3.html` → `pdf/Memorandum-sala_A3.pdf`: A3 orizzontale da appendere, con le caselle da spuntare. Prima del servizio (divisi in sala, tavoli, banchi), dopo il servizio, al bisogno. Le voci sono tutte quelle date dalla sala, solo riordinate per zona.
+
+## 29.12.2026 · Percorsi solo in italiano e menù a 30
+- `genera_percorsi_italiano.py` → `pdf/Livorno-senza-pesce_Italiano.pdf`, `pdf/Porto-franco_Italiano.pdf`, `pdf/Menu-30_Pacchero-e-baccala.pdf`: un foglio A4 ciascuno, solo in italiano, con la grafica e i margini del menù. Piatti e allergeni letti da `sorgenti/menu.html`.
+- Tolte la nota «L'esperienza dà il meglio di sé quando la vive tutto il tavolo» e quella sull'abbinamento al calice. Prezzo invariato (45). In tutti e tre: **acqua e caffè compresi** (Noemi). In fondo la legenda degli allergeni.
+- Menù a **30**: pacchero cacciuccato e baccalà alla livornese in salsa. In giallo: il nome «Alla livornese» (proposta) e gli allergeni dei due piatti, da far confermare alla cucina.
