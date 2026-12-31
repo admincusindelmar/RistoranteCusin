@@ -24,7 +24,7 @@ Chi lavora qui deve sapere tutto ciò che sapeva Carmine. Le decisioni e il loro
   I prezzi mancanti sono in giallo nei dati degli script.
   Le sagome delle regioni (`sorgenti/vini-img/reg-*.png`) si rifanno con `python3 genera_sagome_regioni.py`: intere, senza isole, stessa superficie apparente.
 - `genera_gift_lettera.py` → `pdf/Gift-card_Lettera-compilabile.pdf` — **la gift card** (dal 26.12.2026): un solo foglio A4 in forma di lettera, senza prezzo, con i campi compilabili chi riceve e chi regala; validità fissa di 60 giorni dalla consegna, festività escluse. Si compila in Acrobat, Anteprima o nel browser, si salva e si stampa.
-- `gestione/RENDICONTO INCASSI 2027.xlsx` — il rendiconto incassi 2027 (dal 31.12.2026), vuoto, replicato dal file 2026 di Gioacchino. La copia compilata sta sul suo computer: non è sincronizzata con questa. I dati veri degli incassi non si caricano nel repository.
+- `gestione/RENDICONTO INCASSI 2027.xlsx` — il rendiconto incassi 2027 (dal 31.12.2026), vuoto, replicato dal file 2026 di Gioacchino. La copia da compilare e da leggere sta sul Google Drive del ristorante, cartella «EXCELL 2027» (id del file `1O47EBljDalzVae2o_bAEJkg2rGyUwuJN`): questa è solo il modello vuoto e non si aggiorna. I dati veri degli incassi non si caricano nel repository.
 - **Social**: la linea grafica da seguire è in `comunicazione/LINEA-SOCIAL.md` (riferimento «Holo» del 7.12.2026 e Manuale di Marca v1 in `riferimenti/marchio/`).
 - `sorgenti/qr-menu-lingue.png` — il QR code dell'A3, che porta a https://www.cusindelmar.it/it/menu/ (in blu Cusin, fondo trasparente). L'originale ricevuto è in `riferimenti/2026-10-14_QR-menu-originale.jpg`.
 - `pdf/Menu-Autunno-2026_Stampa.pdf` — senza fondo, da stampare sulla carta avorio.
