@@ -384,3 +384,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - 29 gennaio Tenuta del Buonamico; 26 febbraio Cantina Terlano; 26 marzo La Fralluca; 30 aprile Relais; 28 maggio J. Hofstätter; 25 giugno Freccianera; 30 luglio Antinori; 27 agosto Campo al Noce (spostata dal 15, domenica di Ferragosto: Gioacchino, 1.1.2027); 24 settembre Levii; 29 ottobre Relais; 26 novembre Ruffino.
 - Sostituiscono, per quelle date, le proposte di `genera_eventi_2027.py`.
 - **Da confermare**: Relais compare due volte e manca il nome completo; prezzo di ogni serata e vini compresi o no; il 26 marzo è Venerdì Santo.
+
+## 1.1.2027 · Un solo file di controllo su Drive
+- Su richiesta di Gioacchino le schede fatte nell'altra conversazione (`Incassi-e-margini-2027.xlsx` e `Margini-piatti.xlsx`, branch `claude/exciting-brahmagupta-1exjko`) sono aggiornate e messe su Drive, cartella «EXCELL 2027». Incassi e margini è unito al Rendiconto in «CONTROLLO GESTIONE 2027.xlsx», per scrivere gli incassi una volta sola; «MARGINI PIATTI 2027.xlsx» resta a parte, senza i conti del ristorante, da dare alla cucina.
+- Le spese si scrivono solo nel foglio FATTURE. Finché il mese non ha il «sì» in COSTI vale la cifra più alta fra spese inserite e previsione.
+- I due file non si caricano nel repository.
