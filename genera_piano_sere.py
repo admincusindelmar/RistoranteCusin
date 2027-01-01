@@ -76,7 +76,7 @@ CSS = """
   table { width:100%; border-collapse:collapse; font-size:15.5px; line-height:19px; }
   th { font-size:11.5px; letter-spacing:.13em; text-transform:uppercase; font-weight:700; text-align:left; background:var(--blu); color:#fff; padding:2mm 2.5mm; }
   td { border-bottom:1px solid var(--champagne); padding:1.9mm 2.5mm; vertical-align:top; } tr { break-inside:avoid; }
-  td.n, th.n { text-align:right; white-space:nowrap; } .vuota td { height:7.6mm; padding-top:1.2mm; padding-bottom:1mm; } .vuota td + td { border-left:1px solid var(--champagne); }
+  td.n, th.n { text-align:right; white-space:nowrap; } .vuota td { height:6.8mm; padding-top:.7mm; padding-bottom:.6mm; } .vuota td + td { border-left:1px solid var(--champagne); }
   .sett { display:grid; grid-template-columns:37mm 1fr; column-gap:4mm; break-inside:avoid; border-top:1px solid var(--champagne); padding:2.4mm 0 1.6mm; }
   .sett .d { font-size:12px; font-weight:700; letter-spacing:.06em; color:var(--sec); } .sett h3 { font-size:18px; line-height:20px; font-weight:600; margin:0; }
   .pagina { break-before:page; }
