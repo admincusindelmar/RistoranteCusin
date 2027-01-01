@@ -41,7 +41,7 @@ SERATE = [
     ("28 maggio", "J. Hofstätter", ""),
     ("25 giugno", "Freccianera", ""),
     ("30 luglio", "Antinori", ""),
-    ("15 agosto", "Campo al Noce", "È <b>domenica</b> di Ferragosto, l'unica fuori dal venerdì: da confermare. L'ultimo venerdì è il 27."),
+    ("27 agosto", "Campo al Noce", ""),
     ("24 settembre", "Levii", ""),
     ("29 ottobre", "Relais", "Seconda volta dopo aprile: da confermare."),
     ("26 novembre", "Ruffino", ""),

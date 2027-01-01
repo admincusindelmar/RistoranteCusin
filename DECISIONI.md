@@ -381,6 +381,6 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 
 ## 1.1.2027 · Serate con il cantiniere 2027 (Gioacchino)
 - Sempre alle **20.30**, al massimo **55** ospiti, prezzo **mai inferiore a 60 €** a persona. Menù e cantine già decisi (i menù non sono ancora in cartella).
-- 29 gennaio Tenuta del Buonamico; 26 febbraio Cantina Terlano; 26 marzo La Fralluca; 30 aprile Relais; 28 maggio J. Hofstätter; 25 giugno Freccianera; 30 luglio Antinori; 15 agosto Campo al Noce; 24 settembre Levii; 29 ottobre Relais; 26 novembre Ruffino.
+- 29 gennaio Tenuta del Buonamico; 26 febbraio Cantina Terlano; 26 marzo La Fralluca; 30 aprile Relais; 28 maggio J. Hofstätter; 25 giugno Freccianera; 30 luglio Antinori; 27 agosto Campo al Noce (spostata dal 15, domenica di Ferragosto: Gioacchino, 1.1.2027); 24 settembre Levii; 29 ottobre Relais; 26 novembre Ruffino.
 - Sostituiscono, per quelle date, le proposte di `genera_eventi_2027.py`.
-- **Da confermare**: il 15 agosto è domenica (l'ultimo venerdì è il 27); Relais compare due volte e manca il nome completo; prezzo di ogni serata e vini compresi o no; il 26 marzo è Venerdì Santo.
+- **Da confermare**: Relais compare due volte e manca il nome completo; prezzo di ogni serata e vini compresi o no; il 26 marzo è Venerdì Santo.
