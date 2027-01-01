@@ -372,3 +372,9 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - `genera_percorsi_italiano.py` → `pdf/Livorno-senza-pesce_Italiano.pdf`, `pdf/Porto-franco_Italiano.pdf`, `pdf/Menu-30_Pacchero-e-baccala.pdf`: un foglio A4 ciascuno, solo in italiano, con la grafica e i margini del menù. Piatti e allergeni letti da `sorgenti/menu.html`.
 - Tolte la nota «L'esperienza dà il meglio di sé quando la vive tutto il tavolo» e quella sull'abbinamento al calice. Prezzo invariato (45). In tutti e tre: **acqua e caffè compresi** (Noemi). In fondo la legenda degli allergeni.
 - Menù a **30**, «Alla livornese» (nome confermato da Noemi): pacchero cacciuccato con totani, cozze, polpo e seppia in salsa di pomodoro; baccalà alla livornese in salsa. Su richiesta di Noemi niente righe degli allergeni in questo menù: c'è solo «Per allergie e intolleranze rivolgetevi al nostro personale». Informazione della cucina via Noemi, 29.12.2026: il pacchero contiene glutine, pesce, molluschi e sedano ed è senza lattosio.
+
+## 1.1.2027 · Piano delle sere dal lunedì al giovedì, gennaio–marzo (proposta)
+- Chiesto da Gioacchino: calendario, contatti e messaggi pronti, senza sconti. `pdf/Piano-sere-in-settimana_gennaio-marzo-2027.pdf`, testi in `comunicazione/2027-01_sere-in-settimana/testi.md`.
+- Una sera, un motivo: lunedì aziende, martedì associazioni, mercoledì «Mercoledì del calice» (Porto franco 45 più i calici «La Toscana» 20), giovedì «Giovedì alla livornese» (menù a 30). Solo menù e prezzi già esistenti.
+- Continua il piano di 8 settimane del 19.12.2026, senza il calice o dolce in omaggio (regola «niente promozioni» del 26.12.2026).
+- **Da confermare da Gioacchino** prima di mandare qualsiasi messaggio: le due sere fisse, il menù a 30 aperto a tutti il giovedì (dopo il costo della cucina), le serate del 29 gennaio e 26 febbraio, servizio di San Valentino, 8 marzo, Pasqua.
