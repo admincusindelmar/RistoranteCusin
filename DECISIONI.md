@@ -377,4 +377,10 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Chiesto da Gioacchino: calendario, contatti e messaggi pronti, senza sconti. `pdf/Piano-sere-in-settimana_gennaio-marzo-2027.pdf`, testi in `comunicazione/2027-01_sere-in-settimana/testi.md`.
 - Una sera, un motivo: lunedì aziende, martedì associazioni, mercoledì «Mercoledì del calice» (Porto franco 45 più i calici «La Toscana» 20), giovedì «Giovedì alla livornese» (menù a 30). Solo menù e prezzi già esistenti.
 - Continua il piano di 8 settimane del 19.12.2026, senza il calice o dolce in omaggio (regola «niente promozioni» del 26.12.2026).
-- **Da confermare da Gioacchino** prima di mandare qualsiasi messaggio: le due sere fisse, il menù a 30 aperto a tutti il giovedì (dopo il costo della cucina), le serate del 29 gennaio e 26 febbraio, servizio di San Valentino, 8 marzo, Pasqua.
+- **Da confermare da Gioacchino** prima di mandare qualsiasi messaggio: le due sere fisse, il menù a 30 aperto a tutti il giovedì (dopo il costo della cucina), servizio di San Valentino, 8 marzo, Pasqua.
+
+## 1.1.2027 · Serate con il cantiniere 2027 (Gioacchino)
+- Sempre alle **20.30**, al massimo **55** ospiti, prezzo **mai inferiore a 60 €** a persona. Menù e cantine già decisi (i menù non sono ancora in cartella).
+- 29 gennaio Tenuta del Buonamico; 26 febbraio Cantina Terlano; 26 marzo La Fralluca; 30 aprile Relais; 28 maggio J. Hofstätter; 25 giugno Freccianera; 30 luglio Antinori; 15 agosto Campo al Noce; 24 settembre Levii; 29 ottobre Relais; 26 novembre Ruffino.
+- Sostituiscono, per quelle date, le proposte di `genera_eventi_2027.py`.
+- **Da confermare**: il 15 agosto è domenica (l'ultimo venerdì è il 27); Relais compare due volte e manca il nome completo; prezzo di ogni serata e vini compresi o no; il 26 marzo è Venerdì Santo.

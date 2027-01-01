@@ -114,3 +114,46 @@ Prenota ora: link in bio.
 - A chi ha bevuto al calice: «Il mercoledì i vini li scegliamo noi, piatto per piatto. Se vi fa piacere, vi tengo un tavolo.»
 - A chi è di Livorno: «Il giovedì facciamo i paccheri cacciuccati e il baccalà. Vi aspettiamo.»
 - A chi è venuto per lavoro: «Per le cene con i vostri clienti abbiamo menù già pronti, dal lunedì al giovedì. Le lascio un biglietto.»
+
+## 11 · Serata Buonamico, anteprima (WhatsApp, martedì 5 gennaio, a chi è già venuto a una serata)
+
+Buongiorno [nome],
+venerdì 29 gennaio ricominciano le nostre serate con il cantiniere, e volevamo dirvelo prima degli altri.
+
+Apre la Tenuta del Buonamico, di Montecarlo di Lucca: chi fa il vino si siede in sala con noi e lo racconta, piatto per piatto.
+[MENÙ]
+Ore 20.30 · [PREZZO] € a persona[, vini compresi].
+
+I posti sono 55. Se volete esserci, rispondete con il numero di persone: da giovedì l'invito va a tutti.
+
+Gioacchino e la squadra di Cusin
+
+## 12 · Calendario e serata Buonamico (WhatsApp, giovedì 7 gennaio, a tutta la lista)
+
+Buongiorno,
+quest'anno, una volta al mese, a Cusin viene a cena una cantina: chi fa il vino lo racconta in sala, con un menù pensato per quei calici.
+
+Si comincia venerdì 29 gennaio, ore 20.30, con la Tenuta del Buonamico.
+[MENÙ]
+[PREZZO] € a persona[, vini compresi]. 55 posti.
+
+Poi Cantina Terlano, venerdì 26 febbraio, e La Fralluca, venerdì 26 marzo.
+Per prenotare rispondete con la data e il numero di persone.
+
+Gioacchino e la squadra di Cusin
+
+## 13 · Didascalia del calendario (Instagram e Facebook, giovedì 7 gennaio)
+
+Venerdì 29 gennaio la prima serata con il cantiniere.
+Una volta al mese, chi fa il vino lo racconta in sala, piatto per piatto. Si comincia con la Tenuta del Buonamico; a febbraio Cantina Terlano, a marzo La Fralluca.
+Ore 20.30, 55 posti, [PREZZO] € a persona[, vini compresi].
+Prenota ora: link in bio.
+#Cusin #Livorno #Antignano #CenaConIlProduttore #VinoToscano
+
+## 14 · Il giorno dopo la serata (WhatsApp, sabato 30 gennaio, a chi c'era)
+
+Buongiorno [nome],
+grazie di essere stati con noi ieri sera. Se vi va di raccontare com'è andata, la nostra pagina è qui: [link recensioni Google].
+La prossima serata è venerdì 26 febbraio, con Cantina Terlano: se volete tenere il posto, rispondete con il numero di persone.
+
+[nome di chi firma]

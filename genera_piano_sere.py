@@ -27,26 +27,47 @@ SERE = [
 DECISIONI = [
     ("Mercoledì del calice", "Porto franco a 45 più i calici «La Toscana» a 20: sono i prezzi che avete già, senza sconti.", "5 gennaio"),
     ("Giovedì alla livornese", "Il menù a 30 può essere aperto a tutti il giovedì? Prima la cucina calcola il costo dei due piatti: al massimo 8,20 € a persona, acqua e caffè compresi, per stare al 30%.", "5 gennaio"),
-    ("Serata di venerdì 29 gennaio", "Consigliata «Livorno d'inverno», cacciucco e ponce, a 55.", "8 gennaio"),
+    ("Serata di venerdì 29 gennaio", "Tenuta del Buonamico. Prezzo definitivo, da 60 in su, e se i vini sono compresi: serve prima dell'invito.", "4 gennaio"),
     ("San Valentino, domenica 14 febbraio", "Il prezzo c'è (68). Resta da scegliere: pranzo, cena o tutti e due.", "20 gennaio"),
-    ("Serata di venerdì 26 febbraio", "Consigliata «Bollicine e ostriche» a 75: parla alla coppia del calice.", "1 febbraio"),
+    ("Serata di venerdì 26 febbraio", "Cantina Terlano. Prezzo definitivo.", "29 gennaio"),
     ("Festa della donna, lunedì 8 marzo", "Consigliato Porto franco a 45, più la carta: nessun menù nuovo da preparare.", "15 febbraio"),
-    ("Pasqua 28 e Pasquetta 29 marzo", "Menù e prezzo. Il 26 è Venerdì Santo: consigliata «Venerdì di magro», il baccalà in quattro modi, a 50.", "22 febbraio"),
+    ("Pasqua 28 e Pasquetta 29 marzo", "Menù e prezzo dei due pranzi. Il 26 è Venerdì Santo, con La Fralluca: il menù della serata va controllato, che sia tutto di pesce.", "22 febbraio"),
+]
+SERATE = [
+    ("29 gennaio", "Tenuta del Buonamico", "Il mercoledì prima si fa assaggiare il suo rosato, Dea Rosa."),
+    ("26 febbraio", "Cantina Terlano", ""),
+    ("26 marzo", "La Fralluca", "Venerdì Santo: menù di pesce. Pasqua è il 28."),
+    ("30 aprile", "Relais <i>(nome completo da scrivere)</i>", "Vigilia del Primo Maggio: si annuncia prima."),
+    ("28 maggio", "J. Hofstätter", ""),
+    ("25 giugno", "Freccianera", ""),
+    ("30 luglio", "Antinori", ""),
+    ("15 agosto", "Campo al Noce", "È <b>domenica</b> di Ferragosto, l'unica fuori dal venerdì: da confermare. L'ultimo venerdì è il 27."),
+    ("24 settembre", "Levii", ""),
+    ("29 ottobre", "Relais", "Seconda volta dopo aprile: da confermare."),
+    ("26 novembre", "Ruffino", ""),
+]
+PASSI = [
+    ("4 settimane prima", "Prezzo definitivo, vini e menù confermati con la cantina."),
+    ("3 settimane prima", "Invito in anteprima a chi è già venuto a una serata. Due giorni dopo, a tutta la lista."),
+    ("10 giorni prima", "Post e scheda Google. Si guarda quanti posti restano."),
+    ("3 giorni prima", "Ultimo invito, solo se ci sono ancora posti."),
+    ("Il giorno prima", "Conferma a chi ha prenotato. Allergie e intolleranze alla cucina."),
+    ("Il giorno dopo", "Grazie, link per la recensione e data della serata seguente."),
 ]
 # (date, titolo, [cose da fare])
 SETTIMANE = [
-    ("4 – 10 gennaio", "Si prepara", ["Gioacchino decide le due sere fisse.", "Noemi prepara l'elenco di 40 aziende e 15 associazioni: nome, persona, mail.", "Prova in sala dei tre calici: almeno due persone, oltre a Gioacchino e Noemi, sanno raccontarli.", "Cartoncini per la reception del Rex e per i saluti in sala."]),
+    ("4 – 10 gennaio", "Si prepara", ["Gioacchino decide le due sere fisse.", "Noemi prepara l'elenco di 40 aziende e 15 associazioni: nome, persona, mail.", "Prova in sala dei tre calici: almeno due persone, oltre a Gioacchino e Noemi, sanno raccontarli.", "<b>Martedì 5: messaggio 11 a chi è già venuto a una serata. Giovedì 7: messaggio 12 a tutta la lista</b> e post con il calendario.", "Cartoncini per la reception del Rex e per i saluti in sala."]),
     ("11 – 17 gennaio", "Parte il mercoledì", ["Lunedì 11: messaggio 1 alla lista e post.", "Martedì 12: messaggio 3 alle prime 20 aziende.", "<b>Mercoledì 13: primo Mercoledì del calice.</b>"]),
     ("18 – 24 gennaio", "Parte il giovedì", ["Lunedì 18: messaggio 2 alla lista e post. Visite ai B&amp;B vicini (messaggio 6).", "Martedì 19: messaggio 4 a chi non ha risposto, messaggio 3 alle altre 20 aziende.", "<b>Giovedì 21: primo Giovedì alla livornese.</b>"]),
-    ("25 – 31 gennaio", "La serata di gennaio", ["Lunedì 25: si apre San Valentino, messaggio e post.", "<b>Venerdì 29: serata a tema.</b> In sala si invita ogni tavolo al mercoledì o al giovedì.", "Domenica 31: primo controllo dei numeri."]),
-    ("1 – 7 febbraio", "Le associazioni", ["Martedì 2: messaggio 5 a 15 associazioni.", "Venerdì 5: promemoria di San Valentino. Si annuncia la serata del 26.", "Chi ha una gift card in scadenza il 28 riceve un invito dal lunedì al giovedì."]),
+    ("25 – 31 gennaio", "La serata di gennaio", ["Lunedì 25: si apre San Valentino, messaggio e post.", "<b>Venerdì 29, ore 20.30: Tenuta del Buonamico.</b> In sala si invita ogni tavolo al mercoledì o al giovedì.", "Sabato 30: messaggio 14 a chi c'era. Domenica 31: primo controllo dei numeri."]),
+    ("1 – 7 febbraio", "Le associazioni", ["Martedì 2: messaggio 5 a 15 associazioni.", "Venerdì 5: promemoria di San Valentino. Si apre la serata del 26, prima a chi c'era a gennaio.", "Chi ha una gift card in scadenza il 28 riceve un invito dal lunedì al giovedì."]),
     ("8 – 14 febbraio", "San Valentino", ["Mercoledì 10, le Ceneri: al Mercoledì del calice si può proporre il baccalà in dolceforte della carta.", "<b>Domenica 14: San Valentino.</b>", "Si controlla il mercoledì: dopo cinque sere, tiene o va cambiato?"]),
     ("15 – 21 febbraio", "Si guarda a marzo", ["Lunedì 15: grazie a chi è venuto a San Valentino (messaggio 8).", "Giovedì 18: messaggio 7 per la Festa della donna.", "Si controlla il giovedì, dopo cinque sere."]),
-    ("22 – 28 febbraio", "La serata di febbraio", ["Martedì 23: seconda mail alle aziende che hanno risposto, per marzo e aprile.", "<b>Venerdì 26: serata a tema.</b>", "Domenica 28: secondo controllo dei numeri. Scadono le gift card di Natale."]),
-    ("1 – 7 marzo", "Otto marzo e Pasqua", ["Lunedì 1: si apre Pasqua, messaggio e post.", "Giovedì 4: si chiudono i tavoli grandi dell'8 marzo."]),
+    ("22 – 28 febbraio", "La serata di febbraio", ["Martedì 23: seconda mail alle aziende che hanno risposto, per marzo e aprile.", "<b>Venerdì 26, ore 20.30: Cantina Terlano.</b>", "Domenica 28: secondo controllo dei numeri. Scadono le gift card di Natale."]),
+    ("1 – 7 marzo", "Otto marzo e Pasqua", ["Lunedì 1: si aprono insieme Pasqua e la serata del 26 con La Fralluca: un messaggio solo.", "Giovedì 4: si chiudono i tavoli grandi dell'8 marzo."]),
     ("8 – 14 marzo", "Festa della donna", ["<b>Lunedì 8: Festa della donna.</b> Si raccolgono i contatti, con il consenso.", "Martedì 9: messaggio 8 a chi è venuto per la prima volta."]),
     ("15 – 21 marzo", "Festa del papà", ["Lunedì 15: promemoria per il Venerdì Santo.", "<b>Venerdì 19: Festa del papà.</b>"]),
-    ("22 – 31 marzo", "Pasqua e bilancio", ["<b>Venerdì 26: Venerdì Santo. Domenica 28: Pasqua. Lunedì 29: Pasquetta.</b>", "Mercoledì 31: bilancio dei tre mesi. Si tengono le sere che hanno portato gente, si cambiano le altre."]),
+    ("22 – 31 marzo", "Pasqua e bilancio", ["<b>Venerdì 26, ore 20.30: La Fralluca (Venerdì Santo). Domenica 28: Pasqua. Lunedì 29: Pasquetta.</b>", "Mercoledì 31: bilancio dei tre mesi. Si tengono le sere che hanno portato gente, si cambiano le altre."]),
 ]
 CONTATTI = [
     ("Porto e spedizioni", "agenzie marittime, spedizionieri, terminal, armatori", 12),
@@ -110,6 +131,8 @@ def pagina():
     dec = "".join(f"<tr><td><b>{a}</b><br>{b}</td><td class=n>{c}</td></tr>" for a, b, c in DECISIONI)
     sett = "".join(f'<div class="sett"><div><p class="d">{d}</p></div><div><h3>{t}</h3><ul>{"".join(f"<li>{x}</li>" for x in v)}</ul></div></div>' for d, t, v in SETTIMANE)
     con = "".join(f"<tr><td><b>{a}</b><br>{b}</td><td class=n>{n}</td></tr>" for a, b, n in CONTATTI)
+    sre = "".join(f"<tr><td class=nb><b>{a}</b></td><td><b>{b}</b></td><td>{c}</td></tr>" for a, b, c in SERATE)
+    pas = "".join(f"<tr><td class=nb><b>{a}</b></td><td>{b}</td></tr>" for a, b in PASSI)
     num = "".join(f"<tr><td>{d}</td>" + "<td></td>" * 6 + "</tr>" for d, _, _ in SETTIMANE)
     return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><title>Cusin · Piano delle sere in settimana</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
@@ -119,13 +142,19 @@ def pagina():
 <p><b>Da dove si comincia.</b> Dal mercoledì e dal giovedì, che a novembre e dicembre sono state le sere con meno ospiti.</p></div>
 <h2>Le quattro sere</h2><table><tr><th>Sera</th><th>Che cosa</th><th class=n>A persona</th></tr>{sere}</table>
 <p style="margin-top:2mm">La carta resta disponibile ogni sera. Questo piano continua il «Piano di 8 settimane» del 19 dicembre, che chiedeva una sera fissa: qui diventano due. Il calice o il dolce in omaggio di quel piano non si usano più, per restare alla regola «niente promozioni».</p>
+<h2>Come si leggono i numeri</h2><ul><li><b>Una sera fissa si giudica dopo cinque settimane,</b> non dopo la prima.</li><li><b>Sotto le 12 persone di media</b> alla quinta settimana: si cambia la proposta o il giorno.</li><li><b>Sopra le 25:</b> si tiene com'è e si spinge la sera accanto.</li><li><b>Aziende:</b> su 40 mail, 3 o 4 tavoli prenotati sono un buon inizio (è una stima, da verificare sul campo). Se non arriva niente, si passa alle visite di persona.</li><li><b>Mai oltre 50–55 ospiti a servizio:</b> la sala tranquilla è ciò che vendiamo.</li></ul>
+<h2 class="pagina" style="margin-top:0">Le serate con il cantiniere · 2027</h2>
+<div class="riquadro"><p><b>Ore 20.30 · al massimo 55 ospiti · da 60 € a persona.</b> Una cantina al mese, l'ultimo venerdì, con chi fa il vino in sala. Cantine e menù sono già decisi.</p></div>
+<table style="margin-top:3mm"><tr><th>Data</th><th>Cantina</th><th>Da ricordare</th></tr>{sre}</table>
+<h2>Ogni serata, sempre gli stessi passi</h2><table>{pas}</table>
+<p style="margin-top:2mm">Queste serate sostituiscono le proposte a tema di gennaio, febbraio e marzo. In sala, a ogni tavolo: «Se vi è piaciuto stasera, il mercoledì i vini li scegliamo noi, piatto per piatto».</p>
 <h2 class="pagina" style="margin-top:0">Che cosa decide Gioacchino</h2><table><tr><th>Decisione e consiglio</th><th class=n>Entro il</th></tr>{dec}</table>
 <h2>Chi contattare</h2><table><tr><th>Gruppo</th><th class=n>Contatti</th></tr>{con}</table>
 <p style="margin-top:2mm">Si parte da chi è già stato a cena da noi per lavoro: risponde molto più spesso. Ogni contatto ha una persona e una mail, non un indirizzo generico. Chi chiede di non ricevere altro si toglie subito dall'elenco.</p>
 <h2 class="pagina" style="margin-top:0">Il calendario</h2>{sett}
 <h2>I numeri, ogni domenica</h2><p>Si scrivono le persone a cena di ogni sera. «Nuovi» sono i tavoli venuti per la prima volta; «gruppi» le richieste arrivate da aziende e associazioni.</p>
 <table class="vuota"><tr><th>Settimana</th><th>Lun</th><th>Mar</th><th>Mer</th><th>Gio</th><th>Nuovi</th><th>Gruppi</th></tr>{num}</table>
-<h2>Come si legge</h2><ul><li><b>Una sera fissa si giudica dopo cinque settimane,</b> non dopo la prima.</li><li><b>Sotto le 12 persone di media</b> alla quinta settimana: si cambia la proposta o il giorno.</li><li><b>Sopra le 25:</b> si tiene com'è e si spinge la sera accanto.</li><li><b>Aziende:</b> su 40 mail, 3 o 4 tavoli prenotati sono un buon inizio (è una stima, da verificare sul campo). Se non arriva niente, si passa alle visite di persona.</li><li><b>Mai oltre 50–55 ospiti a servizio:</b> la sala tranquilla è ciò che vendiamo.</li></ul>
+
 <h2 class="pagina" style="margin-top:0">I messaggi pronti</h2>{messaggi()}
 </body></html>"""
 
