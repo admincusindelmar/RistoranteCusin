@@ -377,3 +377,4 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 - Il broadcast di San Valentino del 2.1.2027 era stato fatto per errore: la richiesta era per la Befana. I file restano in `comunicazione/2027-02-14_san-valentino/` e non si usano finché non lo chiede il ristorante.
 - 2.1.2027, su richiesta: **tolte tutte le immagini dalla mail della Befana**, compreso il monogramma della testata (resta la scritta CUSIN). Eliminati i file `mail-*.jpg`. Resta da mettere il link di prenotazione nei due pulsanti.
 - 2.1.2027: **rimesso il logo** (monogramma) nella testata della mail della Befana: «togli tutte le immagini» valeva per le foto, non per il logo. Il logo resta quello già caricato su Stripo nella mail del 27 novembre.
+- 2.1.2027: link di prenotazione della Befana **https://cprt.it/d3f62** (link breve di Cooperto, dato dal ristorante), inserito nei due pulsanti della mail. La mail è pronta da incollare.
