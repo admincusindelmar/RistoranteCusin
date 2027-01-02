@@ -71,6 +71,8 @@
   .v { display: grid; grid-template-columns: 1fr 9mm; column-gap: 2mm; break-inside: avoid; margin-bottom: .4mm; }
   .v b { font-weight: 600; font-size: 15.5px; line-height: 17px; }
   .v .sub { font-style: italic; font-size: 13.5px; color: var(--secondario); margin-left: 1mm; }
+  .cit-dist { margin-top: 3mm; } .cit-dist .frase { font-size: 19.5px; line-height: 23px; } .cit-dist .autore { margin-top: 2mm; } .cit-dist .testo { margin-top: 2mm; }
+  .pag.dist .colonne { margin-top: 3mm; } .pag.dist .sez { margin-bottom: 2.4mm; } .pag.dist .sez h3 { margin-bottom: 1mm; } .pag.dist .v { margin-bottom: .1mm; }
   .v .p { font-weight: 600; font-size: 15.5px; line-height: 17px; text-align: right; }
 </style>
 <script>if (location.search.indexOf('schermo') >= 0) document.documentElement.classList.add('schermo');</script>
@@ -127,94 +129,93 @@
   <div class="piede"><span>Cusin · Dolci</span><span></span></div>
 </section>
 
-<!-- DISTILLATI SOSPESI il 15.11.2026: la carta non è finita. Per rimetterli togliere questo commento e sostituire «~~» con «--».
-<!~~ 2 · DISTILLATI E AMARI ~~>
-<section class="pag">
+<!-- 2 · DISTILLATI E AMARI (2.1.2027): prezzi lasciati vuoti su richiesta, tranne gli amari a 6 -->
+<section class="pag dist">
   <div class="testa">
     <img src="cusin-monogramma-blu.png" alt="Cusin">
     <p class="eti">Dopo cena <span>After dinner</span></p>
     <h1>Distillati e amari</h1>
   </div>
+  <div class="citazione cit-dist">
+    <p class="frase">«Non si ricordano i giorni, si ricordano <span class="nb">gli attimi</span>.»</p>
+    <p class="autore">Cesare Pavese</p>
+    <p class="testo">Un distillato chiede tempo: si sceglie con calma, si scalda nel bicchiere e accompagna gli ultimi momenti della serata.</p>
+    <p class="testo-en">A spirit asks for time: chosen slowly, warmed in the glass, it stays with you through the last moments of the evening.</p>
+  </div>
   <div class="colonne">
    <div>
-    <div class="sez"><h3>Cognac</h3>
-      <div class="v"><div><b>Napoleon Vieille Réserve</b></div><div class="p">12</div></div>
-      <div class="v"><div><b>Rémy Martin VSOP</b></div><div class="p">12</div></div>
+    <div class="sez"><h3>Rum</h3>
+      <div class="v"><div><b>Don Papa Baroko</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Twin Fin</b> <span class="sub">Spiced Golden</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Legendario</b> <span class="sub">Rosé</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Old Bert</b> <span class="sub">Kingston Spiced</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Montebello 6 ans</b> <span class="sub"><span class="nb">Vieux Rhum</span> de la Guadeloupe</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Montebello 3 ans</b> <span class="sub"><span class="nb">Rhum Agricole</span></span></div><div class="p"></div></div>
+      <div class="v"><div><b>Dzama 6 ans</b> <span class="sub"><span class="nb">Île de la Réunion</span></span></div><div class="p"></div></div>
+      <div class="v"><div><b>Dictador 10 años</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Dictador 12 años</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Millonario 10 años</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Millonario 15 años</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Mount Gay Black Barrel</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Mount Gay Eclipse</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Presidente 15 años</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Matusalem Gran Reserva 23</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Ron Abuelo 12 años</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Cubay 1870</b> <span class="sub"><span class="nb">Extra Añejo</span></span></div><div class="p"></div></div>
     </div>
-    <div class="sez"><h3>Whisky</h3>
-      <div class="v"><div><b>Segretario di Stato</b></div><div class="p">12</div></div>
-      <div class="v"><div><b>Laphroaig Select</b> <span class="sub">torbato</span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Gentleman Jack</b> <span class="sub">Tennessee whiskey</span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Tenjaku</b> <span class="sub">blended giapponese</span></div><div class="p">12</div></div>
-      <div class="v"><div><b>Talisker Skye</b> <span class="sub">Scotch whisky</span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Caol Ila</b> <span class="sub">12 anni</span></div><div class="p">14</div></div>
+    <div class="sez"><h3>Cognac e calvados <i>Cognac &amp; calvados</i></h3>
+      <div class="v"><div><b>Rémy Martin VSOP</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Hennessy Very Special</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Boulard</b> <span class="sub">Calvados <span class="nb">Pays d'Auge</span> VSOP</span></div><div class="p"></div></div>
     </div>
     <div class="sez"><h3>Brandy</h3>
-      <div class="v"><div><b>Poli Arzente</b></div><div class="p">12</div></div>
-      <div class="v"><div><b>Poli Brandy</b></div><div class="p">13</div></div>
-      <div class="v"><div><b>Bas Armagnac Yvan Auban VSOP</b></div><div class="p">14</div></div>
-      <div class="v"><div><b>Morelli Riserva</b> <span class="sub">20 anni</span></div><div class="p">13</div></div>
-      <div class="v"><div><b>Piccola Distilleria Toscana</b> <span class="sub">brandy 45 anni</span></div><div class="p">18</div></div>
-      <div class="v"><div><b>Piccola Distilleria Toscana</b> <span class="sub">brandy 25 anni</span></div><div class="p">12</div></div>
-    </div>
-    <div class="sez"><h3>Rum</h3>
-      <div class="v"><div><b>Dzama 6 ans</b> <span class="sub"><span class="nb">Île de la Réunion</span></span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Don Diego Spiced</b></div><div class="p">10</div></div>
-      <div class="v"><div><b>Montebello</b> <span class="sub">6 ans, Guadalupa</span></div><div class="p">13</div></div>
-      <div class="v"><div><b>Millonario</b> <span class="sub">10 años Reserva, Perù</span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Casa del Rum</b> <span class="sub">Selección 4, <span class="nb">Jamaica e Barbados</span></span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Zacapa 23 anni</b></div><div class="p">15</div></div>
-      <div class="v"><div><b>Don Papa Baroko</b></div><div class="p">14</div></div>
-      <div class="v"><div><b>Malecón Reserva Imperial 25</b></div><div class="p">18</div></div>
-      <div class="v"><div><b>Mount Gay Black Barrel</b></div><div class="p">12</div></div>
-      <div class="v"><div><b>Mount Gay Eclipse</b></div><div class="p">10</div></div>
-      <div class="v"><div><b>Mount Gay XO</b></div><div class="p">14</div></div>
-      <div class="v"><div><b>Piccola Distilleria Toscana</b> <span class="sub">rum Presidenziale</span></div><div class="p">12</div></div>
+      <div class="v"><div><b>Nannoni</b> <span class="sub">Oro dei Carati, riserva 3 anni</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Piccola Distilleria Toscana</b> <span class="sub">Diamante, 45 anni</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Piccola Distilleria Toscana</b> <span class="sub">50 anni</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Piccola Distilleria Toscana</b> <span class="sub">25 anni</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Piccola Distilleria Toscana</b> <span class="sub">15 anni</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Antinori</b> <span class="sub">6 anni</span></div><div class="p"></div></div>
     </div>
    </div>
    <div>
-    <div class="sez"><h3>Grappe</h3>
-      <div class="v"><div><b>Poli Sarpa Bianca</b></div><div class="p">8</div></div>
-      <div class="v"><div><b>Poli 24 Carati Barrique</b></div><div class="p">8</div></div>
-      <div class="v"><div><b>Poli Gewürztraminer</b> <span class="sub">aromatica</span></div><div class="p">8</div></div>
-      <div class="v"><div><b>Poli Merlot</b> <span class="sub">secca</span></div><div class="p">8</div></div>
-      <div class="v"><div><b>Poli Moscato</b> <span class="sub">morbida</span></div><div class="p">8</div></div>
-      <div class="v"><div><b>Nannoni Brunello</b></div><div class="p">10</div></div>
-      <div class="v"><div><b>Giare Amarone</b></div><div class="p">10</div></div>
-      <div class="v"><div><b>Giare Gewürztraminer</b></div><div class="p">10</div></div>
-      <div class="v"><div><b>Morelli</b> <span class="sub">Moscato</span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Greppolungo</b> <span class="sub">Amarone invecchiata</span></div><div class="p">13</div></div>
-      <div class="v"><div><b>Luigi Francoli</b> <span class="sub">La visione di Luigi, riserva</span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Luigi Francoli</b> <span class="sub">Erbaluce</span></div><div class="p">9</div></div>
-      <div class="v"><div><b>Luigi Francoli</b> <span class="sub">Nebbiolo del Gattinara</span></div><div class="p">10</div></div>
-      <div class="v"><div><b>Luigi Francoli</b> <span class="sub">Nebbiolo da Barolo, riserva</span></div><div class="p">12</div></div>
-      <div class="v"><div><b>Luigi Francoli</b> <span class="sub">La visione di Luigi, bianca</span></div><div class="p">9</div></div>
+    <div class="sez"><h3>Grappe <i>Grappa</i></h3>
+      <div class="v"><div><b>Bepi Tosolini</b> <span class="sub">Smoked</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Domenis 1898</b> <span class="sub">Storica Nera</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Domenis 1898</b> <span class="sub">Storica Uve</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Domenis 1898</b> <span class="sub">Storica, <span class="nb">barrique millesimata</span></span></div><div class="p"></div></div>
+      <div class="v"><div><b>Domenis 1898</b> <span class="sub">Ribolla Gialla</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Giare</b> <span class="sub"><span class="nb">Gewürztraminer</span></span></div><div class="p"></div></div>
+      <div class="v"><div><b>Poli</b> <span class="sub">Aromatica di <span class="nb">Gewürztraminer</span></span></div><div class="p"></div></div>
+      <div class="v"><div><b>Poli</b> <span class="sub">Secca di Merlot</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Morelli</b> <span class="sub"><span class="nb">Chianti Riserva</span></span></div><div class="p"></div></div>
+      <div class="v"><div><b>Greppolungo</b> <span class="sub">Amarone</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Nannoni</b> <span class="sub">Brunello</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Luigi Francoli</b> <span class="sub">Moscato e Brachetto</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Bonollo</b> <span class="sub">Riserva</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Bonollo</b> <span class="sub"><span class="nb">Miele di tiglio</span></span></div><div class="p"></div></div>
     </div>
-    <div class="sez"><h3>Amari e liquori</h3>
-      <div class="v"><div><b>Amaro Arancia</b></div><div class="p">6</div></div>
-      <div class="v"><div><b>Spirito di Liquirizia</b></div><div class="p">6</div></div>
-      <div class="v"><div><b>Amaretto della Torre</b></div><div class="p">6</div></div>
-      <div class="v"><div><b>Amaro Quinta Era</b></div><div class="p">6</div></div>
-      <div class="v"><div><b>Amaro Etrusco</b></div><div class="p">6</div></div>
-      <div class="v"><div><b>Gin Botanico</b></div><div class="p">8</div></div>
-      <div class="v"><div><b>Jefferson</b> <span class="sub">amaro importante</span></div><div class="p">6</div></div>
-      <div class="v"><div><b>Zirmol</b> <span class="sub">cirmolo infuso in grappa</span></div><div class="p">6</div></div>
-      <div class="v"><div><b>Amaro al Fieno</b></div><div class="p">6</div></div>
-      <div class="v"><div><b>Sine Felle</b> <span class="sub">vermouth rosso 2019</span></div><div class="p">8</div></div>
-      <div class="v"><div><b>Sine Felle Rosato</b> <span class="sub">vermouth 2019</span></div><div class="p">9</div></div>
-      <div class="v"><div><b>Vermouth Altolago</b></div><div class="p">7</div></div>
-      <div class="v"><div><b>Limoncello</b></div><div class="p">5</div></div>
+    <div class="sez"><h3>Whisky</h3>
+      <div class="v"><div><b>Talisker 10 anni</b> <span class="sub">Isle of Skye</span></div><div class="p"></div></div>
+      <div class="v"><div><b>Talisker Skye</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Laphroaig 10 anni</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Caol Ila 12 anni</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Highland Park 12 anni</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Canadian Club 1858</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Gentleman Jack</b> <span class="sub"><span class="nb">Tennessee whiskey</span></span></div><div class="p"></div></div>
+      <div class="v"><div><b>Bulleit Bourbon</b></div><div class="p"></div></div>
+      <div class="v"><div><b>Tenjaku</b> <span class="sub"><span class="nb">blended giapponese</span></span></div><div class="p"></div></div>
     </div>
-    <div class="sez"><h3>Vini liquorosi</h3>
-      <div class="v"><div><b>Passito Ansonica</b></div><div class="p">8</div></div>
-      <div class="v"><div><b>Zibibbo Balanubi</b></div><div class="p">5</div></div>
-      <div class="v"><div><b>Malvasia Balanubi</b></div><div class="p">5</div></div>
+    <div class="sez"><h3>Amari e liquori <i>Bitters &amp; liqueurs</i></h3>
+      <div class="v"><div><b>Limoncello</b></div><div class="p">6</div></div>
+      <div class="v"><div><b>Amaro Arancia</b> <span class="sub">Distilleria Morelli</span></div><div class="p">6</div></div>
+      <div class="v"><div><b>Amaro Quinta Era</b> <span class="sub">Distilleria Morelli</span></div><div class="p">6</div></div>
+      <div class="v"><div><b>Amaro Uno</b> <span class="sub"><span class="nb">Piccola Distilleria Toscana</span></span></div><div class="p">6</div></div>
+      <div class="v"><div><b>Amaro L'Altro</b> <span class="sub"><span class="nb">Piccola Distilleria Toscana</span></span></div><div class="p">6</div></div>
     </div>
    </div>
   </div>
   <div class="piede"><span>Cusin · Distillati e amari</span><span></span></div>
 </section>
--->
 
 </body>
 </html>
