@@ -364,3 +364,8 @@ Una riga per conferma: data · chi l'ha data · cosa. Esempio: «10.10.2026 · C
 ## 28.12.2026 · Scheda per gli incontri one to one
 - `sorgenti/scheda-one-to-one.html` → `pdf/Scheda-incontro-one-to-one.pdf` con `python3 genera_scheda_one_to_one.py`: un foglio A4 da stampare per ogni incontro con un collaboratore. Dati dell'incontro, le cinque domande con lo spazio per gli appunti, impegni presi (cosa, chi, entro il), data del prossimo incontro e firma.
 - Uso interno: le domande sono al «tu», perché si fanno a voce al collaboratore. Il registro al «voi» resta per i testi rivolti agli ospiti.
+
+## 2.1.2027 · Broadcast WhatsApp di San Valentino
+- Testo in `comunicazione/2027-02-14_san-valentino/broadcast-whatsapp.md` (messaggio completo e versione breve), immagine `broadcast-san-valentino-1080x1350.jpg` da `broadcast.html`, in linea Holo: foto del risotto al gambero rosso (piatto del menù di San Valentino) che sfuma nel blu, «Una tavola per due.», domenica 14 febbraio, monogramma champagne in basso. Niente prezzo nell'immagine.
+- La foto è ritagliata da `comunicazione/foto-piatti/corrette/2026-12-16_risotto-gambero-caffe-1.jpg`, senza gli appunti, la mano e il coltello ai bordi. Scartato il polpo: dietro si vedono stampante e armadio.
+- Il testo non dice pranzo o cena finché il servizio non è deciso.
