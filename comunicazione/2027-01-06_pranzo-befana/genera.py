@@ -10,15 +10,15 @@ spec = importlib.util.spec_from_file_location("weekend", RADICE / "comunicazione
 wk = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(wk)
 
-FOTO = wk.PIATTI / "2026-12-08_medaglioni-mazzancolle.jpg"   # un piatto della carta: prima la cucina, il mare sullo sfondo
+FOTO = wk.PIATTI / "2026-12-16_tonno-caramellato-2.jpg"   # tonno caramellato, scelto da Noemi il 2.1.2027; un piatto della carta: prima la cucina, il mare sullo sfondo
 TITOLO = "Il 6 gennaio, a pranzo."
 RIGA = 'Mercoledì siamo aperti anche a mezzogiorno: la nostra carta e un <span class="nb">menù dedicato</span> alla giornata.'
 DET = "Prenota ora il vostro tavolo."
 
 LAVORI = [
-    ("post-1080x1350.png", 1350, wk.foto_slide(1350, TITOLO, RIGA, DET, FOTO, "50% 44%", "125% auto",
+    ("post-1080x1350.png", 1350, wk.foto_slide(1350, TITOLO, RIGA, DET, FOTO, "50% 50%", "cover",
                                                fh=780, ty=720, my=1230, fuoco=True)),
-    ("storia-1080x1920.png", 1920, wk.foto_slide(1920, TITOLO, RIGA, DET, FOTO, "50% 46%", "125% auto",
+    ("storia-1080x1920.png", 1920, wk.foto_slide(1920, TITOLO, RIGA, DET, FOTO, "50% 50%", "cover",
                                                  fh=1100, ty=1000, my=1460, fuoco=True)),
 ]
 

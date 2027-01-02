@@ -1,7 +1,7 @@
 # Pranzo di mercoledì 6 gennaio 2027
 
 Linea Holo. Immagini: `post-1080x1350.png`, `storia-1080x1920.png` (adesivo link sotto «Prenota ora il vostro tavolo.»).
-Foto: medaglioni di mazzancolle. Si rigenerano con `python3 comunicazione/2027-01-06_pranzo-befana/genera.py`.
+Foto: tonno caramellato. Si rigenerano con `python3 comunicazione/2027-01-06_pranzo-befana/genera.py`.
 
 ## Instagram
 
