@@ -18,8 +18,8 @@ def piatto(titolo, riga, foto, pos):
     return wk.foto_slide(1350, titolo, riga, "", F / foto, pos, "cover", fh=860, ty=830, my=1230, h1=96)
 
 
-MENU = [("Rettangolo di zucchina", 'con <span class="nb">mazzancolle al curry</span>'),
-        ("Trancetto di pesce", 'su vellutata di <span class="nb">cavolo viola</span>'),
+MENU = [("Trancetto di pesce", 'su vellutata di <span class="nb">cavolo viola</span>'),
+        ("Rettangolo di zucchina", 'con <span class="nb">mazzancolle al curry</span>'),
         ("Linguine alla ricciola", 'zest di arancia e <span class="nb">olio al finocchietto</span>'),
         ("Scaloppata di tonno alle mandorle", 'julienne di <span class="nb">sedano rapa</span> scottato, gel al mandarino e cubi di barbabietola'),
         ("Cannolo al carbone", "mascarpone e canditi")]

@@ -40,8 +40,8 @@ Foto del 2.1.2027, corrette (luce, contrasto, colore) in `comunicazione/foto-pia
 La Befana, a pranzo da Cusin: mercoledì 6 gennaio siamo aperti anche a mezzogiorno.
 
 Oltre alla nostra carta, un menù pensato per la giornata:
-rettangolo di zucchina con mazzancolle al curry
 trancetto di pesce su vellutata di cavolo viola
+rettangolo di zucchina con mazzancolle al curry
 linguine alla ricciola, zest di arancia e olio al finocchietto
 scaloppata di tonno alle mandorle, julienne di sedano rapa scottato, gel al mandarino e cubi di barbabietola
 cannolo al carbone, mascarpone e canditi
@@ -57,8 +57,8 @@ Prenota ora dal link in bio.
 La Befana, a pranzo da Cusin: mercoledì 6 gennaio siamo aperti anche a mezzogiorno.
 
 Oltre alla nostra carta, un menù pensato per la giornata:
-– rettangolo di zucchina con mazzancolle al curry
 – trancetto di pesce su vellutata di cavolo viola
+– rettangolo di zucchina con mazzancolle al curry
 – linguine alla ricciola, zest di arancia e olio al finocchietto
 – scaloppata di tonno alle mandorle, julienne di sedano rapa scottato, gel al mandarino e cubi di barbabietola
 – cannolo al carbone, mascarpone e canditi
